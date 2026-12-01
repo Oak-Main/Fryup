@@ -390,7 +390,7 @@
     "@context": "https://schema.org",
     "@type": "Recipe",
     "name": "Air-Fryer Full English Breakfast",
-    "description": "The full English, rebuilt around the one machine half the nation now owns.",
+    "description": "Make an air-fryer full English for two in 35 minutes. Start with sausages, then add bacon, black pudding and hash browns. Fry the eggs in a pan while the basket cooks.",
     "author": {
       "@type": "Organization",
       "name": "Fry Up"
