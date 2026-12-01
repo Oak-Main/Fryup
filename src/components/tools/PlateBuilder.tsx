@@ -59,12 +59,16 @@ export default function PlateBuilder() {
         {/* Component Selection Column */}
         <div className="space-y-6">
           <div>
-            <label className="block text-xs font-semibold uppercase text-amber-600 mb-2">1. Number of Diners</label>
-            <div className="flex items-center gap-3">
+            <label id="diners-label" className="block text-xs font-semibold uppercase text-amber-600 mb-2">1. Number of Diners</label>
+            {/* flex-wrap is load-bearing: five non-wrapping buttons are ~454px wide, and on a phone
+                that widens the layout viewport so the whole site renders zoomed out to ~83%. */}
+            <div className="flex flex-wrap items-center gap-3" role="group" aria-labelledby="diners-label">
               {[1, 2, 4, 6, 8].map(num => (
                 <button
                   key={num}
+                  type="button"
                   onClick={() => setDiners(num)}
+                  aria-pressed={diners === num}
                   className={`px-4 py-2 rounded font-bold text-sm transition ${
                     diners === num ? 'bg-amber-500 text-white' : 'bg-stone-100 text-stone-700 hover:bg-stone-200'
                   }`}
