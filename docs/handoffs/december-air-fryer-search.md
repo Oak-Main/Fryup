@@ -1,0 +1,1 @@
+Updated the air-fryer full English search and Recipe descriptions to reflect the published packet. The packet serves two in 35 minutes, stages the meat and potatoes in the basket, and finishes the eggs in a pan. Verify the description and Recipe JSON-LD at /recipes/air-fryer-full-english-breakfast/.
