@@ -15,3 +15,8 @@ Establish information architecture, route maps, structured data schemas, and des
 
 ## Acceptance Status
 PASS — Phase 2 complete. Proceed to Phase 3 (Content Production) and Phase 4 (Visual Production).
+
+
+## December 1 search follow-up
+
+Checked the eight highest-impression recipe pages that still used generic search copy against their published packets. Updated their HTML/social descriptions using the actual ingredients, methods and timings. Verify all eight in the production HTML after the Pages build.
