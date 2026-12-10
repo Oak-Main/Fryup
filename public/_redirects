@@ -1,0 +1,4 @@
+# Cloudflare Pages redirects.
+# The sitemap lives at /sitemap-index.xml (declared in robots.txt); crawlers
+# that guess /sitemap.xml get sent there.
+/sitemap.xml /sitemap-index.xml 301
