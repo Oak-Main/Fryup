@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { packetJsonld, renderPacketArticle, type Packet } from '../../src/lib/packet-render';
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 // A real packet from the rollout set — the transforms must hold on actual
@@ -64,6 +64,24 @@ describe('renderPacketArticle (judge-fix regressions)', () => {
     // hero and CARD figures survive (they carry real imgs)
     expect(html).toContain('data-block="hero"');
     expect(html).toContain('data-shot="CARD"');
+  });
+
+  it('keeps caption-only method steps and the Method jump target', () => {
+    const folder = new URL('../../src/content/packets/', import.meta.url);
+    const fixtures = readdirSync(folder).filter((file) => file.endsWith('.json'));
+    expect(fixtures.length).toBeGreaterThan(0);
+    for (const file of fixtures) {
+      const packet = JSON.parse(readFileSync(new URL(file, folder), 'utf8')) as Packet;
+      const html = renderPacketArticle(packet, hero);
+      const stepFigure = /<figure data-block="step"[^>]*>[\s\S]*?<\/figure>/g;
+      const sourceSteps = (packet.skeleton.match(stepFigure) ?? []).map((step) =>
+        step.replace(/<img src="\/assets\/recipes\/"[^>]*>/g, '')
+      );
+      expect(sourceSteps.length, file).toBeGreaterThan(0);
+      expect(html.match(stepFigure), file).toEqual(sourceSteps);
+      expect(html, file).toContain('href="#rpc-method"');
+      expect(html, file).toContain('id="rpc-method"');
+    }
   });
 
   it('uses the recipe title as hero alt, not composer boilerplate', () => {

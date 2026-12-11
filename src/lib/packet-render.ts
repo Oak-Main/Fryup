@@ -51,7 +51,8 @@ export function renderPacketArticle(packet: Packet, hero: HeroSpec): string {
   // Real-only media: figures left without an image (placeholder shots) are
   // removed whole — their captions are composer spec, not reader content,
   // and empty figures render stray gaps via [data-block] margins.
-  body = body.replace(/<figure data-(?:shot|block)="[^"]*"[^>]*>(?:(?!<img[\s\S])[\s\S])*?<\/figure>/g, '')
+  // Method steps are also figures and can contain only authored captions.
+  body = body.replace(/<figure data-(?:shot="[^"]*"|block="pre-card-glamour")[^>]*>(?:(?!<img[\s\S])[\s\S])*?<\/figure>/g, '')
   if (body.includes('src="/assets/recipes/"'))
     throw new Error(`packet drift: ${packet.meta.slug} placeholder survived full-tag strip`)
   if (/<figcaption>[^<]*must match the card/i.test(body))
