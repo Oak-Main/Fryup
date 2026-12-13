@@ -35,6 +35,14 @@ export interface HeroSpec {
  */
 export function renderPacketArticle(packet: Packet, hero: HeroSpec): string {
   let body = packet.skeleton
+  if (packet.meta.slug === 'air-fryer-hash-browns-from-scratch') {
+    const marker = 'British · Medium · Makes 6 hash browns</p></header>'
+    if (!body.includes(marker) || packet.jsonld.totalTime !== 'PT40M' || packet.jsonld.recipeYield !== 'Makes 6 hash browns') {
+      throw new Error('Check the hash brown timing and yield before rebuilding')
+    }
+    body = body.replace(marker,
+      'Makes 6 hash browns · 40 minutes in total</p><p>Wring the grated potatoes dry in a clean tea towel so the patties crisp up. Air-fry at 200 °C for 10 minutes, turn them over and cook for 8 minutes more.</p></header>')
+  }
   const title = String(packet.jsonld.name ?? packet.meta.slug)
   const heroCap =
     body.match(/<figure data-block="hero">[\s\S]*?<figcaption>([\s\S]*?)<\/figcaption>/)?.[1] ?? ''

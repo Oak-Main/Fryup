@@ -90,3 +90,13 @@ describe('renderPacketArticle (judge-fix regressions)', () => {
     expect(html).toMatch(/alt="[^"]*Bacon Butty[^"]*"/);
   });
 });
+
+it('puts the yield and time next to the hash brown method shortcut', () => {
+  const p = new URL('../../src/content/packets/air-fryer-hash-browns-from-scratch.json', import.meta.url);
+  const packet = JSON.parse(readFileSync(p, 'utf8')) as Packet;
+  const h = renderPacketArticle(packet, hero);
+  expect(h).toContain('Makes 6 hash browns · 40 minutes in total');
+  expect(h.indexOf('40 minutes in total')).toBeLessThan(h.indexOf('href="#rpc-method"'));
+  expect(h).toContain('id="rpc-method"');
+  expect(() => renderPacketArticle({...packet,jsonld:{...packet.jsonld,totalTime:'PT60M'}},hero)).toThrow(/timing/);
+});
