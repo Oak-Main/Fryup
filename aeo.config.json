@@ -1,0 +1,195 @@
+{
+  "version": 2,
+  "master_checks": true,
+  "origin": "https://fryup.uk",
+  "name": "Fryup.UK",
+  "description": "British English-breakfast publication with 84 metric UK recipes, an 18-minute T-minus synchronized plate planner, UK FSA pork safety checks, and verified USDA FoodData Central raw-ingredient nutrition references.",
+  "dist_dir": "dist",
+  "stale_blacklist": [
+    "FDC 170368",
+    "170368",
+    "grilled chicken filet sandwich",
+    "FDC 2508470",
+    "AVOCADO MASH WITH SEA SALT & BLACK PEPPER"
+  ],
+  "canonical_facts": [
+    {
+      "id": "usda-fdc-170457-raw-tomato",
+      "value": "18 kcal, 0.88 g protein, 0.20 g fat, 3.89 g carbs",
+      "jurisdiction": "US-UK",
+      "applies_to": "USDA FoodData Central SR Legacy FDC 170457 (Tomatoes, red, ripe, raw, year round average) per 100 g for Grilled Tomato Halves",
+      "effective_on": "2026-12-14",
+      "source_title": "USDA FoodData Central FDC 170457",
+      "source_url": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+      "verified_on": "2026-12-14"
+    },
+    {
+      "id": "uk-fsa-pork-core-temp",
+      "value": "70°C for 2 minutes or 75°C instantaneous",
+      "jurisdiction": "UK",
+      "applies_to": "UK Food Standards Agency (FSA) safe core cooking temperature for pork sausages with juices running clear",
+      "effective_on": "2026-01-01",
+      "source_title": "UK Food Standards Agency Cooking Your Food Safely",
+      "source_url": "https://www.food.gov.uk/safety-hygiene/cooking-your-food",
+      "verified_on": "2026-12-14"
+    }
+  ],
+  "pages": [
+    {
+      "id": "home",
+      "path": "/",
+      "file": "index.html",
+      "title": "Fryup.UK — The Proper Fry-Up, Made at Home",
+      "description": "84 British breakfast recipes, 18-minute T-minus synchronized skillet schedule, UK FSA safety checks, and verified USDA FDC raw-ingredient nutrition."
+    },
+    {
+      "id": "build-your-fry-up",
+      "path": "/build-your-fry-up/",
+      "file": "build-your-fry-up/index.html",
+      "title": "Build Your Fry-Up — Plate Builder & Timing Calculator",
+      "description": "Interactive Full English plate planner generating T-18 to T-0 minute synchronized schedules, metric UK weights, and verified USDA FDC references."
+    },
+    {
+      "id": "fry-up-timer",
+      "path": "/fry-up-timer/",
+      "file": "fry-up-timer/index.html",
+      "title": "Synchronized Fry-Up Multi-Timer",
+      "description": "Parallel browser countdown clocks for sausages, hash browns, black pudding, back bacon, and runny-yolk fried eggs."
+    },
+    {
+      "id": "recipes",
+      "path": "/recipes/",
+      "file": "recipes/index.html",
+      "title": "All 84 English Breakfast Recipes",
+      "description": "Complete library of 84 British breakfast recipes across 6 categories with metric UK weights and UK FSA safety guidance."
+    },
+    {
+      "id": "recipes-full-plates",
+      "path": "/recipes/full-plates/",
+      "file": "recipes/full-plates/index.html",
+      "title": "Full Plates Recipes",
+      "description": "Traditional Full English, Sunday brunch, air-fryer, and oven tray-bake breakfast plates."
+    },
+    {
+      "id": "recipes-proteins",
+      "path": "/recipes/proteins/",
+      "file": "recipes/proteins/index.html",
+      "title": "Proteins Recipes",
+      "description": "Cumberland and Lincolnshire sausages, British back bacon, Bury black pudding, and gammon masterclasses."
+    },
+    {
+      "id": "recipes-eggs-and-vegetables",
+      "path": "/recipes/eggs-&-vegetables/",
+      "file": "recipes/eggs-&-vegetables/index.html",
+      "title": "Eggs & Vegetables Recipes",
+      "description": "Crispy-edged fried eggs, poached and scrambled eggs, buttered mushrooms, grilled tomatoes, and British baked beans."
+    },
+    {
+      "id": "recipes-potatoes-and-breads",
+      "path": "/recipes/potatoes-&-breads/",
+      "file": "recipes/potatoes-&-breads/index.html",
+      "title": "Potatoes & Breads Recipes",
+      "description": "Homemade hash browns, bubble and squeak, fried bread, crumpets, and English muffins."
+    },
+    {
+      "id": "recipes-modern-fry-ups",
+      "path": "/recipes/modern-fry-ups/",
+      "file": "recipes/modern-fry-ups/index.html",
+      "title": "Modern Fry-Ups Recipes",
+      "description": "Air-fryer, lighter, higher-protein, gluten-free, vegetarian, and vegan British breakfast adaptations."
+    },
+    {
+      "id": "recipes-condiments-and-drinks",
+      "path": "/recipes/condiments-&-drinks/",
+      "file": "recipes/condiments-&-drinks/index.html",
+      "title": "Condiments & Drinks Recipes",
+      "description": "Homemade brown sauce, tomato ketchup, mushroom ketchup, breakfast chutney, and Builder's tea."
+    },
+    {
+      "id": "recipe-classic-full-english",
+      "path": "/recipes/classic-full-english-breakfast/",
+      "file": "recipes/classic-full-english-breakfast/index.html",
+      "title": "Classic Full English Breakfast Recipe",
+      "description": "Traditional cast-iron Full English breakfast with sausages, back bacon, black pudding, eggs, beans, mushrooms, and tomatoes."
+    },
+    {
+      "id": "recipe-cumberland-sausage",
+      "path": "/recipes/cumberland-sausage-fry-up/",
+      "file": "recipes/cumberland-sausage-fry-up/index.html",
+      "title": "Cumberland Sausage Fry-Up Recipe",
+      "description": "Peppery Cumberland sausages seared slowly in cast iron to UK FSA 70°C/2 min or 75°C core safety."
+    },
+    {
+      "id": "recipe-grilled-tomatoes",
+      "path": "/recipes/grilled-breakfast-tomatoes/",
+      "file": "recipes/grilled-breakfast-tomatoes/index.html",
+      "title": "Grilled Breakfast Tomatoes Recipe",
+      "description": "Caramelised breakfast tomato halves cooked cut-side down without watering out the plate."
+    },
+    {
+      "id": "recipe-baked-beans",
+      "path": "/recipes/homemade-british-style-baked-beans/",
+      "file": "recipes/homemade-british-style-baked-beans/index.html",
+      "title": "Homemade British-Style Baked Beans Recipe",
+      "description": "Rich tomato-sauced British breakfast beans simmered until glossy."
+    },
+    {
+      "id": "recipe-homemade-hash-browns",
+      "path": "/recipes/homemade-hash-browns/",
+      "file": "recipes/homemade-hash-browns/index.html",
+      "title": "Homemade Hash Browns Recipe",
+      "description": "Crisp grated potato patties wrung dry and pan-fried golden."
+    },
+    {
+      "id": "recipe-air-fryer-full-english",
+      "path": "/recipes/air-fryer-full-english-breakfast/",
+      "file": "recipes/air-fryer-full-english-breakfast/index.html",
+      "title": "Air-Fryer Full English Breakfast Recipe",
+      "description": "Staged air-fryer British breakfast with crisp sausages, bacon, tomatoes, and hash browns."
+    },
+    {
+      "id": "recipe-black-pudding",
+      "path": "/recipes/proper-pan-fried-black-pudding/",
+      "file": "recipes/proper-pan-fried-black-pudding/index.html",
+      "title": "Proper Pan-Fried Black Pudding Recipe",
+      "description": "Bury black pudding slices seared crisp outside and tender inside."
+    },
+    {
+      "id": "recipe-back-bacon",
+      "path": "/recipes/pan-fried-british-back-bacon/",
+      "file": "recipes/pan-fried-british-back-bacon/index.html",
+      "title": "Pan-Fried British Back Bacon Recipe",
+      "description": "Dry-cured smoked back bacon started cold to render fat crisp without drying the loin."
+    },
+    {
+      "id": "recipe-crispy-fried-eggs",
+      "path": "/recipes/crispy-edged-fried-eggs/",
+      "file": "recipes/crispy-edged-fried-eggs/index.html",
+      "title": "Crispy-Edged Fried Eggs Recipe",
+      "description": "British Lion free-range eggs fried for lacy crisp edges, set whites, and runny yolks."
+    },
+    {
+      "id": "recipe-traditional-fried-bread",
+      "path": "/recipes/traditional-fried-bread/",
+      "file": "recipes/traditional-fried-bread/index.html",
+      "title": "Traditional Fried Bread Recipe",
+      "description": "Thick farmhouse white bread fried golden in rendered bacon fat."
+    }
+  ],
+  "fanout_queries": [
+    {
+      "query": "How do I time an 18-minute synchronized Full English breakfast across sausages, hash browns, back bacon, black pudding, beans, tomatoes, and fried eggs?",
+      "page_id": "build-your-fry-up"
+    }
+  ],
+  "vector_targets": [
+    {
+      "path": "/build-your-fry-up/",
+      "file": "build-your-fry-up/index.html",
+      "section_id": "synchronized-full-english-cook-schedule",
+      "queries": [
+        "How do I time an 18-minute synchronized Full English breakfast across sausages, hash browns, back bacon, black pudding, beans, tomatoes, and fried eggs?"
+      ]
+    }
+  ]
+}

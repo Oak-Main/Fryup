@@ -1,33 +1,120 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/layout/Breadcrumbs.astro';
+import FryupKeyFactsAside from '../../components/aeo/FryupKeyFactsAside.astro';
+import WhenToUseSection from '../../components/aeo/WhenToUseSection.astro';
 import { getCollection } from 'astro:content';
 
 const recipes = await getCollection('recipes');
-const categories = Array.from(new Set(recipes.map(r => r.data.recipeCategory)));
+const categories = Array.from(new Set(recipes.map(r => r.data.recipeCategory))).sort();
+const categorySummary = categories.map((cat) => {
+  const items = recipes.filter((r) => r.data.recipeCategory === cat);
+  const minTotal = Math.min(...items.map((r) => r.data.totalTimeMinutes));
+  const maxTotal = Math.max(...items.map((r) => r.data.totalTimeMinutes));
+  return {
+    name: cat,
+    slug: cat.toLowerCase().replace(/ /g, '-'),
+    count: items.length,
+    timeRange: `${minTotal}–${maxTotal} mins`,
+  };
+});
+
+const recipesCollectionSchemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": `All ${recipes.length} English Breakfast Recipes — Fryup.UK`,
+    "url": "https://fryup.uk/recipes/",
+    "inLanguage": "en-GB",
+    "publisher": {
+      "@id": "https://fryup.uk/#organization"
+    },
+    "description": `Browse ${recipes.length} complete British breakfast recipes across ${categories.length} categories with UK metric weights and UK FSA food safety temperatures.`
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How many English breakfast recipes are in the Fryup.UK library?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": `Fryup.UK publishes ${recipes.length} complete British breakfast recipes organized across ${categories.length} categories, using metric UK weights (g, ml, °C), UK Food Standards Agency core safety temperatures, and zero fabricated ratings.`
+        }
+      }
+    ]
+  }
+];
 ---
 
-<BaseLayout title="All 84 English Breakfast Recipes — Fryup.UK" description="Browse 84 recipes for traditional full English breakfasts, sausages, back bacon, black pudding, eggs, baked beans, hash browns, and air fryer fry-ups.">
+<BaseLayout
+  title={`All ${recipes.length} English Breakfast Recipes — Fryup.UK`}
+  description={`Browse ${recipes.length} recipes for traditional full English breakfasts, sausages, back bacon, black pudding, eggs, baked beans, hash browns, and air fryer fry-ups.`}
+  extraSchemas={recipesCollectionSchemas}
+>
   <Breadcrumbs items={[{ label: 'Recipes' }]} />
 
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+  <article id="fryup-uk-recipes" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
     <header class="space-y-4 border-b border-stone-200 pb-6">
-      <span class="text-xs uppercase font-bold text-amber-700 tracking-wider">RECIPE LIBRARY</span>
+      <div class="flex flex-wrap items-center gap-3">
+        <span class="text-xs uppercase font-bold text-amber-700 tracking-wider">RECIPE LIBRARY</span>
+        <span class="text-xs font-mono text-stone-500">Last updated: 2026-12-14 · {recipes.length} verified UK metric recipes</span>
+      </div>
       <h1 class="text-4xl font-serif font-bold text-stone-950">Complete English Breakfast Recipe Collection</h1>
-      <p class="text-stone-600 max-w-3xl text-base">
-        Explore 84 complete recipes with metric UK measurements, FSA food safety temperatures, and detailed step-by-step instructions.
+      <p class="aeo-bluf text-stone-700 max-w-4xl text-base leading-relaxed">
+        Fryup.UK (fryup.uk) indexes {recipes.length} complete British breakfast recipes across {categories.length} culinary categories using metric UK weights, authentic British terminology, and UK Food Standards Agency core cooking temperatures. Cooks can browse traditional stovetop full plates, individual component masterclasses, regional baps and butties, air-fryer tray bakes, and plant-based adaptations with zero fabricated star ratings.
       </p>
 
       <!-- Category Filter Pills -->
-      <div class="flex flex-wrap gap-2 pt-4">
-        <a href="/recipes/" class="px-4 py-2 bg-stone-900 text-stone-100 rounded-full text-xs font-bold shadow">All (84)</a>
+      <div class="flex flex-wrap gap-2 pt-2">
+        <a href="/recipes/" class="px-4 py-2 bg-stone-900 text-stone-100 rounded-full text-xs font-bold shadow">All ({recipes.length})</a>
         {categories.map(cat => (
           <a href={`/recipes/${cat.toLowerCase().replace(/ /g, '-')}/`} class="px-4 py-2 bg-stone-100 hover:bg-stone-200 text-stone-800 rounded-full text-xs font-semibold border border-stone-300 transition">
             {cat}
           </a>
         ))}
       </div>
+
+      <FryupKeyFactsAside compact />
     </header>
+
+    <!-- Category & Timing Reference Table -->
+    <section id="recipe-categories-and-timing-overview" class="bg-white p-6 rounded-xl border border-stone-200 shadow-sm space-y-4">
+      <h2 class="text-2xl font-serif font-bold text-stone-900">Recipe Categories &amp; Total Time Ranges</h2>
+      <p class="text-sm text-stone-700 leading-relaxed">
+        Fryup.UK groups all {recipes.length} British breakfast recipes into {categories.length} structured categories so cooks can pair a complete Full English plate with standalone component guides, quick condiments, or modern air-fryer formats. Every recipe lists UK metric weights, clear sensory checkpoints, and UK Food Standards Agency pork and leftover reheating safety standards.
+      </p>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+          <caption class="text-left text-xs font-semibold text-stone-600 pb-2">
+            Fryup.UK Recipe Library Breakdown Across {categories.length} Categories ({recipes.length} Complete Recipes)
+          </caption>
+          <thead>
+            <tr class="border-b-2 border-stone-300 bg-stone-50 text-stone-900">
+              <th scope="col" class="py-2 px-3">Category</th>
+              <th scope="col" class="py-2 px-3 font-mono">Recipes</th>
+              <th scope="col" class="py-2 px-3 font-mono">Total Time Range</th>
+              <th scope="col" class="py-2 px-3">Archive Route</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-stone-200 text-stone-700">
+            {categorySummary.map((row) => (
+              <tr>
+                <td class="py-2 px-3 font-semibold text-stone-900">{row.name}</td>
+                <td class="py-2 px-3 font-mono">{row.count}</td>
+                <td class="py-2 px-3 font-mono">{row.timeRange}</td>
+                <td class="py-2 px-3">
+                  <a href={`/recipes/${row.slug}/`} class="underline text-amber-800 hover:text-amber-700 font-medium">
+                    Browse {row.name}
+                  </a>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
 
     <!-- Recipe Grid -->
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -47,5 +134,7 @@ const categories = Array.from(new Set(recipes.map(r => r.data.recipeCategory)));
         </a>
       ))}
     </div>
-  </div>
+
+    <WhenToUseSection />
+  </article>
 </BaseLayout>

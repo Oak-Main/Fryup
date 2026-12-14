@@ -55,7 +55,7 @@ export default function FryUpTimer() {
       <div className="flex items-center justify-between border-b border-stone-200 pb-4 mb-6">
         <div>
           <span className="text-xs uppercase font-semibold text-amber-600 tracking-wider">Multi-Item Cooking Timer</span>
-          <h1 className="text-2xl font-serif font-bold text-stone-900">Synchronized Fry-Up Multi-Timer</h1>
+          <h2 className="text-2xl font-serif font-bold text-stone-900">Synchronized Fry-Up Multi-Timer</h2>
         </div>
       </div>
 

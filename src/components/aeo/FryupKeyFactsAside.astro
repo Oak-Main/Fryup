@@ -1,0 +1,41 @@
+---
+interface Props {
+  compact?: boolean;
+}
+const { compact = false } = Astro.props;
+---
+
+<aside
+  aria-label="Key facts"
+  class={`aeo-key-facts bg-stone-100 border border-stone-200 rounded-xl ${compact ? 'p-4 text-xs' : 'p-5 sm:p-6 text-sm'} text-stone-800`}
+>
+  <h2 class="text-xs font-bold uppercase tracking-wider text-amber-800 mb-3 font-sans">
+    Key Facts &amp; Primary Sources
+  </h2>
+  <ul class="space-y-2 list-disc list-inside leading-relaxed">
+    <li>
+      <strong>84 complete British breakfast recipes</strong> across six categories using UK metric weights (<code>g</code>, <code>ml</code>, <code>°C</code>) with zero fabricated ratings —{' '}
+      <a href="https://fryup.uk/recipes/" class="underline font-semibold text-amber-900 hover:text-amber-700">
+        Fryup.UK Recipe Library
+      </a>.
+    </li>
+    <li>
+      <strong>18-minute T-minus synchronized skillet clock</strong> aligning a 30 cm cast-iron pan with a 100°C warming oven so every component arrives hot together —{' '}
+      <a href="https://fryup.uk/build-your-fry-up/" class="underline font-semibold text-amber-900 hover:text-amber-700">
+        Build Your Fry-Up Calculator
+      </a>.
+    </li>
+    <li>
+      <strong>Verified USDA FoodData Central raw-ingredient nutrition</strong>: Grilled Tomato Halves bind to <code>FDC 170457</code> (18 kcal, 0.88 g protein, 0.20 g fat, 3.89 g carbs per 100 g) and British Baked Beans bind to <code>FDC 2707390</code> (105 kcal per 100 g); unverified components stay blank rather than estimated —{' '}
+      <a href="https://fdc.nal.usda.gov/food-details/170457/nutrients" target="_blank" rel="noopener noreferrer" class="underline font-semibold text-amber-900 hover:text-amber-700">
+        USDA FoodData Central FDC 170457
+      </a>.
+    </li>
+    <li>
+      <strong>UK Food Standards Agency (FSA) pork core safety</strong>: cook Cumberland and pork sausages to 70°C for 2 minutes or 75°C instantaneous core temperature with juices running clear —{' '}
+      <a href="https://www.food.gov.uk/safety-hygiene/cooking-your-food" target="_blank" rel="noopener noreferrer" class="underline font-semibold text-amber-900 hover:text-amber-700">
+        UK FSA Cooking Guidance
+      </a>.
+    </li>
+  </ul>
+</aside>

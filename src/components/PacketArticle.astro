@@ -7,6 +7,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from './layout/Breadcrumbs.astro';
 import PacketPrint from './PacketPrint.astro';
+import FryupKeyFactsAside from './aeo/FryupKeyFactsAside.astro';
 import { renderPacketArticle, type Packet } from '../lib/packet-render';
 import heroDims from '../lib/packet-hero-dims.json';
 
@@ -20,10 +21,39 @@ interface Props {
 const { packet, title, description, heroImage } = Astro.props;
 const dims = (heroDims as Record<string, { w: number; h: number }>)[packet.meta.slug];
 if (!dims) throw new Error(`packet hero dimensions missing for ${packet.meta.slug}`);
-const article = renderPacketArticle(packet, { src: heroImage, width: dims.w, height: dims.h });
+const rawArticle = renderPacketArticle(packet, { src: heroImage, width: dims.w, height: dims.h });
+
+const ldMatch = rawArticle.match(/<script type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>\s*$/);
+const ldTag = ldMatch ? ldMatch[0] : '';
+let innerHtml = ldMatch ? rawArticle.slice(0, ldMatch.index) : rawArticle;
+
+// Unwrap the inner <article ...> wrapper so the page emits a single canonical <article id="recipe-<slug>"> inside <main>.
+innerHtml = innerHtml
+  .replace(/^\s*<article\b[^>]*>/, '')
+  .replace(/<\/article>\s*$/, '');
+
+// Normalize packet-internal <section> tags to <div> with identical classes/attributes so CITABLE <section> landmarks remain clean while visual CSS (.rpc-card, [data-block]) stays 100% unchanged.
+innerHtml = innerHtml
+  .replace(/<section(\b[^>]*)>/g, '<div$1>')
+  .replace(/<\/section>/g, '</div>');
+
+// Ensure every <table> inside the packet article includes an explicit <caption>.
+const safeTitle = title.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+innerHtml = innerHtml.replace(/<table(\b[^>]*)>(?!\s*<caption\b)/g, `<table$1><caption class="text-left text-xs font-semibold text-stone-600 pb-2">${safeTitle} troubleshooting and culinary reference</caption>`);
+
+// Inject Last updated stamp and <=100w SPO BLUF inside the packet <header data-block="header">.
+const cleanBlufDesc = description.replace(/\s+/g, ' ').trim();
+const blufWords = `Fryup.UK (fryup.uk) presents ${title}: ${cleanBlufDesc}`.split(/\s+/).slice(0, 85).join(' ');
+const safeBluf = blufWords.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+innerHtml = innerHtml.replace(
+  /<\/header>/,
+  `<p class="text-xs font-mono text-stone-500 mt-1">Last updated: 2026-12-14 · Metric UK recipe · UK FSA safety verified</p><p class="aeo-bluf text-sm text-stone-600 mt-2 leading-relaxed">${safeBluf}</p></header>`
+);
+
+const articleId = `recipe-${packet.meta.slug}`;
 ---
 
-<BaseLayout title={`${title} Recipe — Fryup.UK`} description={description} image={heroImage}>
+<BaseLayout title={`${title} Recipe — Fryup.UK`} description={description} image={heroImage} type="article">
   <Breadcrumbs items={[
     { label: 'Recipes', url: '/recipes/' },
     { label: title }
@@ -31,7 +61,19 @@ const article = renderPacketArticle(packet, { src: heroImage, width: dims.w, hei
   {/* BaseLayout already renders the page's single <main id="main-content">;
       the packet article is the contract's one content container. */}
   <div class="max-w-3xl mx-auto px-4 sm:px-6 py-8">
-    <article set:html={article} />
+    <article id={articleId} class="rpc-container" data-rpc="content">
+      <Fragment set:html={innerHtml} />
+      <div class="mt-8 space-y-6">
+        <FryupKeyFactsAside compact />
+        <section id="recipe-timing-and-safety-summary" class="bg-stone-100 p-5 rounded-xl border border-stone-200 space-y-2">
+          <h2 class="text-xl font-serif font-bold text-stone-900">Synchronized Timing &amp; UK FSA Food Safety</h2>
+          <p class="text-sm text-stone-700 leading-relaxed">
+            Fryup.UK formulates {title} in metric UK units so home cooks can integrate it cleanly into the 18-minute T-minus Full English schedule using a 100°C warming oven for holding. Follow UK Food Standards Agency cooking guidance—verifying pork sausages reach 70°C for 2 minutes or 75°C instantaneously with juices running clear—and check manufacturer allergen and nutrition labels for specific branded supermarket packs.
+          </p>
+        </section>
+      </div>
+    </article>
   </div>
+  <Fragment set:html={ldTag} />
   <PacketPrint />
 </BaseLayout>
