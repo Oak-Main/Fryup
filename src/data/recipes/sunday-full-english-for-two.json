@@ -1,0 +1,363 @@
+{
+  "id": "077",
+  "slug": "sunday-full-english-for-two",
+  "status": "published",
+  "titleEn": "Sunday Full English for Two",
+  "titleRegional": "Sunday Fry-Up for Two",
+  "pronunciationEn": "[sunday full english for two (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full English home and caff breakfast cookery (England (Traditional Caff & Farmhouse)), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "Sunday Full English for Two (Full English, England (Traditional Caff & Farmhouse)) cooks in 60 minutes (20 min prep, 40 min cook) using dual UK metric and US imperial precision with UK FSA thermal checks.",
+  "headnote": "The leisure version: the full English cooked when nobody has anywhere to be, with the additions that only a slow morning justifies — bacon taken to full shatter over low heat, tomatoes roasted to jam, homemade beans if the tin isn't good enough, crumpets or muffins fork-split and toasted in the bacon fat, and the eggs done as a proper basted finale. This is the same architecture as the classic master, but unhurried: the timing map runs to an hour, the heat runs lower throughout, and the plate earns one extra component for its patience. Where the café fry-up optimises speed, the Sunday version optimises depth — every component gets the extra minutes that turn good into memorable, and the two of you sit down to a plate that took a morning and deserved it.",
+  "course": "complete-regional-plates-and-brews",
+  "legacyCategory": "full-plates",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 20,
+    "cookMinutes": 40,
+    "passiveMinutes": 0,
+    "totalMinutes": 60
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The works",
+      "items": [
+        {
+          "metricQty": 320,
+          "metricUnit": "g",
+          "usQty": 11.3,
+          "usUnit": "oz",
+          "item": "pork sausages, pricked once each — a good butcher's Cumberland if the morning allows",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 300,
+          "metricUnit": "g",
+          "usQty": 10.6,
+          "usUnit": "oz",
+          "item": "rashers smoked back bacon",
+          "prepNote": "6 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "thick slices black pudding",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 220,
+          "metricUnit": "g",
+          "usQty": 7.8,
+          "usUnit": "oz",
+          "item": "large eggs",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 8.8,
+          "usUnit": "oz",
+          "item": "medium vine tomatoes, halved",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "chestnut mushrooms",
+          "prepNote": "halved",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 300,
+          "metricUnit": "g",
+          "usQty": 10.6,
+          "usUnit": "oz",
+          "item": "homemade British-style baked beans",
+          "prepNote": "or 200 g the best tinned beans you can buy",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 120,
+          "metricUnit": "g",
+          "usQty": 4.2,
+          "usUnit": "oz",
+          "item": "crumpets or 2 fork-split English muffins",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The slow additions",
+      "items": [
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "olive oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 20,
+          "metricUnit": "g",
+          "usQty": 0.71,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "plus extra for the crumpets",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "g",
+          "usQty": 0.11,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "(2 g) brown sugar",
+          "prepNote": "for the tomatoes",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "fresh thyme",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "ml",
+          "usQty": 0.7,
+          "usUnit": "tbsp",
+          "item": "mushroom ketchup",
+          "prepNote": "stirred into the beans",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To serve",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Brown breakfast sauce, tomato ketchup, builder's tea or proper coffee, and the Sunday paper",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "The slow-roasted tomatoes — 35 minutes at 160 °C",
+      "instruction": "Halve the tomatoes through the equator, salt them lightly, and rest cut-side up 10 minutes while the oven heats; blot. Sit them cut-face up in a small roasting dish with the oil, the sugar, the thyme, and a grind of pepper. Roast 30–35 minutes until deeply slumped, their cavities reduced to jam. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "timerMinutes": 10,
+      "sensoryCue": "the tomatoes have collapsed by a third, their edges wrinkled and lightly caramelised, and each cavity holds a thick spoonful of concentrated jam — the weekday blistered tomato taken to its fullest expression."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "The sausages — 15 minutes, gentle",
+      "instruction": "Prick each sausage once. Cook in a pan over medium-low heat (start them dry — good sausages need no oil), turning every 4 minutes, for 15 minutes until evenly, deeply browned. The sausages are done at 71 °C (160 °F) in the centre.",
+      "timerMinutes": 4,
+      "sensoryCue": "the skins are taut and browned all over, the meat inside is cooked through and still juicy — the slow turn giving no burst, no grey. Lift to the warm plate."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "The slow bacon — 10 minutes, then the pudding",
+      "instruction": "Pour off all but a thin slick of the sausage fat (keep what you pour — the crumpets want it). Lay in the bacon over medium-low and cook 4–5 minutes a side — slower than the café's, to a full amber glass on the fat and a deep rose on the eye. Add the black pudding slices for the final 6 minutes, 3 minutes a side.",
+      "timerMinutes": 5,
+      "sensoryCue": "the bacon's fat is translucent amber and shatters when tapped — the full shatter that only patience reaches — and the meat stays succulent; the pudding is dark-crusted and holding."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "The beans and mushrooms, in parallel — 10 minutes",
+      "instruction": "While the bacon runs, warm the beans in a small pan with the mushroom ketchup, at the barest simmer. Add the mushrooms to the bacon pan's free space for their last 8 minutes, turning once, until browned and glossed.",
+      "timerMinutes": 8,
+      "sensoryCue": "the beans are darkened, savoury and thick; the mushrooms are browned whole-face, juicy within."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "Crumpets in the reserved fat, then the eggs — the final 8 minutes",
+      "instruction": "Take the pan's contents to the warm plates. Melt the butter with a spoon of the reserved sausage fat and fry the crumpets cut-face down 2–3 minutes until the torn surfaces crisp and drink; lift. Then the eggs into the remaining fat over medium heat, basted 2–3 minutes to the butter-basted master's spec — set whites, running yolks, lace edges.",
+      "timerMinutes": 3,
+      "sensoryCue": "the crumpet's fork-split face is golden and crisp with its fat-soaked pores; the eggs are fringed gold with liquid yolks — the plate's finale, as always."
+    },
+    {
+      "stepNumber": 6,
+      "phaseTitle": "Landing — the unhurried plate",
+      "instruction": "Plates out, warm: tomatoes first (their jam pooled), eggs crowned beside, bacon and sausage arranged, pudding and mushrooms at the sides, crumpets propped against the beans, sauce at the table. Tea or coffee poured, paper at hand.",
+      "sensoryCue": "the plate at arm's length says *occasion* — the jammy tomatoes and fat-fried crumpets marking it as the Sunday version, not the weekday's — and nothing has cooled, because the slow hour ended with a fast, choreographed 10 minutes."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Bacon tough, not shattering",
+      "rootCause": "Heat too high, cooked fast",
+      "immediateFix": "Medium-low, 4–5 minutes a side — amber takes patience"
+    },
+    {
+      "symptom": "Tomatoes dried to leather",
+      "rootCause": "Oven hot or over-run",
+      "immediateFix": "160 °C, 35 minutes; pull at the slump"
+    },
+    {
+      "symptom": "Everything hot except the crumpets",
+      "rootCause": "Cooked before the eggs, left standing",
+      "immediateFix": "Crumpets then eggs, in that order, as the last two acts"
+    },
+    {
+      "symptom": "Beans scorched in the small pan",
+      "rootCause": "Simmer too fierce",
+      "immediateFix": "The barest bubble and a stir every few minutes"
+    }
+  ],
+  "chefTips": [
+    "the Sunday version's sausages run 5 minutes longer than the café's because the heat runs lower — and they are better for it: rendered more fully, browned more evenly, the fat crisped rather than merely cooked. This is the whole philosophy of the leisure version in one component: same pan, ",
+    "the crumpet in bacon fat is this recipe's specific luxury, worth the whole hour: the fork-torn surface holds the rendered essence of the sausage and bacon in every honeycomb pore, and the 2–3 minute fry crisps the surface while the middle stays yielding. It is the fried bread's Sunday best",
+    "The reverse clock, relaxed edition: this version starts with the tomatoes (they want 35 minutes, not the weekday's 15), runs the bacon slow, and lets the beans simmer while everything else finishes. Total about an hour with the last 10 minutes busy and the first 40 minutes nearly",
+    "Warm the plates and set the table now — plates at the lowest oven (about 100 °C), sauce bottles out, the paper's good section chosen. The Sunday fry-up includes its own unhurried staging."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "butcherSpecKey": "cumberland-lincolnshire-sausages",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/sunday-full-english-for-two/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/sunday-full-english-for-two/hero-16x9.webp",
+    "card4x3": "/images/recipes/sunday-full-english-for-two/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/sunday-full-english-for-two/card-4x3.webp",
+    "square1x1": "/images/recipes/sunday-full-english-for-two/square-1x1.webp",
+    "ogCard": "/images/og/sunday-full-english-for-two.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Sunday Full English for Two cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/sunday-full-english-for-two/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

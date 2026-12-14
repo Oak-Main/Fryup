@@ -1,0 +1,381 @@
+{
+  "id": "001",
+  "slug": "air-fryer-full-english-breakfast",
+  "status": "published",
+  "titleEn": "Air-Fryer Full English Breakfast",
+  "titleRegional": "Air-Fryer Fry-Up",
+  "pronunciationEn": "[air-fryer full english breakfast (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Modern British Caff home and caff breakfast cookery (Modern British Kitchens), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The full English, rebuilt around the one machine half the nation now owns.  Done right — and the rightness is entirely in the staging — an air fryer produces a genuinely proper fry-up: bacon that stays flat and crisps like it came off a café griddle, sausages that burst with snap, black pudding with a sealed crust, hash browns that shed their greasiness, and tomatoes that blister and slump.",
+  "headnote": "The full English, rebuilt around the one machine half the nation now owns. Done right — and the rightness is entirely in the staging — an air fryer produces a genuinely proper fry-up: bacon that stays flat and crisps like it came off a café griddle, sausages that burst with snap, black pudding with a sealed crust, hash browns that shed their greasiness, and tomatoes that blister and slump. The eggs, alone, are better made in a pan; the air fryer's dry heat is a poor egg-cooker, and this recipe is honest about that. The doctrine is this: the air fryer is a small convection oven with a fan's worth of attitude, and a full English is a parade of components with different cooking times.",
+  "course": "complete-regional-plates-and-brews",
+  "legacyCategory": "full-plates",
+  "region": "vegetarian-vegan-and-modern-caff",
+  "countyOrigin": "Modern British Kitchens",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Naturally Gluten-Free",
+    "Air-Fryer"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "passiveMinutes": 0,
+    "totalMinutes": 35
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Air-Fryer Basket Temp",
+      "celsius": 190,
+      "fahrenheit": 375,
+      "note": "Preheat 3 minutes; stage sausages/potatoes ahead of bacon."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The meats",
+      "items": [
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "rashers smoked back bacon",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 320,
+          "metricUnit": "g",
+          "usQty": 11.3,
+          "usUnit": "oz",
+          "item": "pork sausages, pricked once each",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "thick slices black pudding",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The vegetables and potato",
+      "items": [
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "medium vine tomatoes, halved through the equator",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "chestnut mushrooms",
+          "prepNote": "halved if large",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 180,
+          "metricUnit": "g",
+          "usQty": 6.3,
+          "usUnit": "oz",
+          "item": "frozen hash browns, or the homemade ones, par-frozen",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "(5 ml) olive oil",
+          "prepNote": "for the mushrooms and tomatoes",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The eggs and bread (pan-finished)",
+      "items": [
+        {
+          "metricQty": 220,
+          "metricUnit": "g",
+          "usQty": 7.8,
+          "usUnit": "oz",
+          "item": "large eggs",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "g",
+          "usQty": 0.53,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "slices thick white bread, or fried bread's civilian cousin",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Seasoning",
+      "items": [
+        {
+          "metricQty": 3,
+          "metricUnit": "g",
+          "usQty": 0.11,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "(3 g) brown sugar",
+          "prepNote": "for the tomatoes",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Brown breakfast sauce, to serve",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Sausages first — 12 minutes at 190 °C",
+      "instruction": "Lay the pricked sausages in the basket with space between them. Air fry 12 minutes, turning once at 6 minutes, until deep golden-brown with taut, glossy skins. Before serving, use a clean thermometer to check the middle of the thickest sausage reaches 75 °C (167 °F) for at least 30 seconds. Cook for longer if needed.",
+      "timerMinutes": 12,
+      "sensoryCue": "the skins are evenly browned and tight, the ends have split slightly at the pinhole, and a sausage cut across shows cooked, juicy, not-pink meat with clear juices running."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Add the bacon and black pudding — 8 minutes more",
+      "instruction": "At the sausages' 12-minute mark, rest the bacon rashers on top of the sausages (their fat bastes as it renders) and lay the black pudding slices beside them. Continue at 190 °C for 8 minutes, pulling the bacon out at 6 minutes — it finishes before the rest.",
+      "timerMinutes": 8,
+      "sensoryCue": "the bacon has rendered flat, its fat is crisp-edged and glassy, and the meaty eye stays rosy and just-set. The black pudding slices are crusted dark on their faces, holding their shape, with the fat beading at their surfaces — no crumbly collapse."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Hash browns and tomatoes — the parallel stage",
+      "instruction": "If your basket is roomy, nestle the hash browns and tomato halves (cut-face up, sprinkled with the sugar, salt, and a drop of oil each) among the sausages for the final 6–8 minutes. If not, pull the cooked meats to a covered plate, drop the temperature to 200 °C, and give the hash browns 8 minutes and the tomatoes 6, together.",
+      "timerMinutes": 8,
+      "sensoryCue": "the hash browns are deeply golden on both faces with lacy browned edges and no pale, steamy spots. The tomatoes have slumped, their cut faces blistered and jammy, their juices bubbled down to a glaze in the cavity."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Mushrooms — the last 5 minutes",
+      "instruction": "Toss the mushrooms with the teaspoon of oil and a pinch of salt, add them for the final 5 minutes of whichever stage is running, and shake the basket once halfway.",
+      "timerMinutes": 5,
+      "sensoryCue": "the mushrooms are browned and glossy, shrunk by a third, with no grey watery look — the fan has done the dry-then-fat browning in reverse, which suits the machine."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "The eggs, in the pan, while everything rests",
+      "instruction": "Melt the butter in a frying pan over medium heat and fry the 4 eggs to the butter-basted master's spec — 2–3 minutes, basting, yolks runny. Toast or pan-fry the bread in the leftover butter.",
+      "timerMinutes": 3,
+      "sensoryCue": "whites set, yolks liquid, lacy fringes where the butter worked — the pan's contribution, 4 minutes, the one the machine cannot make."
+    },
+    {
+      "stepNumber": 6,
+      "phaseTitle": "Assemble at once",
+      "instruction": "Everything lands on two warm plates: sausage, bacon, black pudding, hash brown, tomato, mushrooms, egg, toast, and the brown sauce on the side.",
+      "sensoryCue": "the plate test: every component hot at the same moment, the bacon still crackling, the yolk still running when cut — the synchronous landing that staging built."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Bacon steamed grey, never crisp",
+      "rootCause": "Overlapped rashers or machine runs cool",
+      "immediateFix": "Space the rashers; add 2 minutes; verify with an oven thermometer once"
+    },
+    {
+      "symptom": "Sausages split and leaked",
+      "rootCause": "Pricked a dozen times, or too hot",
+      "immediateFix": "One pin-prick; 190 °C, not 210 °C"
+    },
+    {
+      "symptom": "Black pudding crumbled to rubble",
+      "rootCause": "Thin slices or overcooked",
+      "immediateFix": "Slice 1.5 cm thick; pull with the bacon"
+    },
+    {
+      "symptom": "Hash browns pale and soft",
+      "rootCause": "Crowded, or added cold from frozen in a cool basket",
+      "immediateFix": "Preheat 2 minutes; room for air around each"
+    }
+  ],
+  "chefTips": [
+    "the bacon-on-sausages stack is the air fryer's version of the fat economy: the bacon renders its fat over everything below, and the circulating fan paints it around the basket. Pull the bacon at 6 minutes even if it looks pale — it crisps dramatically in the 2 minutes after it leaves the f",
+    "resisting the temptation to \"air fry\" the eggs is what separates the good version from the rubbery one. Ramekin-baked air-fryer eggs exist and are decent for a muffin, but the fried egg of a full English wants hot fat and a spatula. Four minutes of pan, borrowed while the basket rests, is ",
+    "Know your machine. Air fryers run 5–20 °C hotter than their setting suggests and basket sizes vary from 2 to 8 litres. The times below assume a 4–5 litre basket at a genuine 190 °C; if yours runs fierce, drop 10 °C or pull 2 minutes early at every stage. The first cook is a calib",
+    "Prick the sausages once with a pin — once, not repeatedly. A single pinhole vents the steam that would otherwise split the skin; a dozen holes drain the juiciness out."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "butcherSpecKey": "cumberland-lincolnshire-sausages",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "190 °C Preheat & Sausage First Load",
+      "tempC": 190,
+      "tempF": 375,
+      "textureCue": "Thick sausages and hash browns start 8 min ahead of bacon in single-layer basket.",
+      "imageAvif": "/images/process/air-fryer-full-english-breakfast/stage-1.avif",
+      "imageWebp": "/images/process/air-fryer-full-english-breakfast/stage-1.webp",
+      "alt": "Stage 1 staged air-fryer basket with sausages and hash browns"
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "T-10 Bacon, Pudding & Tomato Drop",
+      "tempC": 190,
+      "tempF": 375,
+      "textureCue": "Back bacon and tomatoes join half-cooked sausages so every piece browns evenly.",
+      "imageAvif": "/images/process/air-fryer-full-english-breakfast/stage-2.avif",
+      "imageWebp": "/images/process/air-fryer-full-english-breakfast/stage-2.webp",
+      "alt": "Stage 2 full staged air-fryer fry-up mid-cook"
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "75 °C / 30s Core & Crisp Finish",
+      "tempC": 75,
+      "tempF": 167,
+      "textureCue": "Sausages probe 75 C for 30s; paired with fresh skillet egg and warm beans.",
+      "imageAvif": "/images/process/air-fryer-full-english-breakfast/stage-3.avif",
+      "imageWebp": "/images/process/air-fryer-full-english-breakfast/stage-3.webp",
+      "alt": "Stage 3 finished crisp air-fryer Full English breakfast"
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/air-fryer-full-english-breakfast/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/air-fryer-full-english-breakfast/hero-16x9.webp",
+    "card4x3": "/images/recipes/air-fryer-full-english-breakfast/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/air-fryer-full-english-breakfast/card-4x3.webp",
+    "square1x1": "/images/recipes/air-fryer-full-english-breakfast/square-1x1.webp",
+    "ogCard": "/images/og/air-fryer-full-english-breakfast.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Air-Fryer Full English Breakfast cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/air-fryer-full-english-breakfast/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

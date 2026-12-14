@@ -1,0 +1,223 @@
+{
+  "id": "075",
+  "slug": "soft-scrambled-eggs",
+  "status": "published",
+  "titleEn": "Soft Scrambled Eggs",
+  "titleRegional": "Soft Scrambled Eggs",
+  "pronunciationEn": "[soft scrambled eggs (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full English home and caff breakfast cookery (England (Traditional Caff & Farmhouse)), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The café's soft scramble — eggs cooked low and slow with a knob of butter, stirred constantly, and pulled off the heat before they look done — is the Full English's gentlest component and its most commonly ruined.  The British café standard runs moister and creamier than the American scramble, the curds large and glossy rather than small and dry, and the technique is one discipline: low heat, constant motion, and the early pull.",
+  "headnote": "The café's soft scramble — eggs cooked low and slow with a knob of butter, stirred constantly, and pulled off the heat before they look done — is the Full English's gentlest component and its most commonly ruined. The British café standard runs moister and creamier than the American scramble, the curds large and glossy rather than small and dry, and the technique is one discipline: low heat, constant motion, and the early pull. This master writes the café's version at its own scale. Grounded in the Full English breakfast canon (England (Traditional Caff & Farmhouse)), this formulation balances cast-iron heat control, clear dual UK metric and US imperial measurements, and practical expat pantry notes so home cooks anywhere deliver proper British caff texture without guesswork.",
+  "course": "eggs-and-dairy",
+  "legacyCategory": "eggs-&-vegetables",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Eggs",
+    "Milk"
+  ],
+  "timings": {
+    "prepMinutes": 2,
+    "cookMinutes": 5,
+    "passiveMinutes": 0,
+    "totalMinutes": 7
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The eggs",
+      "items": [
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "large eggs",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 20,
+          "metricUnit": "g",
+          "usQty": 0.71,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "white pepper (the café's choice",
+          "prepNote": "the black",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "single cream (optional",
+          "prepNote": "the richer café",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Stage 1",
+      "instruction": "The low-and-slow scramble. The butter in a nonstick pan over the lowest heat until it foams; the beaten eggs poured in; and the stir beginning immediately — a silicone spatula drawn across the pan's bottom in slow, continuous figure-eights. to set in soft, glossy curds that move as a mass rather than as individual pieces — the curds should be large and wet-looking, the mixture still loose, because the carryover will finish them.",
+      "sensoryCue": "after 3–4 minutes, the eggs have begun"
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Stage 2",
+      "instruction": "The early pull — the technique's one law. The eggs pulled off the heat when they still look slightly underdone — wet and glossy on the surface, the curds barely holding their shape. soft, the curds large and creamy, and the residual heat's final 30 seconds (on the warm plate, not the pan) brings them to the café's standard: moist, tender, and just-set — never dry, never rubbery.",
+      "sensoryCue": "the eggs on the plate are glossy and"
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Stage 3",
+      "instruction": "Serve immediately on buttered toast, with the full English's other components beside if running the full plate. and faintly peppery — the café's soft scramble, complete.",
+      "sensoryCue": "the first forkful reads creamy, rich and evenly browned."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Watery grey weeping liquid under curds",
+      "rootCause": "Eggs were cooked past 78 °C, squeezing moisture out of tight proteins.",
+      "immediateFix": "Pull the pan off the hob while eggs still look 20% glossy; residual heat finishes them silky."
+    },
+    {
+      "symptom": "Dry rubbery cafeteria chunks",
+      "rootCause": "Pan sat over continuous high flame without stirring.",
+      "immediateFix": "Cycle the saucepan on and off low heat folding continuously in slow figure-eights."
+    },
+    {
+      "symptom": "Bland flat seasoning",
+      "rootCause": "Eggs salted only after plating rather than 5 minutes before cooking.",
+      "immediateFix": "Whisk fine sea salt into raw eggs 5 minutes ahead so salt dissolves and tenderises curds."
+    }
+  ],
+  "chefTips": [
+    "the early-pull law explained for the last time in this book (because the scrambled egg is where it matters most): eggs pulled when they look done are overdone by the time they reach the mouth, because the proteins continue setting in the bowl, on the plate, and on the fork. The café cook w",
+    "The eggs beaten just before cooking — over-beaten eggs",
+    "incorporate air that dissipates in the pan and toughens",
+    "The pan on the lowest heat — the scramble's entire"
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Egg Standard: British Lion Mark eggs are FSA-approved safe runny for all diners; non-Lion or unpasteurised US eggs should be cooked until whites and yolks are solid for vulnerable groups.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Pre-Salted Whisk & Cold Butter",
+      "tempC": 20,
+      "tempF": 68,
+      "textureCue": "Salted beaten eggs sit 5 min to keep curds tender; cold butter coats cold pan.",
+      "imageAvif": "/images/process/soft-scrambled-eggs/stage-1.avif",
+      "imageWebp": "/images/process/soft-scrambled-eggs/stage-1.webp",
+      "alt": "Stage 1 pre-salted egg whisking and cold butter pan prep"
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Low-Heat On-Off Ribbon Fold",
+      "tempC": 82,
+      "tempF": 180,
+      "textureCue": "Slow figure-eight silicone-spatula folds on and off low heat build glossy ribbons.",
+      "imageAvif": "/images/process/soft-scrambled-eggs/stage-2.avif",
+      "imageWebp": "/images/process/soft-scrambled-eggs/stage-2.webp",
+      "alt": "Stage 2 gentle low-heat curd formation for soft scrambled eggs"
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Pull Early for Glossy Custard Curd",
+      "tempC": 71,
+      "tempF": 160,
+      "textureCue": "Pulled slightly glossy off flame; residual heat finishes velvety curds on toast.",
+      "imageAvif": "/images/process/soft-scrambled-eggs/stage-3.avif",
+      "imageWebp": "/images/process/soft-scrambled-eggs/stage-3.webp",
+      "alt": "Stage 3 finished silky British soft scrambled eggs"
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/soft-scrambled-eggs/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/soft-scrambled-eggs/hero-16x9.webp",
+    "card4x3": "/images/recipes/soft-scrambled-eggs/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/soft-scrambled-eggs/card-4x3.webp",
+    "square1x1": "/images/recipes/soft-scrambled-eggs/square-1x1.webp",
+    "ogCard": "/images/og/soft-scrambled-eggs.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Soft Scrambled Eggs cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/soft-scrambled-eggs/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

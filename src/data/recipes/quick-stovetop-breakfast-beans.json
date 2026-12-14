@@ -1,0 +1,319 @@
+{
+  "id": "069",
+  "slug": "quick-stovetop-breakfast-beans",
+  "status": "published",
+  "titleEn": "Quick Stovetop Breakfast Beans",
+  "titleRegional": "Quick Stovetop Beans",
+  "pronunciationEn": "[quick stovetop breakfast beans (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Adopted into everyday British caff culture in the early 1900s as savoury tomato-sauced haricot beans paired with buttered toast (England (Traditional Caff & Farmhouse)).",
+  "spoSummary": "The homemade version of the full English's most maligned component — the bean.  The tinned classic is a national treasure, but it arrives sweet, thin, and slightly one-note, and on a plate built from scratch it reads as the bought thing it is.",
+  "headnote": "The homemade version of the full English's most maligned component — the bean. The tinned classic is a national treasure, but it arrives sweet, thin, and slightly one-note, and on a plate built from scratch it reads as the bought thing it is. Twenty-five minutes on the hob with white beans, passata, and a short British spice list turns the tin's idea into the real one: a thick, savoury, faintly smoky bean sauce that mounds on a spoon instead of flooding the plate, seasoned for eggs and bacon rather than for toast alone. This is the master record the rest of the site's bean recipes build on — the smoky bacon version, the cheesy beans on toast, the skillet plates all start here and diverge.",
+  "course": "beans-tomatoes-mushrooms-and-sauces",
+  "legacyCategory": "eggs-&-vegetables",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Milk",
+    "Fish",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 5,
+    "cookMinutes": 25,
+    "passiveMinutes": 0,
+    "totalMinutes": 30
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The beans and base",
+      "items": [
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14.1,
+          "usUnit": "oz",
+          "item": "× 400 g tins cannellini or haricot beans, drained",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14.1,
+          "usUnit": "oz",
+          "item": "passata",
+          "prepNote": "or 400 g tin chopped tomatoes blended smooth",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "(10 g) tomato purée",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "small onion, finely diced",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "garlic clove, crushed",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 20,
+          "metricUnit": "g",
+          "usQty": 0.71,
+          "usUnit": "oz",
+          "item": "unsalted butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "ml",
+          "usQty": 0.7,
+          "usUnit": "tbsp",
+          "item": "olive oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The British seasoning set",
+      "items": [
+        {
+          "metricQty": 3,
+          "metricUnit": "g",
+          "usQty": 0.11,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "plus more to taste",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 0.3,
+          "usUnit": "tbsp",
+          "item": "mushroom ketchup or Worcestershire sauce (the savoury depth)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "(3 g) soft light brown sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "smoked paprika",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 0.5,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "ground allspice",
+          "prepNote": "the old-school baked-bean note",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "bay leaf",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To finish",
+      "items": [
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 0.35,
+          "usUnit": "oz",
+          "item": "cold butter",
+          "prepNote": "cubed (the gloss finish)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 0.3,
+          "usUnit": "tbsp",
+          "item": "cider vinegar or lemon juice",
+          "prepNote": "to taste",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Sweat the aromatics",
+      "instruction": "Melt the butter with the oil in the pan over medium-low heat, add the onion with a pinch of salt, and cook 6–7 minutes until translucent and sweet, with no colour. Add the garlic for the final minute.",
+      "timerMinutes": 7,
+      "sensoryCue": "the onion has fully slackened and the pan smells sweet-savoury with no scorched edge. Pale, not golden — this is a sauce base, not a soup base."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Build the sauce",
+      "instruction": "Add the tomato purée and cook it out for 60 seconds, then the smoked paprika and allspice for 30 seconds more, then pour in the passata, add the bay leaf, sugar, mushroom ketchup, and most of the salt, and bring to a gentle simmer.",
+      "sensoryCue": "the sauce is a smooth, brick-red pool simmering at a lazy bubble, the spices dispersed with no floating flecks of purée. Taste it now: it will read sharp and slightly thin — correct at this stage; the beans and reduction round it."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Beans in, simmer uncovered, 18–20 minutes",
+      "instruction": "Add the drained beans and simmer uncovered, stirring every few minutes, until the sauce has reduced and thickened to a spoon-coating consistency — it should mound briefly on a spoon and hold a trail when a spatula is dragged through the pan. Toward the end, stir more often; a thick sauce catches on the base.",
+      "sensoryCue": "the sauce has thickened by roughly a third, the beans' starch has visibly clouded and body-ed the sauce, and the surface blips in slow motion. A spoonful plated and tilted holds its shape for 3 seconds before slowly settling — the same ribbon test the ketchup uses."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "The off-heat finish",
+      "instruction": "Fish out the bay leaf. Off the heat, stir in the cold butter until it melts into a gloss, then taste and adjust: vinegar for sharpness, salt for depth, a pinch more sugar only if the tomatoes were lean. The sauce should hit savoury first, tomato second, sweet third — the exact inverse of the tin.",
+      "sensoryCue": "the finished sauce is glossy, clings to the bean, and a spoonful tastes deep and savoury with the sharp edge that makes the next forkful necessary. This is the bean that makes the full English's plate taste whole."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Sauce thin after long simmering",
+      "rootCause": "Lid on, or pan too deep",
+      "immediateFix": "Uncover fully; the wide pan reduces in 20 minutes"
+    },
+    {
+      "symptom": "Sauce scorched at the base",
+      "rootCause": "Heat too high late in the reduction",
+      "immediateFix": "Lower heat, stir more often as it thickens; never scrape blackened bits into the sauce"
+    },
+    {
+      "symptom": "Tastes flat, \"tinny\"",
+      "rootCause": "Under-seasoned or no savoury depth",
+      "immediateFix": "Mushroom ketchup, then salt, then vinegar — in that order, tasting between"
+    },
+    {
+      "symptom": "Too sweet",
+      "rootCause": "Heavy sugar hand or lean tomatoes",
+      "immediateFix": "Vinegar first, salt second; sugar only for genuinely sharp tomatoes"
+    }
+  ],
+  "chefTips": [
+    "the tin's beans swim in sauce; homemade ones sit in it. The difference is the reduction, and the discipline is refusing to thicken with flour or cornflour — the bean's own starch, released across 20 minutes of simmering, is the honest thickener, and it gives the sauce a silkiness no slurry",
+    "keep the simmer honest: a bare bubble sits the sauce around 90–95 °C, which is exactly the zone where the bean's starch releases and the tomato's sugars concentrate without catching. A rolling boil at 100 °C-plus scorches the base and splits the beans; a murmur below 85 °C crawls and never",
+    "Choose the bean: haricot is the traditional British baked bean and stays creamy; cannellini is larger, firmer and holds its shape better in a sauce. Both correct. Do not use red kidney beans — wrong dish entirely.",
+    "Rinse but do not scrub the beans — a quick drain and rinse removes the tin's starch cloud; keeping some of the bean's own starch is what thickens the sauce naturally."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "butcherSpecKey": "british-beans-and-brown-sauce",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/quick-stovetop-breakfast-beans/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/quick-stovetop-breakfast-beans/hero-16x9.webp",
+    "card4x3": "/images/recipes/quick-stovetop-breakfast-beans/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/quick-stovetop-breakfast-beans/card-4x3.webp",
+    "square1x1": "/images/recipes/quick-stovetop-breakfast-beans/square-1x1.webp",
+    "ogCard": "/images/og/quick-stovetop-breakfast-beans.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Quick Stovetop Breakfast Beans cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/quick-stovetop-breakfast-beans/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

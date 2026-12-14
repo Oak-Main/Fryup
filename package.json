@@ -1,40 +1,25 @@
 {
   "name": "fryup-uk",
+  "version": "2.2.0-gm",
   "type": "module",
-  "version": "1.0.0",
   "private": true,
+  "description": "Fryup.UK — Authoritative British & Irish Isles breakfast publication, 84 metric-first UK/US recipes, Multi-Item Pan & Oven Synchronizer, UK FSA thermal safety, 54-term glossary, Offline PWA, 1:1 AX Markdown mirrors, and 8 WebMCP tools.",
   "scripts": {
-    "dev": "astro dev",
-    "start": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview",
-    "astro": "astro",
-    "typecheck": "astro check",
-    "test": "vitest run",
-    "validate:content": "node scripts/validate-content.js",
-    "validate:assets": "node scripts/validate-assets.js",
-    "check:links": "node scripts/check-links.js",
-    "verify": "npm run typecheck && npm run validate:content && npm run test && npm run build"
+    "validate:recipes": "node scripts/validate-recipes.ts --strict",
+    "validate:content": "node scripts/validate-recipes.ts --strict",
+    "generate:media": "node scripts/generate-media.mjs",
+    "build": "node scripts/legal-build.mjs --check-only && node scripts/validate-recipes.ts --strict && node scripts/build.mjs && node scripts/legal-build.mjs --out dist",
+    "lint:aeo": "node scripts/lint-aeo.mjs",
+    "test": "node --test tests/unit/safety-and-nutrition.test.mjs",
+    "check": "npm run validate:recipes && npm run test && npm run build && npm run lint:aeo"
   },
   "dependencies": {
-    "@astrojs/react": "^4.2.0",
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.2.1",
-    "@types/react": "^19.0.8",
-    "@types/react-dom": "^19.0.3",
-    "astro": "^5.2.0",
-    "clsx": "^2.1.1",
-    "lucide-react": "^0.474.0",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "tailwind-merge": "^3.0.1",
-    "zod": "^3.24.1"
+    "zod": "^3.24.2"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.4",
-    "@tailwindcss/vite": "^4.0.0",
-    "tailwindcss": "^4.0.0",
-    "typescript": "^5.7.3",
-    "vitest": "^3.0.4"
+    "sharp": "^0.33.5"
+  },
+  "engines": {
+    "node": ">=22.0.0"
   }
 }

@@ -1,0 +1,323 @@
+{
+  "id": "059",
+  "slug": "mini-full-english-brunch-plates",
+  "status": "published",
+  "titleEn": "Mini Full English Brunch Plates",
+  "titleRegional": "Mini Brunch Plate",
+  "pronunciationEn": "[mini full english brunch plates (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Modern British Caff home and caff breakfast cookery (Contemporary British Kitchens), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "Mini Full English Brunch Plates (Modern British Caff, Contemporary British Kitchens) cooks in 45 minutes (20 min prep, 25 min cook) using dual UK metric and US imperial precision with UK FSA thermal checks.",
+  "headnote": "The full English in miniature: every component scaled to a single exquisite bite or two — a quail's egg, a cocktail sausage, half a rasher, a medallion of black pudding, a hash brown coin, a cherry tomato, one mushroom — plated as its own small breakfast for a brunch table of grazers. The mini plate is the full English as canapé, and it is more than a novelty: the small format forces precision, cooks faster than the full plate, and lets a table of six eat the whole canon in one sitting. The technique is the same architecture at one-third scale, with quail eggs as the one genuine new skill — they poach in 90 seconds and fry in 45, and their yolks are proportionally richer. Everything else is knife-work: small, uniform, and honest.",
+  "course": "complete-regional-plates-and-brews",
+  "legacyCategory": "full-plates",
+  "region": "vegetarian-vegan-and-modern-caff",
+  "countyOrigin": "Contemporary British Kitchens",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 20,
+    "cookMinutes": 25,
+    "passiveMinutes": 0,
+    "totalMinutes": 45
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "plates",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The mini components (per plate, ×4)",
+      "items": [
+        {
+          "metricQty": 40,
+          "metricUnit": "g",
+          "usQty": 1.4,
+          "usUnit": "oz",
+          "item": "cocktail sausages or 1 standard sausage cut in thirds",
+          "prepNote": "3 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "½ rasher back bacon (25 g), cut in half crosswise",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 25,
+          "metricUnit": "g",
+          "usQty": 0.9,
+          "usUnit": "oz",
+          "item": "slice black pudding, cut with a 4 cm pastry ring into a medallion",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 45,
+          "metricUnit": "g",
+          "usQty": 1.6,
+          "usUnit": "oz",
+          "item": "quail eggs — or 1 large egg for the \"one egg\" version",
+          "prepNote": "3 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 40,
+          "metricUnit": "g",
+          "usQty": 1.4,
+          "usUnit": "oz",
+          "item": "small hash brown coin — from the homemade master's mix, or cut from a frozen one",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 60,
+          "metricUnit": "g",
+          "usQty": 2.1,
+          "usUnit": "oz",
+          "item": "cherry tomatoes, halved",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.8,
+          "usUnit": "oz",
+          "item": "button mushrooms",
+          "prepNote": "whole if tiny",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "slice baguette or a small square of fried bread",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Seasoning and fat",
+      "items": [
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "neutral oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "g",
+          "usQty": 0.53,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "(2 g) brown sugar",
+          "prepNote": "for the tomatoes",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Brown breakfast sauce and tomato ketchup, in espresso spoons",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "The tray — sausages, hash coins, tomatoes, mushrooms — 15 minutes at 200",
+      "instruction": "Everything oiled, salted, and spread small-side-by-side: cocktail sausages (pricked once), hash brown coins, cherry tomato halves cut-face up with a sugar grain each, and the button mushrooms. Roast 12–15 minutes, turning the sausages and coins once. The sausages are done at 71 °C (160 °F) in the centre. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "timerMinutes": 15,
+      "sensoryCue": "sausages browned and taut; coins deep gold both faces; tomatoes slumped to jammy half-moons; mushrooms browned and shrunk to intense little buttons. Everything at its own correct doneness — the tray's small scale makes synchrony easy."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "The bacon and black pudding medallions — 6 minutes in the pan",
+      "instruction": "While the tray runs, cook the bacon pieces pressed flat to glassy, and the black pudding medallions 2 minutes a side to crusted.",
+      "timerMinutes": 2,
+      "sensoryCue": "bacon flat and amber at cocktail scale (it crisps faster — watch it); medallions crusted, holding, miniature."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "The quail eggs, 90 seconds",
+      "instruction": "Butter in the pan over medium heat; when it foams, slide in the quail eggs. Fry 45–60 seconds undisturbed — the whites set astonishingly fast — and lift with a small spatula while the yolks still dome.",
+      "sensoryCue": "whites set, yolks domed and trembling, proportionally huge — the mini plate's crown jewels and its best bite."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Plate the minis — four small plates, one composition each",
+      "instruction": "Baguette slice toasted and buttered at the centre; the components arranged around it in the full English's geography, miniaturised: egg at the crown, bacon and sausage flanking, medallion and coin at the sides, tomato and mushroom filling. Sauce in its espresso spoon beside.",
+      "sensoryCue": "each plate reads as a complete full English at arm's length — the full architecture in miniature — and every component is eaten in one or two bites, yolk broken over the coin at the first move."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Quail yolks set solid",
+      "rootCause": "Heat high or eggs lingered",
+      "immediateFix": "Medium butter, 45–60 seconds, lift while doubtful"
+    },
+    {
+      "symptom": "Components cooked unevenly",
+      "rootCause": "Mixed scales on one tray",
+      "immediateFix": "The uniform-smallness law; coins and sausages turned together"
+    },
+    {
+      "symptom": "Medallions crumbled",
+      "rootCause": "Cut thin or cold cutter",
+      "immediateFix": "4 cm ring, 1 cm thick, straight press"
+    },
+    {
+      "symptom": "Plates looked sparse",
+      "rootCause": "Bread skipped",
+      "immediateFix": "The toasted centre slice is the plate's anchor — it is not optional"
+    }
+  ],
+  "chefTips": [
+    "quail eggs run on a different clock from hen eggs: their whites set in half the time and their yolks overcook in another half. The whole life of a fried quail egg happens inside 90 seconds, so the pan is medium (not medium-high), the butter is merely foaming, and the lift happens while dou",
+    "Uniform smallness is the plate's law: everything cut to the same two-bite scale — a cocktail sausage's length, a 4 cm medallion, a halved cherry tomato. One oversized component breaks the plate's honesty.",
+    "The quail eggs at room temperature and cracked into a small cup each — their shells are stubborn and the yolks are brave; cracking against a flat surface, not an edge, avoids shell shards in the cup.",
+    "One tray plus one pan: the tray takes the roasting components at 200 °C, the pan takes the fried ones. The whole plate cooks in 20 minutes of parallel work."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "butcherSpecKey": "cumberland-lincolnshire-sausages",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/mini-full-english-brunch-plates/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/mini-full-english-brunch-plates/hero-16x9.webp",
+    "card4x3": "/images/recipes/mini-full-english-brunch-plates/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/mini-full-english-brunch-plates/card-4x3.webp",
+    "square1x1": "/images/recipes/mini-full-english-brunch-plates/square-1x1.webp",
+    "ogCard": "/images/og/mini-full-english-brunch-plates.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Mini Full English Brunch Plates cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/mini-full-english-brunch-plates/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

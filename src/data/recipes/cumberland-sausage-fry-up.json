@@ -1,0 +1,327 @@
+{
+  "id": "029",
+  "slug": "cumberland-sausage-fry-up",
+  "status": "published",
+  "titleEn": "Cumberland Sausage Fry-Up",
+  "titleRegional": "Cumberland Sausages",
+  "pronunciationEn": "[KUM-buh-lund SOS-ij fry-up]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Protected Cumbrian coarse-cut pork sausage seasoned with black pepper and nutmeg since 16th-century Whitehaven spice-port trade (England (Traditional Caff & Farmhouse)).",
+  "spoSummary": "The Cumberland sausage is a different animal from the common banger: coarsely chopped rather than minced, heavily peppered, herbless by tradition, and — its legal signature — sold as one long coiled rope rather than linked.  A proper Cumberland fry-up celebrates the coil itself: the sausage cooked as a single spiral, its ends tucked to hold the shape, cut into portion wedges at the pan and served as the plate's undisputed centre of gravity.",
+  "headnote": "The Cumberland sausage is a different animal from the common banger: coarsely chopped rather than minced, heavily peppered, herbless by tradition, and — its legal signature — sold as one long coiled rope rather than linked. A proper Cumberland fry-up celebrates the coil itself: the sausage cooked as a single spiral, its ends tucked to hold the shape, cut into portion wedges at the pan and served as the plate's undisputed centre of gravity. This recipe gives the coil its correct company — eggs basted in the sausage's rendered fat, mustardy mash or fried bread to catch it, grilled tomato, mushrooms — and the pepper-forward sausage changes the whole plate's seasoning balance: less brown sauce, more of its own peppered crust appreciated.",
+  "course": "sausages-bacon-and-puddings",
+  "legacyCategory": "proteins",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Traditional British"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Mustard",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "passiveMinutes": 0,
+    "totalMinutes": 35
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The coil and its pan",
+      "items": [
+        {
+          "metricQty": 450,
+          "metricUnit": "g",
+          "usQty": 15.9,
+          "usUnit": "oz",
+          "item": "Cumberland sausage coil, at room temperature, ends tucked underneath",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "ml",
+          "usQty": 0.7,
+          "usUnit": "tbsp",
+          "item": "neutral oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The plate around it",
+      "items": [
+        {
+          "metricQty": 220,
+          "metricUnit": "g",
+          "usQty": 7.8,
+          "usUnit": "oz",
+          "item": "large eggs",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 8.8,
+          "usUnit": "oz",
+          "item": "medium vine tomatoes, halved",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "chestnut mushrooms",
+          "prepNote": "halved",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "slices thick white bread, for fried bread, or 300 g cold mash, sliced and fried",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "g",
+          "usQty": 0.53,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper (the sausage brings its own",
+          "prepNote": "season the plate lightly)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "(2 g) brown sugar",
+          "prepNote": "for the tomatoes",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To serve",
+      "items": [
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 0.35,
+          "usUnit": "oz",
+          "item": "wholegrain mustard (the coil's true partner)",
+          "prepNote": "brown breakfast sauce on the side",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "The coil, browned in its own spiral, 16–18 minutes",
+      "instruction": "Film the pan with oil over medium-low heat. Lay the coil in and cook 8 minutes undisturbed to set the underside's crust, then — with two spatulas or one confident fish slice — turn the whole spiral in one movement. Cook 8–10 minutes more, rotating the pan's position on the burner halfway so no hot spot browns one arc more than another. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "timerMinutes": 8,
+      "sensoryCue": "both faces of the coil are deeply browned — the peppered crust visibly dark and aromatic — an internal probe reads 71 °C or above at the spiral's thickest ring, and the rendered fat in the pan has pooled to a slick around the coil's base. The spiral holds its shape."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "The plate's supporting cast in the same pan, 8 minutes",
+      "instruction": "Lift the coil to a warm plate to rest (its juices settle; it cuts cleaner). Add the mushrooms and tomato halves to the pan's sausage fat — mushrooms cut-face down to brown, tomatoes cut-face up with their sugar — and cook 6–8 minutes until the mushrooms are glossed brown and the tomatoes have slumped jammy.",
+      "timerMinutes": 8,
+      "sensoryCue": "the mushrooms have taken on the sausage's peppered perfume and browned; the tomatoes have collapsed by a quarter, their cavities bubbling with glaze."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Fried bread, then eggs basted in what remains, 6 minutes",
+      "instruction": "Fry the bread in a knob of the butter plus a spoon of the sausage fat, 90 seconds a side, and hold warm. Clear the pan's centre, add the rest of the butter, and when it foams crack in the eggs — basting the peppered fat over the whites until set, 2–3 minutes, yolks running.",
+      "timerMinutes": 3,
+      "sensoryCue": "the fried bread is golden and soaking-beneath-crisp; the eggs are set-whited, lace-edged, their flavour unmistakably of the coil's pepper — the plate's signature bite."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Cut and plate",
+      "instruction": "Cut the rested coil into wedges at the table or in the pan — one firm cut per portion, the spiral's rings showing in cross-section — and plate: two wedges of coil per person, flanked by eggs, tomato, mushrooms, and fried bread, the mustard in its dish.",
+      "sensoryCue": "the wedge's cut face shows the coarse, open texture — distinct flecks of meat, not an even paste — and the eating order writes itself: sausage through mustard, egg through the peppered fat, tomato to reset."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Coil fell apart at the turn",
+      "rootCause": "Turned too early, or ends untucked",
+      "immediateFix": "The full 8-minute first side before any turn; ends tucked under"
+    },
+    {
+      "symptom": "Outside burnt, centre cold",
+      "rootCause": "Heat too high for the coil's thickness",
+      "immediateFix": "Medium-low, rotating the pan; the probe at the thickest ring is the truth"
+    },
+    {
+      "symptom": "Eggs tasted too peppery",
+      "rootCause": "Coil's fat over-accumulated in the pan",
+      "immediateFix": "Pour the fat to 2–3 mm before the eggs; some pepper carries, all of it drowns"
+    }
+  ],
+  "chefTips": [
+    "the Cumberland's fat is the plate's seasoning: heavily peppered, herb-scented from the meat's spice, it mushrooms and eggs anything it touches. This is the fat economy with a distinct signature — the whole plate tastes faintly of the coil, which is exactly what a Cumberland fry-up means.",
+    "Room temperature and tucked ends. A cold centre cooks unevenly; 20 minutes out of the fridge fixes it. Tuck the coil's two ends beneath so it stays one compact spiral in the pan.",
+    "The pan needs to fit the whole coil flat — 28 cm, or a cast-iron griddle. A coil that rides up the sides cooks in ridges and falls apart at the turn.",
+    "Prick once, if at all — traditionally Cumberland isn't pricked (its coarse, open texture renders differently than a banger); one discreet pin-prick on the underside is the cautious compromise."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "butcherSpecKey": "cumberland-lincolnshire-sausages",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Cold Skillet & Intact Hog Casings",
+      "tempC": 150,
+      "tempF": 302,
+      "textureCue": "Coarse peppery pork sausages start cold and unpricked so skins never burst.",
+      "imageAvif": "/images/process/cumberland-sausage-fry-up/stage-1.avif",
+      "imageWebp": "/images/process/cumberland-sausage-fry-up/stage-1.webp",
+      "alt": "Stage 1 cold-pan unpricked Cumberland sausage start"
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Even Quarter-Turn Bronze Sear",
+      "tempC": 165,
+      "tempF": 329,
+      "textureCue": "Turned every 3–4 min over medium-low heat until taut golden all round.",
+      "imageAvif": "/images/process/cumberland-sausage-fry-up/stage-2.avif",
+      "imageWebp": "/images/process/cumberland-sausage-fry-up/stage-2.webp",
+      "alt": "Stage 2 evenly browned Cumberland sausages rendering fat"
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "UK FSA 75 °C Core & Clear Juices",
+      "tempC": 75,
+      "tempF": 167,
+      "textureCue": "Digital probe holds 75 C for 30s; rested 3 min so rusk retains savoury juice.",
+      "imageAvif": "/images/process/cumberland-sausage-fry-up/stage-3.avif",
+      "imageWebp": "/images/process/cumberland-sausage-fry-up/stage-3.webp",
+      "alt": "Stage 3 finished Cumberland sausages ready for breakfast plate"
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/cumberland-sausage-fry-up/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/cumberland-sausage-fry-up/hero-16x9.webp",
+    "card4x3": "/images/recipes/cumberland-sausage-fry-up/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/cumberland-sausage-fry-up/card-4x3.webp",
+    "square1x1": "/images/recipes/cumberland-sausage-fry-up/square-1x1.webp",
+    "ogCard": "/images/og/cumberland-sausage-fry-up.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Cumberland Sausage Fry-Up cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/cumberland-sausage-fry-up/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

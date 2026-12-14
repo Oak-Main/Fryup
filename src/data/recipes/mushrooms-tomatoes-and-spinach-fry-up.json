@@ -1,0 +1,305 @@
+{
+  "id": "060",
+  "slug": "mushrooms-tomatoes-and-spinach-fry-up",
+  "status": "published",
+  "titleEn": "Mushrooms, Tomatoes and Spinach Fry-Up",
+  "titleRegional": "Veggie Trio Skillet",
+  "pronunciationEn": "[mushrooms, tomatoes and spinach fry-up (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full Welsh home and caff breakfast cookery (Swansea & Gower), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "Mushrooms, Tomatoes and Spinach Fry-Up (Full Welsh, Swansea & Gower) cooks in 30 minutes (10 min prep, 20 min cook) using dual UK metric and US imperial precision with UK FSA thermal checks.",
+  "headnote": "The garden plate: the full English's three vegetables promoted from supporting cast to the whole show, cooked with the same fat-economy seriousness the meats usually get and plated as a fry-up in their own right — mushrooms browned, tomatoes blistered, spinach wilted and buttered, with fried bread and an egg to anchor it. This is the plate for the morning after a heavy week, the vegetarian who doesn't want the meat-substitute theatre, and the cook who wants the fry-up's smells without the fry-up's weight. The technique is sequencing the three vegetables' very different clocks in one pan: mushrooms longest (browning), tomatoes second (blistering), spinach last (90 seconds). One pan, one order, no crowding — the meatless plate's version of the discipline the full plate taught.",
+  "course": "beans-tomatoes-mushrooms-and-sauces",
+  "legacyCategory": "eggs-&-vegetables",
+  "region": "full-welsh",
+  "countyOrigin": "Swansea & Gower",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "passiveMinutes": 0,
+    "totalMinutes": 30
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The vegetables",
+      "items": [
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 8.8,
+          "usUnit": "oz",
+          "item": "chestnut mushrooms",
+          "prepNote": "halved or thickly sliced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 350,
+          "metricUnit": "g",
+          "usQty": 12.3,
+          "usUnit": "oz",
+          "item": "medium vine tomatoes, halved through the equator",
+          "prepNote": "3 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "baby spinach",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The pan's fat and seasoning",
+      "items": [
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "divided",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "olive oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "g",
+          "usQty": 0.11,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "(2 g) brown sugar",
+          "prepNote": "for the tomatoes",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 0.5,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "grated nutmeg",
+          "prepNote": "the spinach's classic partner",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "garlic cloves, sliced (optional — the garden plate's one indulgence)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The plate's anchors",
+      "items": [
+        {
+          "metricQty": 110,
+          "metricUnit": "g",
+          "usQty": 3.9,
+          "usUnit": "oz",
+          "item": "large eggs",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 140,
+          "metricUnit": "g",
+          "usQty": 4.9,
+          "usUnit": "oz",
+          "item": "thick slices bread, fried in the pan's butter",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Brown breakfast sauce or mushroom ketchup — the latter earns its place here",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Mushrooms dry-brown, 6 minutes",
+      "instruction": "Heat the oil in a wide pan over medium-high heat and lay the mushrooms cut-faces down, undisturbed 3 minutes to chestnut colour. Toss once, give 2–3 minutes more, then add half the butter, the garlic if using, and a third of the salt — tossing until glossy.",
+      "timerMinutes": 3,
+      "sensoryCue": "mushrooms browned and glossed, pan dry of liquid, no grey watery phase ever seen. This is the plate's savoury base."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Tomatoes in, cut-face up, 5 minutes",
+      "instruction": "Push the mushrooms to the pan's edge and sit the tomato halves cut-face up in the hot centre with the sugar, a grain of salt each, and a drop of the pan's butter. Cook 5 minutes until slumped and jammy, spooning the pan's butter over them once or twice.",
+      "timerMinutes": 5,
+      "sensoryCue": "tomatoes collapsed by a quarter, their cavities reduced to bubbling glaze; the mushrooms beside them have taken on the tomato's perfume — the pan's own vinaigrette forming."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "The fried bread in butter, 3 minutes",
+      "instruction": "Lift the vegetables to warm plates. The last of the butter into the pan, and the bread fried 90 seconds a side to golden.",
+      "sensoryCue": "bread golden, crust-edged, butter-drunk — the plate's starch and structure."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Spinach's 90 seconds, then the eggs",
+      "instruction": "The spinach into the pan's remaining butter over medium heat, tossed constantly 60–90 seconds to wilted gloss; nutmeg, salt, and pepper over; lift beside the tomatoes. Then the eggs cracked into the pan's last butter, basted 2 minutes to set whites and running yolks.",
+      "timerMinutes": 2,
+      "sensoryCue": "spinach glossy and just-wilted, still green, seasoned with its nutmeg; eggs lace-edged with liquid yolks — the plate's sauce, as ever."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "Plate the garden fry-up",
+      "instruction": "Fried bread at the base, eggs at the crown, mushrooms and tomatoes flanking, spinach in its glossy mound, sauce at the side.",
+      "sensoryCue": "the eating test: yolk over the bread, mushroom through the sauce, tomato's acid and spinach's green between — the fry-up's rhythm, entirely vegetable, entirely serious."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Everything watery on the plate",
+      "rootCause": "Wet mushrooms, crowded pan, or spinach overwilted",
+      "immediateFix": "Dry brown first; one layer; 90 seconds' wilt"
+    },
+    {
+      "symptom": "Tomatoes raw-tasting",
+      "rootCause": "Cut-face down frying instead of up",
+      "immediateFix": "Cut-face up, in the pan's centre heat, the full 5 minutes"
+    },
+    {
+      "symptom": "Spinach grey and sludgy",
+      "rootCause": "Overcooked or salted early",
+      "immediateFix": "Last-in, fast-out; salt and nutmeg at the lift"
+    },
+    {
+      "symptom": "Plate felt insubstantial",
+      "rootCause": "No egg or no fried bread",
+      "immediateFix": "The two anchors are the plate's architecture — keep both"
+    }
+  ],
+  "chefTips": [
+    "the meatless fry-up's fat economy runs on butter where the full plate's runs on bacon fat — the mushrooms' glutamates and the tomatoes' caramel do the savoury work the pork did. It is why this plate pairs so naturally with mushroom ketchup: the same umami logic, bottled. A spoon of it into",
+    "Three clocks, one pan, strict order: mushrooms 6 minutes alone, tomatoes 5 beside them, spinach 90 seconds at the end. Reversing any pair undercooks one and waters the other.",
+    "The mushrooms' dry start: no butter yet — a drop of oil and a hot pan, cut-faces down, until they brown before the butter arrives. Buttered from the start, they poach grey in their own water.",
+    "The spinach washed and dripping slightly — its clinging water is all the wilt it needs."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Egg Standard: British Lion Mark eggs are FSA-approved safe runny for all diners; non-Lion or unpasteurised US eggs should be cooked until whites and yolks are solid for vulnerable groups.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "butcherSpecKey": "welsh-laverbread-and-cockles",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/mushrooms-tomatoes-and-spinach-fry-up/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/mushrooms-tomatoes-and-spinach-fry-up/hero-16x9.webp",
+    "card4x3": "/images/recipes/mushrooms-tomatoes-and-spinach-fry-up/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/mushrooms-tomatoes-and-spinach-fry-up/card-4x3.webp",
+    "square1x1": "/images/recipes/mushrooms-tomatoes-and-spinach-fry-up/square-1x1.webp",
+    "ogCard": "/images/og/mushrooms-tomatoes-and-spinach-fry-up.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Mushrooms, Tomatoes and Spinach Fry-Up cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/mushrooms-tomatoes-and-spinach-fry-up/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

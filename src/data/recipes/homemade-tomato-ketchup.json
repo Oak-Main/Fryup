@@ -1,0 +1,358 @@
+{
+  "id": "054",
+  "slug": "homemade-tomato-ketchup",
+  "status": "published",
+  "titleEn": "Homemade Tomato Ketchup",
+  "titleRegional": "Tomato Ketchup",
+  "pronunciationEn": "[homemade tomato ketchup (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full English home and caff breakfast cookery (England (Traditional Caff & Farmhouse)), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "Café ketchup — the real article, the Victorian original that sat on every counter long before the bottled stuff.  It is thicker, darker, and far more savoury than anything from a squeezy bottle: slow-cooked tomatoes reduced with vinegar and spice until the sauce falls from the spoon in a heavy ribbon and tastes of tomato, not sugar.",
+  "headnote": "Café ketchup — the real article, the Victorian original that sat on every counter long before the bottled stuff. It is thicker, darker, and far more savoury than anything from a squeezy bottle: slow-cooked tomatoes reduced with vinegar and spice until the sauce falls from the spoon in a heavy ribbon and tastes of tomato, not sugar. One spoonful beside a fried egg and you understand why the old cafés bothered. This is a small-batch, one-pan project — a Sunday afternoon's gentle simmer, mostly unattended. The only real technique is reduction patience: the water must leave before the flavour concentrates, and that takes the better part of an hour at a murmur. Rush it on high heat and the sugars catch and bitter; give it the time and the sauce builds itself.",
+  "course": "beans-tomatoes-mushrooms-and-sauces",
+  "legacyCategory": "condiments-&-drinks",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Fish",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 20,
+    "cookMinutes": 75,
+    "passiveMinutes": 10,
+    "totalMinutes": 105
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 500,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The tomatoes",
+      "items": [
+        {
+          "metricQty": 1500,
+          "metricUnit": "g",
+          "usQty": 3.31,
+          "usUnit": "lb",
+          "item": "ripe plum tomatoes (about 12",
+          "prepNote": "14), roughly chopped, or 2 × 400 g tins whole plum tomatoes plus 200 g fresh cherry tomatoes",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.8,
+          "usUnit": "oz",
+          "item": "tomato purée (about 3 tablespoons)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The aromatics",
+      "items": [
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "medium onion, finely diced",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "garlic clove, crushed",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "g",
+          "usQty": 0.53,
+          "usUnit": "oz",
+          "item": "fresh ginger",
+          "prepNote": "peeled and grated (optional but recommended)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "olive oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The vinegar and spice",
+      "items": [
+        {
+          "metricQty": 150,
+          "metricUnit": "ml",
+          "usQty": 0.63,
+          "usUnit": "cup",
+          "item": "cider vinegar (or 120 ml malt vinegar for a sharper",
+          "prepNote": "more traditional bite)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 70,
+          "metricUnit": "g",
+          "usQty": 2.5,
+          "usUnit": "oz",
+          "item": "soft light brown sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "g",
+          "usQty": 0.11,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "plus more to season",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "(2 g) ground allspice",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "(2 g) smoked paprika",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "½ tsp (1 g) ground cloves",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "½ tsp (1 g) celery salt",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "¼ tsp (0.5 g) cayenne pepper",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "bay leaf",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 6,
+          "metricUnit": "whole",
+          "usQty": 6,
+          "usUnit": "whole",
+          "item": "black peppercorns",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To finish",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "ground white pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Worcestershire sauce (about 10 ml, 2 teaspoons) — check it is vegetarian if it matters to your table",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Sweat the aromatics",
+      "instruction": "Warm the oil in a wide, heavy-based pan over medium-low heat. Add the onion with a pinch of salt and cook 8–10 minutes until soft and translucent but not browned — a pale, sweet base. Add the garlic and ginger for the final 1 minute.",
+      "timerMinutes": 10,
+      "sensoryCue": "the onion has fully slackened, the garlic smells sweet rather than sharp, and the pan smells savoury with no scorched edge."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Bloom the spices",
+      "instruction": "Stir in the allspice, paprika, cloves, celery salt, cayenne, and a good grind of black pepper. Cook 60–90 seconds, stirring constantly, until the spices darken a shade and smell toasted.",
+      "sensoryCue": "the spices have turned fragrant and the oil has taken on a rusty colour; nothing has caught or gone bitter. This is a brief stage — count it out if you need to."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Build and simmer",
+      "instruction": "Add the tomatoes, tomato purée, vinegar, sugar, salt, bay leaf, and peppercorns. Bring to a gentle simmer, then turn the heat to the lowest flame that keeps a lazy bubble going. Simmer uncovered 50–70 minutes, stirring every 10 minutes and more often toward the end, until the volume has reduced by about half and the sauce darkens from bright red to deep brick-red.",
+      "timerMinutes": 70,
+      "sensoryCue": "the sauce mounds briefly on a spoon before slowly settling, the surface leaves a clear trail when a spatula is dragged across the pan base, and the colour has deepened two shades darker than it started."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Blend smooth",
+      "instruction": "Fish out the bay leaf. Blend the sauce until completely glossy and smooth — 2–3 minutes with a stick blender, longer than feels necessary; the texture should be velvety with no flecks. Push through a fine sieve for a factory-gloss finish (worth it once; optional thereafter).",
+      "timerMinutes": 3,
+      "sensoryCue": "the blended sauce coats a spoon with no visible tomato skin or seed fleck and reflects light."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "Final seasoning — the balance pass",
+      "instruction": "Return the sauce to a low heat and add the white pepper and the Worcestershire sauce. Taste and adjust the triangle: a pinch more salt for depth, a teaspoon of vinegar for sharpness, a teaspoon of sugar only if the tomatoes were lean. Simmer 5 minutes more, then cool 15 minutes.",
+      "timerMinutes": 5,
+      "sensoryCue": "on a spoon, the sauce hits sweet first, acid second, then a low hum of spice — no single note dominating. It should taste distinctly more savoury and less sweet than bottled ketchup."
+    },
+    {
+      "stepNumber": 6,
+      "phaseTitle": "Bottle hot",
+      "instruction": "Pour the sauce into the sterilised bottle or jar while still warm, leaving 1 cm headspace, and seal immediately. Cool completely, then refrigerate.",
+      "sensoryCue": "the sealed bottle, once cooled, gives a faint \"pop-click\" of the lid being drawn down (or a solid, unmoving lid) — the sign of a proper hot-fill."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Sauce bitter",
+      "rootCause": "Spices burnt, or reduction too hot, too fast",
+      "immediateFix": "Lowest simmer only; bloom spices 60–90 seconds max"
+    },
+    {
+      "symptom": "Too thin, even after long simmering",
+      "rootCause": "Lid never came off, or watery tomatoes",
+      "immediateFix": "Uncover fully; simmer 10 more minutes at a time — or cheat with 1 tsp cornflour slurry at the end"
+    },
+    {
+      "symptom": "Too vinegary",
+      "rootCause": "Malt vinegar heavy hand, or added all at once",
+      "immediateFix": "More sugar, 20 g at a time, plus 10 more minutes' simmering"
+    },
+    {
+      "symptom": "Tastes flat despite good texture",
+      "rootCause": "Under-salted",
+      "immediateFix": "Salt lifts tomato more than sugar does — add 1 g at a time"
+    }
+  ],
+  "chefTips": [
+    "the consistency target is \"ribbon stage\": a spoon lifted and tilted lets the sauce fall in a slow, unbroken ribbon that sits on the surface for a second before sinking. Ketchup thickens further once cold, so pull it when it is just slightly looser than you want the finished sauce — the pan",
+    "bottled ketchup runs roughly 25% sugar; this recipe runs about half that, and the sauce tastes brighter for it. If a sweeter, shop-adjacent profile is wanted for children, add the sugar 20 g at a time in the final stage — but taste as you go, because the vinegar will need chasing with each",
+    "Choose your tomato path. Fully ripe late-summer plum tomatoes make the brightest sauce; good tinned tomatoes (San Marzano or similar) make the most reliable one, year-round. Both are honest. A 50/50 mix of tinned and fresh is the house compromise.",
+    "Assemble the spices before you start — measured and ready in a small dish. The spice stage moves quickly, and burnt ground spice cannot be rescued."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/homemade-tomato-ketchup/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/homemade-tomato-ketchup/hero-16x9.webp",
+    "card4x3": "/images/recipes/homemade-tomato-ketchup/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/homemade-tomato-ketchup/card-4x3.webp",
+    "square1x1": "/images/recipes/homemade-tomato-ketchup/square-1x1.webp",
+    "ogCard": "/images/og/homemade-tomato-ketchup.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Homemade Tomato Ketchup cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/homemade-tomato-ketchup/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

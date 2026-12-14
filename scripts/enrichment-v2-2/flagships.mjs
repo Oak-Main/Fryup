@@ -1,0 +1,188 @@
+// Top-25 Flagship 3-Stage Pan-Sear & Thermal Doneness Checkpoints for Fryup.UK (v2.2.0-gm).
+// Every stageLabel is <= 38 chars so 480x360 plates render at bold 16-18px serif with 0 clipping.
+
+const vp = (slug, s1, s2, s3) => [
+  {
+    stageNumber: 1,
+    stageLabel: s1.label,
+    tempC: s1.c,
+    tempF: s1.f,
+    textureCue: s1.cue,
+    imageAvif: `/images/process/${slug}/stage-1.avif`,
+    imageWebp: `/images/process/${slug}/stage-1.webp`,
+    alt: s1.alt,
+  },
+  {
+    stageNumber: 2,
+    stageLabel: s2.label,
+    tempC: s2.c,
+    tempF: s2.f,
+    textureCue: s2.cue,
+    imageAvif: `/images/process/${slug}/stage-2.avif`,
+    imageWebp: `/images/process/${slug}/stage-2.webp`,
+    alt: s2.alt,
+  },
+  {
+    stageNumber: 3,
+    stageLabel: s3.label,
+    tempC: s3.c,
+    tempF: s3.f,
+    textureCue: s3.cue,
+    imageAvif: `/images/process/${slug}/stage-3.avif`,
+    imageWebp: `/images/process/${slug}/stage-3.webp`,
+    alt: s3.alt,
+  },
+];
+
+export const FLAGSHIP_CHECKPOINTS = {
+  'classic-full-english-breakfast': vp(
+    'classic-full-english-breakfast',
+    { label: 'Cold-Pan Sausage Start & Staging', c: 160, f: 320, cue: 'Thick sausages start in cold cast iron; plates warm at 80 C before heat rises.', alt: 'Stage 1 cold-pan sausage start schematic for Classic Full English Breakfast' },
+    { label: 'Fat Economy & 75 °C Core Check', c: 75, f: 167, cue: 'Sausages probe 75 C for 30s; rendered bacon dripping fries mushrooms and pudding.', alt: 'Stage 2 thermal check and fat-economy rendering for Full English' },
+    { label: 'T-0 Hot Plate & Sausage Breakwater', c: 80, f: 176, cue: 'Lacy fried eggs crown hot toast with sausages corralling glossy beans cleanly.', alt: 'Stage 3 finished Classic Full English plated hot with runny eggs' },
+  ),
+  'pan-fried-british-back-bacon': vp(
+    'pan-fried-british-back-bacon',
+    { label: 'Cold Cast Iron & Dry-Cured Rashers', c: 22, f: 72, cue: 'Dry-cured 3–4 mm back rashers laid flat in an unheated skillet with zero water.', alt: 'Stage 1 dry-cured British back bacon placed into cold cast iron' },
+    { label: 'Slow Fat-Rim Render (Zero Foam)', c: 155, f: 311, cue: 'White belly fat melts clear amber before the lean loin eye browns or tightens.', alt: 'Stage 2 back bacon fat rendering golden in cast-iron pan' },
+    { label: 'Crisp Amber Fat & Tender Loin Eye', c: 170, f: 338, cue: 'Fat rim snaps audibly crisp while loin stays juicy mahogany; dripping reserved.', alt: 'Stage 3 finished pan-fried British back bacon with crisp fat edge' },
+  ),
+  'cumberland-sausage-fry-up': vp(
+    'cumberland-sausage-fry-up',
+    { label: 'Cold Skillet & Intact Hog Casings', c: 150, f: 302, cue: 'Coarse peppery pork sausages start cold and unpricked so skins never burst.', alt: 'Stage 1 cold-pan unpricked Cumberland sausage start' },
+    { label: 'Even Quarter-Turn Bronze Sear', c: 165, f: 329, cue: 'Turned every 3–4 min over medium-low heat until taut golden all round.', alt: 'Stage 2 evenly browned Cumberland sausages rendering fat' },
+    { label: 'UK FSA 75 °C Core & Clear Juices', c: 75, f: 167, cue: 'Digital probe holds 75 C for 30s; rested 3 min so rusk retains savoury juice.', alt: 'Stage 3 finished Cumberland sausages ready for breakfast plate' },
+  ),
+  'lincolnshire-sausage-fry-up': vp(
+    'lincolnshire-sausage-fry-up',
+    { label: 'Sage Links in Cold Heavy Iron', c: 150, f: 302, cue: 'Rubbed-sage pork sausages settle uncrowded in a cool skillet with tiny butter film.', alt: 'Stage 1 Lincolnshire sage sausages starting in cold pan' },
+    { label: 'Gentle Fat Render & Skin Snap', c: 165, f: 329, cue: 'Steady medium-low roll develops mahogany crust while herbs perfume pan fat.', alt: 'Stage 2 Lincolnshire sausages browning cleanly over medium-low heat' },
+    { label: '75 °C FSA Core & 3-Min Rest', c: 75, f: 167, cue: 'Probe verifies 75 C for 30s; short rest keeps coarse sage pork juicy at the cut.', alt: 'Stage 3 finished Lincolnshire sausage fry-up plate' },
+  ),
+  'proper-pan-fried-black-pudding': vp(
+    'proper-pan-fried-black-pudding',
+    { label: 'Chilled 1.5–2 cm Bury Slices', c: 4, f: 39, cue: 'Cold firm slices cut 1.5–2 cm thick keep pearl barley intact during searing.', alt: 'Stage 1 thick cold-cut Bury black pudding slices' },
+    { label: 'Undisturbed 3-Min Bacon-Fat Sear', c: 175, f: 347, cue: 'Medium-high bacon dripping locks a crisp dark crust before the single flip.', alt: 'Stage 2 black pudding slices searing undisturbed in bacon fat' },
+    { label: 'Crisp Dark Crust & 75 °C Centre', c: 75, f: 167, cue: 'Shattering exterior gives way to steaming spiced oat middle at 75 C for 30s.', alt: 'Stage 3 finished crisp pan-fried Bury black pudding' },
+  ),
+  'cornish-hogs-pudding-breakfast': vp(
+    'cornish-hogs-pudding-breakfast',
+    { label: 'Fridge-Cold 2 cm Suet Slices', c: 4, f: 39, cue: 'Thick 2 cm slices from a cold coil prevent soft pork-suet pudding from slumping.', alt: 'Stage 1 cold-sliced 2 cm Cornish hogs pudding prep' },
+    { label: 'Gentle Medium-Low Crust Lock', c: 150, f: 302, cue: '4 min undisturbed first side sets a golden shell before suet melts out.', alt: 'Stage 2 medium-low gentle sear of Cornish hogs pudding' },
+    { label: 'Golden Crust & 75 °C Peppered Core', c: 75, f: 167, cue: 'Springy white-pepper core hits 75 C for 30s beside grilled tomato and eggs.', alt: 'Stage 3 finished Cornish hogs pudding breakfast plate' },
+  ),
+  'crispy-edged-fried-eggs': vp(
+    'crispy-edged-fried-eggs',
+    { label: 'Ramekin Crack & Shimmering Dripping', c: 175, f: 347, cue: 'Fresh British Lion eggs cracked into ramekins; clear bacon fat shimmers hot.', alt: 'Stage 1 hot bacon dripping setup for crispy-edged fried eggs' },
+    { label: 'Instant Lacy Skirt & Spoon Baste', c: 175, f: 347, cue: 'Outer albumen blisters lacy-gold on contact while hot fat sets inner white.', alt: 'Stage 2 egg white blistering crisp in bacon fat' },
+    { label: 'Set Opaque White & Liquid Yolk', c: 65, f: 149, cue: '90–120s total: crisp amber skirt, zero raw white, glossy domed runny yolk.', alt: 'Stage 3 finished crispy-edged British fried eggs' },
+  ),
+  'butter-basted-fried-eggs': vp(
+    'butter-basted-fried-eggs',
+    { label: 'Foaming Salted Butter Cushion', c: 135, f: 275, cue: 'Unsalted butter foams gently over medium-low heat without browning dark.', alt: 'Stage 1 foaming butter pan prep for butter-basted eggs' },
+    { label: 'Tilted-Pan Continuous Spoon Baste', c: 130, f: 266, cue: 'Pan tilted gently; warm butter spooned continuously over raw albumen rim.', alt: 'Stage 2 continuous butter basting over fried egg white' },
+    { label: 'Tender Satin White & Glossy Yolk', c: 65, f: 149, cue: 'Spotless ivory tender white with zero burnt underside and rich runny yolk.', alt: 'Stage 3 finished butter-basted fried eggs' },
+  ),
+  'foolproof-poached-eggs': vp(
+    'foolproof-poached-eggs',
+    { label: 'Fine-Sieve Strained Fresh Eggs', c: 20, f: 68, cue: 'Draining watery outer white through a fine sieve eliminates wispy water tails.', alt: 'Stage 1 fine-sieve straining fresh eggs for clean poaching' },
+    { label: '85 °C Bare-Shimmer Water Drop', c: 85, f: 185, cue: 'Tiny bubbles cling to pot base with zero rolling boil; zero vinegar needed.', alt: 'Stage 2 gentle 85 C bare-shimmer egg poaching stage' },
+    { label: 'Tight Oval White & Warm Runny Core', c: 65, f: 149, cue: '3 min lift on slotted spoon; dry brief second on paper before buttered muffin.', alt: 'Stage 3 finished neat poached eggs on toast' },
+  ),
+  'soft-scrambled-eggs': vp(
+    'soft-scrambled-eggs',
+    { label: 'Pre-Salted Whisk & Cold Butter', c: 20, f: 68, cue: 'Salted beaten eggs sit 5 min to keep curds tender; cold butter coats cold pan.', alt: 'Stage 1 pre-salted egg whisking and cold butter pan prep' },
+    { label: 'Low-Heat On-Off Ribbon Fold', c: 82, f: 180, cue: 'Slow figure-eight silicone-spatula folds on and off low heat build glossy ribbons.', alt: 'Stage 2 gentle low-heat curd formation for soft scrambled eggs' },
+    { label: 'Pull Early for Glossy Custard Curd', c: 71, f: 160, cue: 'Pulled slightly glossy off flame; residual heat finishes velvety curds on toast.', alt: 'Stage 3 finished silky British soft scrambled eggs' },
+  ),
+  'homemade-hash-browns': vp(
+    'homemade-hash-browns',
+    { label: 'Tea-Towel Bone-Dry Potato Wring', c: 20, f: 68, cue: 'Grated floury potatoes twisted bone-dry in a tea towel; settled starch kept.', alt: 'Stage 1 wringing grated floury potatoes dry in tea towel' },
+    { label: 'Medium-High Oil & Butter Crust', c: 180, f: 356, cue: 'Thin 1.5 cm patties fry undisturbed 5 min per side until rigid amber-gold.', alt: 'Stage 2 hash browns frying crisp golden in cast iron' },
+    { label: 'Audible Crunch & Fluffy Interior', c: 175, f: 347, cue: 'Drained on rack with sea salt; snaps cleanly under a fork without greasiness.', alt: 'Stage 3 finished shatter-crisp homemade British hash browns' },
+  ),
+  'bubble-and-squeak': vp(
+    'bubble-and-squeak',
+    { label: 'Cold Dry Mash & Squeezed Cabbage', c: 4, f: 39, cue: 'Leftover mash (<2 days old) folded with bone-dry chopped cabbage and butter.', alt: 'Stage 1 cold dry mash and squeezed cabbage mix for bubble and squeak' },
+    { label: 'Undisturbed 6-Min Cast-Iron Disc', c: 170, f: 338, cue: 'Pressed flat in butter and oil; single confident plate-flip browns both faces.', alt: 'Stage 2 crusting whole-pan bubble and squeak disc' },
+    { label: 'Deep Gold Crust & 75 °C / 30s Core', c: 75, f: 167, cue: 'Steaming hot throughout (75 C for 30s, reheated once only) with caramel rim.', alt: 'Stage 3 finished golden bubble and squeak sliced crisp' },
+  ),
+  'bubble-and-squeak-cakes': vp(
+    'bubble-and-squeak-cakes',
+    { label: '2 cm Firm Patties & 20-Min Chill', c: 4, f: 39, cue: 'Finely chopped cabbage + Cheddar pressed firm into 2 cm rounds and chilled 20m.', alt: 'Stage 1 firm-pressed chilled 2 cm bubble and squeak cakes' },
+    { label: 'Hot-Ish 3-Min Undisturbed Sear', c: 175, f: 347, cue: 'Medium heat butter-oil film creates lacy caught-cheese rims on both faces.', alt: 'Stage 2 searing crisp bubble and squeak cakes in skillet' },
+    { label: '75 °C / 30s Core & Audible Crust', c: 75, f: 167, cue: 'Steaming hot 75 C centre for 30s (reheated once only); crisp crust, soft middle.', alt: 'Stage 3 finished golden bubble and squeak cakes' },
+  ),
+  'traditional-fried-bread': vp(
+    'traditional-fried-bread',
+    { label: 'Day-Old Thick White Bloomer Slice', c: 20, f: 68, cue: 'Slightly stale 24-hour white loaf absorbs half the fat of fresh sandwich bread.', alt: 'Stage 1 day-old thick farmhouse white bread prep for fried bread' },
+    { label: '180 °C Clear Bacon-Fat Flash Fry', c: 180, f: 356, cue: 'Hot shimmering bacon dripping seals outer starch instantly on contact (2m/side).', alt: 'Stage 2 frying bread golden in clear hot bacon dripping' },
+    { label: 'Dry Shatter-Crisp Gold Crust', c: 180, f: 356, cue: 'Brief 10s drain on paper leaves crisp dry face with tender butter-soft centre.', alt: 'Stage 3 finished crisp golden traditional British fried bread' },
+  ),
+  'homemade-crumpets': vp(
+    'homemade-crumpets',
+    { label: 'Foaming Yeast & Bicarb Batter', c: 28, f: 82, cue: 'Active yeast proofed 45 min, then warmed bicarb whisked in to spark micro-bubbles.', alt: 'Stage 1 aerated yeast and bicarbonate crumpet batter' },
+    { label: '165 °C Oiled Rings & Bubble Burst', c: 165, f: 329, cue: 'Cooked strictly one-sided in 9 cm steel rings until tunnels burst matte across top.', alt: 'Stage 2 crumpet holes bursting open inside griddle rings' },
+    { label: 'Cratered Top & Quick Grill Toast', c: 210, f: 410, cue: 'Rings slip free cleanly; pale cratered top toasted lightly to hold melted butter.', alt: 'Stage 3 finished homemade crumpets flooded with melted butter' },
+  ),
+  'homemade-english-muffins': vp(
+    'homemade-english-muffins',
+    { label: 'Semolina-Dusted Proofed Rounds', c: 26, f: 79, cue: 'Soft enriched dough cut 2 cm thick, coated in fine semolina, and proofed puffy.', alt: 'Stage 1 semolina-dusted proofed English muffin dough rounds' },
+    { label: 'Low Dry Cast-Iron Griddle Bake', c: 155, f: 311, cue: 'Cooked slowly 6–7 min per side on dry cast iron until crisp golden faces form.', alt: 'Stage 2 dry-griddling English muffins on cast iron' },
+    { label: '93 °C Internal & Fork-Split Nooks', c: 93, f: 200, cue: 'Cooled 15 min then split around equator strictly with a fork for craggy crannies.', alt: 'Stage 3 finished fork-split toasted English muffins' },
+  ),
+  'homemade-british-style-baked-beans': vp(
+    'homemade-british-style-baked-beans',
+    { label: 'Tender Haricot & Savoury Tomato', c: 100, f: 212, cue: 'Small haricot beans paired with passata, cider vinegar, and smoked paprika (not molasses).', alt: 'Stage 1 haricot beans and savoury tomato base prep' },
+    { label: 'Uncovered Glossy Sauce Reduction', c: 92, f: 198, cue: 'Bare simmer thickens sauce to coat the back of a spoon without splitting skins.', alt: 'Stage 2 gentle reduction of homemade British baked beans' },
+    { label: 'Velvet Savoury Glaze & Butter Fold', c: 88, f: 190, cue: 'Stands proud beside sausages and toast with bright tangy tomato-pepper finish.', alt: 'Stage 3 finished glossy homemade British baked beans' },
+  ),
+  'grilled-breakfast-tomatoes': vp(
+    'grilled-breakfast-tomatoes',
+    { label: 'Ripe Plum Halves & Light Oil Rub', c: 20, f: 68, cue: 'Firm ripe plum tomatoes (USDA FDC 170457) halved cleanly across the equator.', alt: 'Stage 1 halved plum tomatoes brushed with oil and thyme' },
+    { label: 'High Overhead Grill / Cut Sear', c: 220, f: 428, cue: 'Blistered cut-side up under hot grill (or cut-side down in iron) to drive off juice.', alt: 'Stage 2 caramelising breakfast tomatoes under high grill' },
+    { label: 'Blistered Skin & Jammy Intact Pulp', c: 95, f: 203, cue: 'Holds shape cleanly on the fork with zero watery red puddle on the plate.', alt: 'Stage 3 finished caramelised grilled breakfast tomatoes' },
+  ),
+  'buttered-button-mushrooms': vp(
+    'buttered-button-mushrooms',
+    { label: 'Dry-Wiped Halves in Single Layer', c: 20, f: 68, cue: 'Brushed clean without soaking; cut-side down with breathing space in hot pan.', alt: 'Stage 1 dry-wiped button mushrooms arranged cut-side down' },
+    { label: '4-Min Undisturbed Cut-Face Sear', c: 175, f: 347, cue: 'Zero salt and zero stirring while cut faces turn deep walnut-brown cleanly.', alt: 'Stage 2 undisturbed golden-brown mushroom sear' },
+    { label: 'Late Butter, Sea Salt & Thyme Glaze', c: 160, f: 320, cue: 'Tossed briefly with foaming butter and sea salt; glossy brown, never grey.', alt: 'Stage 3 finished glossy buttered button mushrooms' },
+  ),
+  'air-fryer-full-english-breakfast': vp(
+    'air-fryer-full-english-breakfast',
+    { label: '190 °C Preheat & Sausage First Load', c: 190, f: 375, cue: 'Thick sausages and hash browns start 8 min ahead of bacon in single-layer basket.', alt: 'Stage 1 staged air-fryer basket with sausages and hash browns' },
+    { label: 'T-10 Bacon, Pudding & Tomato Drop', c: 190, f: 375, cue: 'Back bacon and tomatoes join half-cooked sausages so every piece browns evenly.', alt: 'Stage 2 full staged air-fryer fry-up mid-cook' },
+    { label: '75 °C / 30s Core & Crisp Finish', c: 75, f: 167, cue: 'Sausages probe 75 C for 30s; paired with fresh skillet egg and warm beans.', alt: 'Stage 3 finished crisp air-fryer Full English breakfast' },
+  ),
+  'oven-tray-full-english-breakfast': vp(
+    'oven-tray-full-english-breakfast',
+    { label: '200 °C / 180 °C Fan Hot Tray Start', c: 200, f: 400, cue: 'Preheated steel roasting tin sears sausages and tomatoes immediately on contact.', alt: 'Stage 1 preheated oven tray staging for Full English' },
+    { label: 'Mid-Bake Bacon & Mushroom Addition', c: 200, f: 400, cue: 'Sausages turned at 12 min; back bacon and mushrooms nestle into rendered fat.', alt: 'Stage 2 oven tray bake mid-stage browning' },
+    { label: '75 °C Sausages & Tray-Set Eggs', c: 75, f: 167, cue: 'Sausages verify 75 C for 30s; cracked eggs set gently 4 min in hot tray corners.', alt: 'Stage 3 finished oven-tray Full English breakfast' },
+  ),
+  'bacon-butty-with-brown-sauce': vp(
+    'bacon-butty-with-brown-sauce',
+    { label: 'Cold-Pan Back Bacon & Thick Bloomer', c: 22, f: 72, cue: 'Dry-cured back rashers start cold while thick white bloomer sits ready to butter.', alt: 'Stage 1 dry-cured back bacon and thick white bloomer prep' },
+    { label: 'Crisp Fat Render & Edge Buttering', c: 165, f: 329, cue: 'Both bread faces buttered right to the crust to seal against hot brown sauce.', alt: 'Stage 2 crisping back bacon fat for bacon butty' },
+    { label: 'Hot Steam-Melted Butter & Sauce', c: 75, f: 167, cue: 'Four hot rashers folded thick with tamarind brown sauce, pressed once and halved.', alt: 'Stage 3 finished classic British bacon butty with brown sauce' },
+  ),
+  'homemade-brown-breakfast-sauce': vp(
+    'homemade-brown-breakfast-sauce',
+    { label: 'Dates, Tamarind & Malt Vinegar', c: 100, f: 212, cue: 'Chopped dates, apples, tamarind pulp, shallots, and warm spices steeped in vinegar.', alt: 'Stage 1 dates, tamarind, and malt vinegar base for brown sauce' },
+    { label: '45-Min Slow Reduction & Sieve', c: 94, f: 201, cue: 'Simmered dark mahogany, blended velvety smooth, and pressed through a fine sieve.', alt: 'Stage 2 reducing dark glossy British brown sauce' },
+    { label: 'Sharp-Spiced Glossy Bottle Finish', c: 20, f: 68, cue: 'Cools to rich spoon-coating sheen that cuts pork fat and black pudding cleanly.', alt: 'Stage 3 finished homemade British brown breakfast sauce' },
+  ),
+  'builders-tea': vp(
+    'builders-tea',
+    { label: 'Fresh Cold Water & Warmed Mug', c: 99, f: 210, cue: 'Freshly drawn aerated water boiled once and poured 20s off click over strong tea.', alt: 'Stage 1 freshly boiled kettle water pouring onto Assam tea bag' },
+    { label: '3–4 Min Press-and-Fold Steep', c: 92, f: 198, cue: 'Periodic teaspoon press builds deep opaque brick-tan liquor without stewing past 4.5m.', alt: 'Stage 2 steeping strong brick-tan Builders tea' },
+    { label: 'Bag Out, Cold Whole Milk Last', c: 82, f: 180, cue: 'Gentle bag squeeze, 50 ml whole milk into hot tea -> warm tan with fine froth.', alt: 'Stage 3 finished steaming mug of British Builders tea' },
+  ),
+  'vegan-full-english-breakfast': vp(
+    'vegan-full-english-breakfast',
+    { label: 'Dry-Pan Mushrooms & Smoked Seasoning', c: 175, f: 347, cue: 'Field mushrooms sear undisturbed while plant sausages and hash browns start crisp.', alt: 'Stage 1 vegan Full English cast-iron staging' },
+    { label: 'Cut-Down Tomatoes & Glossy Beans', c: 170, f: 338, cue: 'Plum tomatoes caramelise dry; turmeric-black-salt tofu or plant links sear crisp.', alt: 'Stage 2 browning plant sausages, mushrooms, and tomatoes' },
+    { label: 'Hot Balanced Plant Caff Plate', c: 75, f: 167, cue: 'Plant sausages hit 75 C core beside crisp hash browns, beans, spinach, and toast.', alt: 'Stage 3 finished complete Vegan Full English Breakfast' },
+  ),
+};

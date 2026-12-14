@@ -1,0 +1,341 @@
+{
+  "id": "035",
+  "slug": "full-english-breakfast-hash",
+  "status": "published",
+  "titleEn": "Full English Breakfast Hash",
+  "titleRegional": "Breakfast Hash",
+  "pronunciationEn": "[full english breakfast hash (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full English home and caff breakfast cookery (England (Traditional Caff & Farmhouse)), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The full English collapsed into one pan and one dish: potatoes, bacon, sausage, black pudding, mushroom, and tomato all diced and fried together into a browned, layered hash, with eggs cracked over the top and baked in place until the whites set and the yolks stay running.  It is the full English's architecture with the assembly step deleted — everything cooks in one pan, the fat economy runs itself, and the eggs baste in the accumulated essence of the entire breakfast.",
+  "headnote": "The full English collapsed into one pan and one dish: potatoes, bacon, sausage, black pudding, mushroom, and tomato all diced and fried together into a browned, layered hash, with eggs cracked over the top and baked in place until the whites set and the yolks stay running. It is the full English's architecture with the assembly step deleted — everything cooks in one pan, the fat economy runs itself, and the eggs baste in the accumulated essence of the entire breakfast. The hash is a genuinely old breakfast form — the café's \"mixed grill hash\" and the American skillet's British cousin — and it is the most forgiving way to feed four people a full English from a single frying pan.",
+  "course": "potatoes-hash-and-bubble-and-squeak",
+  "legacyCategory": "modern-fry-ups",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 35,
+    "passiveMinutes": 0,
+    "totalMinutes": 50
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The hash base",
+      "items": [
+        {
+          "metricQty": 800,
+          "metricUnit": "g",
+          "usQty": 28.2,
+          "usUnit": "oz",
+          "item": "floury potatoes (Maris Piper)",
+          "prepNote": "cut into 1.5 cm dice, no need to par-boil; raw dice roasts beautifully in the pan's fat",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "rashers smoked back bacon, diced small",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 320,
+          "metricUnit": "g",
+          "usQty": 11.3,
+          "usUnit": "oz",
+          "item": "pork sausages, skins removed, meat broken into nuggets",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "black pudding",
+          "prepNote": "cut into 1.5 cm dice",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "chestnut mushrooms",
+          "prepNote": "quartered",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "medium onion, diced",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 240,
+          "metricUnit": "g",
+          "usQty": 8.5,
+          "usUnit": "oz",
+          "item": "tomatoes, deseeded and diced",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The eggs and finish",
+      "items": [
+        {
+          "metricQty": 220,
+          "metricUnit": "g",
+          "usQty": 7.8,
+          "usUnit": "oz",
+          "item": "large eggs",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "neutral oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "g",
+          "usQty": 0.11,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fresh thyme leaves",
+          "prepNote": "or ½ tsp dried",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "ml",
+          "usQty": 0.7,
+          "usUnit": "tbsp",
+          "item": "mushroom ketchup (optional",
+          "prepNote": "stirred in at the end)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Brown breakfast sauce and toast, to serve",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Steam-fry the potatoes — 12 minutes covered",
+      "instruction": "Heat the oil in the pan over medium heat, add the potato dice with half the salt, toss to coat, then add 60 ml of water, cover, and cook 10 minutes, until the water has evaporated and the dice are nearly tender. Uncover, add 15 g of the butter, raise the heat to medium-high, and fry 4–5 minutes, turning only twice, until two faces of most dice are golden. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "timerMinutes": 10,
+      "sensoryCue": "the potato dice are golden-crusted on their faces, fluffy within, and the pan's base carries a lace of fond. The crust has been built; the next stages must preserve it."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Brown the meats in the pan — 8 minutes",
+      "instruction": "Push the potatoes to the pan's edges and add the sausage nuggets to the centre. Cook 3 minutes to brown, then add the bacon dice for 3 minutes more, then the black pudding dice for a final 2 minutes, folding everything together at the end. Deglaze the fond with the mushroom ketchup (or a splash of water if not using), scraping the browned bits up into the hash. The sausagemeat is done at 71 °C (160 °F).",
+      "timerMinutes": 3,
+      "sensoryCue": "the sausage is browned and cooked through, the bacon rendered and glassy-edged, the black pudding crusted but intact — and every piece in the pan is now coated in the layered fond of all three. The hash smells like a full English already."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "The vegetables — 6 minutes",
+      "instruction": "Add the onion and mushrooms, cook 3 minutes until the onion softens and the mushrooms brown, then the tomato dice for 2 minutes more, just to heat through and soften. Season with the remaining salt, pepper, and thyme, and taste the hash now — it should taste bold, a shade saltier than comfortable, because the eggs will mute it.",
+      "timerMinutes": 3,
+      "sensoryCue": "the hash is a uniformly browned, evenly seasoned mixture where every spoonful carries potato, meat, and vegetable in proportion; no pale onion, no raw-mushroom patches."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "The wells and the eggs — 5 minutes, lidded",
+      "instruction": "Level the hash's surface, make 4 wells with the back of a spoon, drop the remaining 15 g butter around the hash's rim, and crack an egg into each well. Cover, reduce the heat to medium-low, and cook 4–5 minutes until the whites are just set and the yolks still tremble.",
+      "timerMinutes": 5,
+      "sensoryCue": "the whites are opaque from steam's gentle cook, the yolks dome liquid and wobble when the pan is nudged. The hash around them is still bubbling faintly at the edges. This is the dish finished — eggs baked into the breakfast itself."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "Serve in the pan",
+      "instruction": "Bring the pan to the table on a board with the brown sauce alongside and toast cut into soldiers. Each serving is a wedge of hash with its egg — the yolk broken at the table and stirred through.",
+      "sensoryCue": "the eating test: the yolk runs into the hash's crevices, every forkful is potato-and-full-English together, and the pan's bottom layer (served last, fought over) is the crispest of all."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Potatoes raw in the middle",
+      "rootCause": "Dice too large or steam stage skipped",
+      "immediateFix": "Uniform 1.5 cm; the covered 10 minutes with water is what cooks them through"
+    },
+    {
+      "symptom": "Hash turned to mash",
+      "rootCause": "Over-stirred through the stages",
+      "immediateFix": "Turn, don't stir; one deliberate fold per stage"
+    },
+    {
+      "symptom": "Black pudding dissolved to crumbs",
+      "rootCause": "Added too early or diced too small",
+      "immediateFix": "1.5 cm dice, final 2 minutes of the meat stage only"
+    },
+    {
+      "symptom": "Egg whites set, yolks hard",
+      "rootCause": "Heat too high or lid left on",
+      "immediateFix": "Medium-low, and the straight-up lid check at 4 minutes"
+    }
+  ],
+  "chefTips": [
+    "the push-to-edges move is the hash's version of the fat economy's sequencing: each new component hits the pan's hottest centre, browns in the accumulated fat, and joins the ring. The one deliberate fold at the end of the stage mixes without smashing — the potato crust survives as crust, no",
+    "the lid is what sets the whites without flipping or basting — a pan-sized steamer over the hash. Check at 4 minutes by lifting the lid straight up (tilting dumps condensation back onto the yolks, clouding them); the whites' doneness advances visibly every 30 seconds, so stand by for the la",
+    "Uniform 1.5 cm dice is the recipe's spine. Everything — potato, black pudding, mushroom — at the same size means one cooking window and even browning. This is fifteen minutes of knife work that makes the pan behave.",
+    "A wide, heavy pan with a lid — 28–30 cm, cast iron ideal. The lid does two jobs: it steams the raw potato dice through in the first stage, and it sets the egg whites at the end."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "butcherSpecKey": "cumberland-lincolnshire-sausages",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/full-english-breakfast-hash/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/full-english-breakfast-hash/hero-16x9.webp",
+    "card4x3": "/images/recipes/full-english-breakfast-hash/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/full-english-breakfast-hash/card-4x3.webp",
+    "square1x1": "/images/recipes/full-english-breakfast-hash/square-1x1.webp",
+    "ogCard": "/images/og/full-english-breakfast-hash.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Full English Breakfast Hash cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/full-english-breakfast-hash/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

@@ -1,0 +1,247 @@
+{
+  "id": "019",
+  "slug": "buttered-button-mushrooms",
+  "status": "published",
+  "titleEn": "Buttered Button Mushrooms",
+  "titleRegional": "Buttered Mushrooms",
+  "pronunciationEn": "[buttered button mushrooms (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full Welsh home and caff breakfast cookery (Wales & Home Counties), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The café mushroom: small, whole, glossy with butter, seasoned with nothing but salt, pepper, and patience.  No garlic, no cream, no herby flourish — those are dinner mushrooms.",
+  "headnote": "The café mushroom: small, whole, glossy with butter, seasoned with nothing but salt, pepper, and patience. No garlic, no cream, no herby flourish — those are dinner mushrooms. A breakfast mushroom has one job, and that is to arrive juicy and browned and faintly sweet, in a small heap beside the eggs, ready to be speared whole. The technique that separates the good ones from the boiled-grey ones is dry-then-fat: the mushrooms go into a hot pan on their own first, so their water leaves them as steam and the surfaces brown. Only when they've taken colour does the butter go in — to glaze, not to fry. Butter from the start gives you pale mushrooms poaching in their own grey water. Order of operations is everything.",
+  "course": "beans-tomatoes-mushrooms-and-sauces",
+  "legacyCategory": "eggs-&-vegetables",
+  "region": "full-welsh",
+  "countyOrigin": "Wales & Home Counties",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Milk"
+  ],
+  "timings": {
+    "prepMinutes": 5,
+    "cookMinutes": 8,
+    "passiveMinutes": 0,
+    "totalMinutes": 13
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The mushrooms",
+      "items": [
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14.1,
+          "usUnit": "oz",
+          "item": "button mushrooms",
+          "prepNote": "left whole if small, halved if larger than a walnut",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "unsalted butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "neutral oil (for the browning stage)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "g",
+          "usQty": 0.11,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "freshly cracked black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To finish",
+      "items": [
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "finely chopped flat-leaf parsley (optional)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "A squeeze of lemon juice (about 5 ml), optional but classic",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Dry-sear, undisturbed",
+      "instruction": "Heat the oil in a wide frying pan over medium-high heat until it shimmers. Add the mushrooms in a single layer, as many as fit without crowding (work in two batches if needed), and leave them alone for 2–3 minutes. They will hiss, then quiet as they release water, then hiss again as the water cooks off and the caps begin to catch colour. Toss once, then leave another 2 minutes.",
+      "timerMinutes": 3,
+      "sensoryCue": "the caps are deeply browned on their undersides — a proper chestnut colour, not pale beige — and the pan is dry, with no pooling liquid. If liquid still sloshes, keep cooking; the mushrooms are still boiling in their own water and cannot brown yet."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Butter, salt, pepper — in that order, off the boil",
+      "instruction": "Drop the heat to medium-low, add the butter, and toss the mushrooms continuously for 60–90 seconds as it foams and glazes every surface. Salt and pepper go in now, with the butter, not before — early salt pulls water out and undoes the browning you just earned.",
+      "sensoryCue": "every mushroom is glossy and coated, the butter has stopped foaming and smells nutty but not browned, and a mushroom cut in half is juicy within — not shrivelled."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Finish and land",
+      "instruction": "Kill the heat, squeeze over the lemon if using, scatter the parsley if using, and tumble the mushrooms into a warm dish. They should sit in a shallow spoonful of buttery juices — serve that juice with them; it is the best thing on the plate for mopping.",
+      "sensoryCue": "eaten straight from the dish, a mushroom should give a clean bite, release savoury juice, and leave butter on the fork. No squeak, no greasiness, no grey."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Pale, grey, watery mushrooms",
+      "rootCause": "Pan crowded or mushrooms washed",
+      "immediateFix": "Single layer, two batches; brush, never soak; wait for the pan to go dry before butter"
+    },
+    {
+      "symptom": "Burnt spots, raw interiors",
+      "rootCause": "Heat too high for the sear stage",
+      "immediateFix": "Medium-high, not maximum — browning takes 4–6 minutes total"
+    },
+    {
+      "symptom": "Butter turned brown and bitter",
+      "rootCause": "Added over full heat",
+      "immediateFix": "Drop to medium-low first; 60–90 seconds of glaze is all it needs"
+    },
+    {
+      "symptom": "Shrivelled, leathery caps",
+      "rootCause": "Cooked too long after browning",
+      "immediateFix": "The butter stage is brief — once glossy, they're done"
+    }
+  ],
+  "chefTips": [
+    "the two-stage fat is what makes this recipe work. Oil first because oil doesn't burn at browning temperature; butter second because butter's milk solids would scorch over the full sear. The same logic runs the butter-basted egg and the café's whole fat economy — the right fat at the right ",
+    "Do not wash the mushrooms. Water is the enemy of the brown. Brush off any soil with a damp cloth or the soft end of a paper towel; a quick rinse is forgivable, but never a soak — mushrooms drink like sponges and will steam grey in the pan.",
+    "Leave them whole where possible. Cut surfaces leach moisture; whole caps with just the stem trimmed brown beautifully and stay juicy inside. Halve only the big ones, and halve them just before cooking.",
+    "Have the butter cubed and ready by the hob. The pan moves fast at the end, and the butter needs to go in the second the browning is done."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Dry-Wiped Halves in Single Layer",
+      "tempC": 20,
+      "tempF": 68,
+      "textureCue": "Brushed clean without soaking; cut-side down with breathing space in hot pan.",
+      "imageAvif": "/images/process/buttered-button-mushrooms/stage-1.avif",
+      "imageWebp": "/images/process/buttered-button-mushrooms/stage-1.webp",
+      "alt": "Stage 1 dry-wiped button mushrooms arranged cut-side down"
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "4-Min Undisturbed Cut-Face Sear",
+      "tempC": 175,
+      "tempF": 347,
+      "textureCue": "Zero salt and zero stirring while cut faces turn deep walnut-brown cleanly.",
+      "imageAvif": "/images/process/buttered-button-mushrooms/stage-2.avif",
+      "imageWebp": "/images/process/buttered-button-mushrooms/stage-2.webp",
+      "alt": "Stage 2 undisturbed golden-brown mushroom sear"
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Late Butter, Sea Salt & Thyme Glaze",
+      "tempC": 160,
+      "tempF": 320,
+      "textureCue": "Tossed briefly with foaming butter and sea salt; glossy brown, never grey.",
+      "imageAvif": "/images/process/buttered-button-mushrooms/stage-3.avif",
+      "imageWebp": "/images/process/buttered-button-mushrooms/stage-3.webp",
+      "alt": "Stage 3 finished glossy buttered button mushrooms"
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/buttered-button-mushrooms/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/buttered-button-mushrooms/hero-16x9.webp",
+    "card4x3": "/images/recipes/buttered-button-mushrooms/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/buttered-button-mushrooms/card-4x3.webp",
+    "square1x1": "/images/recipes/buttered-button-mushrooms/square-1x1.webp",
+    "ogCard": "/images/og/buttered-button-mushrooms.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Buttered Button Mushrooms cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/buttered-button-mushrooms/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

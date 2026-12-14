@@ -1,0 +1,20 @@
+{
+  "site_name": "Fryup.UK",
+  "site_url": "https://fryup.uk",
+  "legal_entity": "Oak & Main Developers LLC",
+  "contact_email": "contact@fryup.uk",
+  "postal_address": "1223 Cleveland Ave, Suite 200, San Diego, CA 92103",
+  "governing_law": "California",
+  "effective_date": "2026-12-14",
+  "affiliate_links": true,
+  "amazon": true,
+  "disclosure_url": "/affiliate-disclosure/",
+  "analytics": [
+    "Zero invasive third-party trackers, zero advertising pixels, zero cookies, and strictly local browser storage (localStorage) for prep checkboxes, pan synchronizer selections, saved favourites, grocery list items, and unit preferences."
+  ],
+  "pages": [
+    "privacy",
+    "terms",
+    "affiliate-disclosure"
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "id": "028",
+  "slug": "crispy-edged-fried-eggs",
+  "status": "published",
+  "titleEn": "Crispy-Edged Fried Eggs",
+  "titleRegional": "Crispy Fried Eggs",
+  "pronunciationEn": "[crispy-edged fried eggs (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full English home and caff breakfast cookery (England (Traditional Caff & Farmhouse)), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The café's \"spider-web egg\" — the aggressive cousin of the butter-basted master.  Where the basted egg runs gentle and controlled, this one runs hot and fast: a deeper layer of fat, a hotter pan, and the egg's outer white fried to deep golden lace before the main body has finished setting.",
+  "headnote": "The café's \"spider-web egg\" — the aggressive cousin of the butter-basted master. Where the basted egg runs gentle and controlled, this one runs hot and fast: a deeper layer of fat, a hotter pan, and the egg's outer white fried to deep golden lace before the main body has finished setting. The result is three textures in one egg — an edge that shatters, a white that yields, a yolk that runs across the plate like it owns the place. This is the egg that makes a bacon butty feel underdressed and a full English feel finished. Every greasy spoon worth its salt has a cook who can drop one of these on a plate in ninety seconds flat. Here is how they do it.",
+  "course": "eggs-and-dairy",
+  "legacyCategory": "eggs-&-vegetables",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs"
+  ],
+  "timings": {
+    "prepMinutes": 2,
+    "cookMinutes": 3,
+    "passiveMinutes": 0,
+    "totalMinutes": 5
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The eggs and fat",
+      "items": [
+        {
+          "metricQty": 220,
+          "metricUnit": "g",
+          "usQty": 7.8,
+          "usUnit": "oz",
+          "item": "large eggs, at room temperature",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 45,
+          "metricUnit": "ml",
+          "usQty": 3,
+          "usUnit": "tbsp",
+          "item": "neutral oil",
+          "prepNote": "or, better, the rendered fat strained off a full English's bacon",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 0.5,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "freshly cracked black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To serve",
+      "items": [
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "slices thick white bread, toasted, or the components of your fry-up",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Heat the pan to a genuine medium-high",
+      "instruction": "Add the oil and give it 2 minutes. The oil should shimmer and thin out — a drop of egg white introduced to the pan should sizzle violently and bubble at once, not whisper. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "timerMinutes": 2,
+      "sensoryCue": "the oil shimmers with faint movement across its surface, and a drop of egg white sizzles loudly within a second of contact. If the white just sits there quietly, the pan is 30 seconds away — wait."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Drop the eggs and hold the temperature",
+      "instruction": "Slide each egg from its cup into the oil, spacing them apart. The thin outer white will spread and immediately begin bubbling and frying at its edges. Do not touch them. Do not shake the pan. Let the oil do the work — 60 to 90 seconds for lace-edged, up to 2 minutes for deep bronze lace.",
+      "timerMinutes": 2,
+      "sensoryCue": "the outer white has turned golden-brown and lacy at the edges — a crisp mesh that crackles faintly when the pan is tilted — while the main body of the white is fully opaque and set, and the yolk still trembles. This is the architecture: lace, yield, run."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Drain briefly and serve at once",
+      "instruction": "Lift each egg out with a fish slice, let the excess fat drip off for 3 seconds, and land it on the toast or the plate. Salt and pepper now, while the lace is still crackling.",
+      "sensoryCue": "the first forkful gives you the edge's shatter, then the white's yielding, then the yolk's run — three textures in sequence. If the edge has gone soft, the egg waited too long; it holds for no one."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "No crispy edge, just a flat set white",
+      "rootCause": "Oil too cool or too shallow",
+      "immediateFix": "Genuine medium-high and 2–3 mm of fat; the edge needs to *fry*, not set"
+    },
+    {
+      "symptom": "Edges brown, inner white still raw",
+      "rootCause": "Heat too high for the egg's size",
+      "immediateFix": "15 seconds lidded, heat off, to steam-finish the top"
+    },
+    {
+      "symptom": "White scattered across the pan",
+      "rootCause": "Egg cracked straight into hot oil",
+      "immediateFix": "Cup first, every time; lower the egg close to the surface"
+    },
+    {
+      "symptom": "Yolk breaks on landing",
+      "rootCause": "Egg dropped from height",
+      "immediateFix": "Slide from the cup held just above the oil"
+    }
+  ],
+  "chefTips": [
+    "the crispy edge lives or dies on heat and fat depth together. Medium heat with shallow oil gives you a pale, uniformly set egg — the butter-basted master's territory, not this one. Medium-high with 2–3 mm of oil gives you lace in ninety seconds. If the edges brown but the inner white is st",
+    "Room-temperature eggs, always. A fridge-cold egg hits hot oil and the white seizes unevenly — tough outer white, unset inner white. Twenty minutes on the counter fixes it. If you forgot, warm the eggs in a bowl of tap-warm water for 5 minutes.",
+    "The fat depth is the whole trick. You want 2–3 mm of oil across the pan base — enough that the egg's thin outer white floats and fries rather than sticks and steams. A 24 cm pan needs roughly 3 tablespoons (45 ml).",
+    "Crack each egg into a small cup first. Dropping a cold, shell-flecked egg directly into violently hot oil is how you get white scattered to the pan's edges and a burn on your wrist. The cup costs you five seconds and saves the egg."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Ramekin Crack & Shimmering Dripping",
+      "tempC": 175,
+      "tempF": 347,
+      "textureCue": "Fresh British Lion eggs cracked into ramekins; clear bacon fat shimmers hot.",
+      "imageAvif": "/images/process/crispy-edged-fried-eggs/stage-1.avif",
+      "imageWebp": "/images/process/crispy-edged-fried-eggs/stage-1.webp",
+      "alt": "Stage 1 hot bacon dripping setup for crispy-edged fried eggs"
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Instant Lacy Skirt & Spoon Baste",
+      "tempC": 175,
+      "tempF": 347,
+      "textureCue": "Outer albumen blisters lacy-gold on contact while hot fat sets inner white.",
+      "imageAvif": "/images/process/crispy-edged-fried-eggs/stage-2.avif",
+      "imageWebp": "/images/process/crispy-edged-fried-eggs/stage-2.webp",
+      "alt": "Stage 2 egg white blistering crisp in bacon fat"
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Set Opaque White & Liquid Yolk",
+      "tempC": 65,
+      "tempF": 149,
+      "textureCue": "90–120s total: crisp amber skirt, zero raw white, glossy domed runny yolk.",
+      "imageAvif": "/images/process/crispy-edged-fried-eggs/stage-3.avif",
+      "imageWebp": "/images/process/crispy-edged-fried-eggs/stage-3.webp",
+      "alt": "Stage 3 finished crispy-edged British fried eggs"
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/crispy-edged-fried-eggs/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/crispy-edged-fried-eggs/hero-16x9.webp",
+    "card4x3": "/images/recipes/crispy-edged-fried-eggs/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/crispy-edged-fried-eggs/card-4x3.webp",
+    "square1x1": "/images/recipes/crispy-edged-fried-eggs/square-1x1.webp",
+    "ogCard": "/images/og/crispy-edged-fried-eggs.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Crispy-Edged Fried Eggs cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/crispy-edged-fried-eggs/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

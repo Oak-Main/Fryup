@@ -1,0 +1,367 @@
+{
+  "id": "038",
+  "slug": "full-english-breakfast-pizza",
+  "status": "published",
+  "titleEn": "Full English Breakfast Pizza",
+  "titleRegional": "Breakfast Pizza",
+  "pronunciationEn": "[full english breakfast pizza (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Modern British Caff home and caff breakfast cookery (Contemporary British Bakeries), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "Full English Breakfast Pizza (Modern British Caff, Contemporary British Bakeries) cooks in 160 minutes (85 min prep, 15 min cook, 60 min rest) using dual UK metric and US imperial precision with UK FSA thermal checks.",
+  "headnote": "The full English on a pizza base: a thin, oven-blistered crust spread with a tomato-and-brown-sauce base, loaded with sausage crumbles, bacon, mushrooms, and black pudding, and finished — after the bake — with eggs cracked on in the last minutes so the yolks arrive runny and the whites set into the pizza's own sauce. It is the dish that sounds like a stunt and eats like a tradition-in-waiting: every component is already a pizza topping in disguise, and the egg-on-pizza idea belongs to half the world's breakfast cultures already. Rooted in the Modern British Caff tradition (Contemporary British Bakeries), reliable execution comes down to unhurried cold-pan fat rendering, verifying UK Food Standards Agency 75 °C (167 °F) core pork safety for 30 seconds, and landing every element onto pre-warmed stoneware plates in both UK and North American kitchens.",
+  "course": "griddle-breads-farls-and-scones",
+  "legacyCategory": "modern-fry-ups",
+  "region": "vegetarian-vegan-and-modern-caff",
+  "countyOrigin": "Contemporary British Bakeries",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Traditional British"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 85,
+    "cookMinutes": 15,
+    "passiveMinutes": 60,
+    "totalMinutes": 160
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Oven / Fan Setting",
+      "celsius": 200,
+      "fanCelsius": 180,
+      "fahrenheit": 400,
+      "note": "Gas Mark 6 · preheat heavy baking trays thoroughly."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The dough",
+      "items": [
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 8.8,
+          "usUnit": "oz",
+          "item": "strong white bread flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "instant yeast",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 0.3,
+          "usUnit": "tbsp",
+          "item": "olive oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 170,
+          "metricUnit": "ml",
+          "usQty": 0.72,
+          "usUnit": "cup",
+          "item": "warm water",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The base sauce",
+      "items": [
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "passata",
+          "prepNote": "simmered 8 minutes until thick",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 0.35,
+          "usUnit": "oz",
+          "item": "brown breakfast sauce",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "smoked paprika",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The toppings",
+      "items": [
+        {
+          "metricQty": 160,
+          "metricUnit": "g",
+          "usQty": 5.6,
+          "usUnit": "oz",
+          "item": "pork sausages, skins removed, crumbled and browned",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "rashers back bacon, chopped and cooked to just-under",
+          "prepNote": "3 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 80,
+          "metricUnit": "g",
+          "usQty": 2.8,
+          "usUnit": "oz",
+          "item": "black pudding",
+          "prepNote": "crumbled and seared",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 80,
+          "metricUnit": "g",
+          "usQty": 2.8,
+          "usUnit": "oz",
+          "item": "chestnut mushrooms",
+          "prepNote": "sliced and browned dry",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "mature Cheddar or mozzarella",
+          "prepNote": "grated (a 50/50 mix is the house blend)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 110,
+          "metricUnit": "g",
+          "usQty": 3.9,
+          "usUnit": "oz",
+          "item": "large eggs",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "slices black pudding, optional extra for the finish",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To finish",
+      "items": [
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "chopped chives or parsley",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Black pepper; brown sauce drizzle for the slices",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Mix, knead, rise",
+      "instruction": "Combine the flour, yeast, and salt, add the oil and water, and knead 8 minutes to a smooth, elastic ball. Oil a bowl, cover the dough, and rise 1 hour until doubled. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "timerMinutes": 8,
+      "sensoryCue": "the dough domes and jiggles, and a poked dent fills slowly — the standard proof. This is also when the toppings and sauce cook."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Simmer the sauce and cook the toppings",
+      "instruction": "Reduce the passata with the brown sauce, paprika, and salt for 8 minutes until it mounds on a spoon — thick enough to spread as a layer, not a puddle. Brown the crumbled sausage 6 minutes; add the bacon for the last 3; sear the black pudding crumb alongside; brown the mushrooms separately until dry. Cool everything. The sausagemeat is done at 71 °C (160 °F).",
+      "timerMinutes": 8,
+      "sensoryCue": "the sauce holds a spatula trail; the toppings sit in their bowl with no juice pooling at the bottom. The brown sauce in the base is the pizza's full-English signature — tomato's fruit with the breakfast table's spice underneath."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Shape and top",
+      "instruction": "Heat the stone at 240 °C-plus for 30 minutes. Stretch or roll the dough to a 30 cm round on a floured peel or upturned tray. Spread the sauce to within 2 cm of the edge, scatter the cheese, then the sausage, bacon, pudding, and mushrooms evenly — no mountains, everything one layer deep.",
+      "timerMinutes": 30,
+      "sensoryCue": "an even, flat-topped disc where no component towers — tall toppings slide, and the eggs need level ground. The 2 cm sauce-free rim is the crust's handle."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Bake 8 minutes, eggs on, 4 more",
+      "instruction": "Slide the pizza onto the stone and bake 8 minutes, until the crust's rim has puffed and blisters. Pull the pizza out (peel under, confident), make two wells in the toppings with the back of a spoon, and slide an egg into each. Back in the oven for 3–4 minutes, until the whites are just set and the yolks still run.",
+      "timerMinutes": 8,
+      "sensoryCue": "whites set opaque but glossy-topped, yolks domed and liquid; the crust's edge deep-gold with char freckles at its blisters. The eggs' 4 minutes is the window — check at 3, and remember the yolk keeps cooking on the hot pizza for the next five minutes of serving."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "Finish at the board",
+      "instruction": "The pizza to a board, chives and pepper over, and cut into wedges with the eggs' yolks breaking across the slices — each slice sauced by design.",
+      "sensoryCue": "the eating test: crust crackles and chars at the rim, the base holds crisp under its toppings, and the first slice carries egg, sausage, bacon, and pudding with the sauce's brown-sauce undertone. The full English and the pizza have signed their treaty."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Soggy-centred base",
+      "rootCause": "Thin sauce, wet toppings, or cool oven",
+      "immediateFix": "Reduce the sauce; dry the mushrooms; stone at maximum for 30 minutes"
+    },
+    {
+      "symptom": "Eggs overcooked",
+      "rootCause": "On from the start, or left too long",
+      "immediateFix": "The door-crack at 8 minutes; 3–4 minutes with a check"
+    },
+    {
+      "symptom": "Toppings slid off at the slice",
+      "rootCause": "Overloaded or no level wells",
+      "immediateFix": "One flat layer; wells for the eggs"
+    },
+    {
+      "symptom": "Cracker crust",
+      "rootCause": "Dough under-risen or rolled too thin",
+      "immediateFix": "The full hour; 3–4 mm centre thickness"
+    }
+  ],
+  "chefTips": [
+    "the late-egg method is the record's whole technique: eggs on from the start give you 12-minute yolks — chalk and rubber — because the white's 4-minute set and the yolk's liquid window cannot survive a pizza's full bake. Cracking them on at the door, into wells pressed into the toppings, gi",
+    "the brown-sauce-in-the-base is this pizza's full-English signature and it works because brown sauce and reduced tomato share a vinegar backbone — the one seasons the other rather than fighting it. Start at 10 g of brown sauce per 100 g of passata and taste after the simmer: the base should",
+    "The dough needs its hour: mix, knead 8 minutes, rise 60 minutes until doubled — a pizza dough short on rise bakes to cracker and sogs at the first sauce. Start it first; everything else happens in its rise.",
+    "The oven as hot as it goes — a pizza stone or upturned baking tray preheated at 240 °C (or higher) for 30 minutes. The base needs the stone's blast to crisp before the toppings wet it."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "butcherSpecKey": "cumberland-lincolnshire-sausages",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/full-english-breakfast-pizza/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/full-english-breakfast-pizza/hero-16x9.webp",
+    "card4x3": "/images/recipes/full-english-breakfast-pizza/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/full-english-breakfast-pizza/card-4x3.webp",
+    "square1x1": "/images/recipes/full-english-breakfast-pizza/square-1x1.webp",
+    "ogCard": "/images/og/full-english-breakfast-pizza.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Full English Breakfast Pizza cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/full-english-breakfast-pizza/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

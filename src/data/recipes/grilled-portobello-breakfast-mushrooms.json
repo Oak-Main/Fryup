@@ -1,0 +1,242 @@
+{
+  "id": "045",
+  "slug": "grilled-portobello-breakfast-mushrooms",
+  "status": "published",
+  "titleEn": "Grilled Portobello Breakfast Mushrooms",
+  "titleRegional": "Portobello Mushrooms",
+  "pronunciationEn": "[grilled portobello breakfast mushrooms (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full Welsh home and caff breakfast cookery (Wales & West Midlands), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The portobello is the full English's big statement mushroom — a plate-sized cap that roasts into a meaty, juice-holding vessel and does double duty as the vegetarian plate's centrepiece and the carnivore plate's best supporting actor.  Where button mushrooms are a heap beside the eggs, the portobello is a destination: gills facing up, seasoned, roasted until the cap's edges crinkle and brown, its cup filled with its own savoury juices.",
+  "headnote": "The portobello is the full English's big statement mushroom — a plate-sized cap that roasts into a meaty, juice-holding vessel and does double duty as the vegetarian plate's centrepiece and the carnivore plate's best supporting actor. Where button mushrooms are a heap beside the eggs, the portobello is a destination: gills facing up, seasoned, roasted until the cap's edges crinkle and brown, its cup filled with its own savoury juices. The method is oven-roasting, not pan-frying — the cap is too large to cook evenly in a pan, and the oven's all-around heat does the work while you cook everything else. It slots into the full English's timing map at the very start, the way a sausage does: long, slow, unattended.",
+  "course": "beans-tomatoes-mushrooms-and-sauces",
+  "legacyCategory": "eggs-&-vegetables",
+  "region": "full-welsh",
+  "countyOrigin": "Wales & West Midlands",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 5,
+    "cookMinutes": 15,
+    "passiveMinutes": 0,
+    "totalMinutes": 20
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The mushrooms",
+      "items": [
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 8.8,
+          "usUnit": "oz",
+          "item": "large portobello mushrooms, stems trimmed flush",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "olive oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "g",
+          "usQty": 0.11,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "freshly cracked black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fresh thyme leaves",
+          "prepNote": "or a pinch dried",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Optional filling (choose one)",
+      "items": [
+        {
+          "metricQty": 40,
+          "metricUnit": "g",
+          "usQty": 1.4,
+          "usUnit": "oz",
+          "item": "mature Cheddar",
+          "prepNote": "grated, or 30 g soft goat's cheese, or 1 slice (25 g) of black pudding, crumbled",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 0.35,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To finish",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "A few drops of balsamic vinegar (about 5 ml) per mushroom, optional",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "chopped chives",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Hot tray, gills down",
+      "instruction": "Preheat the oven to 200 °C (fan 180 °C). Rub both sides of each cap with 2 tablespoons of the oil, season the tops with half the salt and pepper, and place gills-down on a preheated baking tray. Roast 8 minutes.",
+      "timerMinutes": 8,
+      "sensoryCue": "after 8 minutes, the caps' rims have visibly shrunk and browned slightly, and the tray carries a pool of dark mushroom juice around them. If the rim is still pale and taut, give them 3 more minutes."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Flip, season, and roast the cup",
+      "instruction": "Turn the mushrooms gills-up. The cavity left by the trimmed stem now holds the thyme, the remaining salt and pepper, and a small knob of butter each. Roast another 6–7 minutes, until the gill surfaces are deeply browned and the juices in each cup are bubbling and reducing.",
+      "timerMinutes": 7,
+      "sensoryCue": "each cap has slumped into a shallow bowl shape, its edges crinkled and chestnut-brown, and the liquid in the cup has reduced to a couple of syrupy spoonfuls that coat the gills. A knife tip pierced into the cap's thick rim meets no resistance."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Finish and land",
+      "instruction": "Pull the tray, add a few drops of balsamic to each cup if using, scatter with chives, and lift each mushroom onto the plate with a fish slice, cup-up, juices intact.",
+      "sensoryCue": "the first cut through the cap should release juice and offer a dense, almost steak-like bite — savoury, concentrated, faintly sweet at the caramelised rim."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Watery, bland mushroom",
+      "rootCause": "Not drained, roasted too cool, or washed",
+      "immediateFix": "Wipe never soak; 200 °C is firm heat; let the cup juices reduce to syrup"
+    },
+    {
+      "symptom": "Cap dried out and leathery",
+      "rootCause": "Overcooked or no oil on the rim",
+      "immediateFix": "Oil both faces fully; pull at the \"slumped bowl\" stage"
+    },
+    {
+      "symptom": "Filling slid off uncooked",
+      "rootCause": "Added too early with runny cheese",
+      "immediateFix": "Add filling only for the final 3 minutes"
+    },
+    {
+      "symptom": "Stuck to the tray",
+      "rootCause": "Cold tray, no oil",
+      "immediateFix": "Preheat the tray with a film of oil before the mushrooms go on"
+    }
+  ],
+  "chefTips": [
+    "the portobello's juice is the whole point — never pour it away. When the mushroom lands on the plate, that reduced cup of juices goes with it and becomes the sauce for the eggs and toast beside it. If you're adding the cheese or black pudding filling, add it now and return the tray for a f",
+    "Gills up or down — this recipe says down first, then up. Start gills-down on a hot tray so the cap's rim sears and the mushroom doesn't sit in its own steam; flip halfway so the gill cup fills with juices that then reduce into a natural glaze.",
+    "Do not wash them. Wipe the caps with a damp cloth. A soaked portobello roasts into a waterlogged sponge — the opposite of what we want.",
+    "Score the gills lightly in a crosshatch with the tip of a paring knife before cooking — it helps the juices reduce and the seasoning penetrate."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/grilled-portobello-breakfast-mushrooms/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/grilled-portobello-breakfast-mushrooms/hero-16x9.webp",
+    "card4x3": "/images/recipes/grilled-portobello-breakfast-mushrooms/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/grilled-portobello-breakfast-mushrooms/card-4x3.webp",
+    "square1x1": "/images/recipes/grilled-portobello-breakfast-mushrooms/square-1x1.webp",
+    "ogCard": "/images/og/grilled-portobello-breakfast-mushrooms.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Grilled Portobello Breakfast Mushrooms cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/grilled-portobello-breakfast-mushrooms/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

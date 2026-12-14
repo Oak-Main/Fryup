@@ -1,0 +1,279 @@
+{
+  "id": "080",
+  "slug": "traditional-mushroom-ketchup",
+  "status": "published",
+  "titleEn": "Traditional Mushroom Ketchup",
+  "titleRegional": "Mushroom Ketchup",
+  "pronunciationEn": "[traditional mushroom ketchup (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "First recorded in 1730s British cookbooks as salted fermented mushroom liquor—Britain’s original savoury umami table condiment (Georgian England & West Country).",
+  "spoSummary": "The oldest ketchup on the English table — older than the tomato version by a century and the reason the word \"ketchup\" exists at all.  This is the eighteenth-century original: mushrooms packed in salt until they weep their own dark liquid, that liquid simmered with spice, bottled into a thin, intensely savoury sauce the colour of strong tea.",
+  "headnote": "The oldest ketchup on the English table — older than the tomato version by a century and the reason the word \"ketchup\" exists at all. This is the eighteenth-century original: mushrooms packed in salt until they weep their own dark liquid, that liquid simmered with spice, bottled into a thin, intensely savoury sauce the colour of strong tea. It is not red, it is not sweet, and it tastes of nothing but mushroom, concentrated to its absolute limit. A few dashes in gravy, a spoonful over the grilled breakfast tomatoes, a splash in the pan after the sausages come out — this is the café cook's quiet staple, and it was the country's most popular sauce before the tomato stole the name.",
+  "course": "beans-tomatoes-mushrooms-and-sauces",
+  "legacyCategory": "condiments-&-drinks",
+  "region": "west-country-and-cornish",
+  "countyOrigin": "Georgian England & West Country",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 60,
+    "passiveMinutes": 0,
+    "totalMinutes": 75
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 350,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The mushrooms",
+      "items": [
+        {
+          "metricQty": 1000,
+          "metricUnit": "g",
+          "usQty": 2.2,
+          "usUnit": "lb",
+          "item": "cultivated button or chestnut mushrooms (a 250 g addition of wild mushrooms",
+          "prepNote": "field, portobello trimmings, or dried porcini, 15 g, soaked, deepens it further)",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The salt cure",
+      "items": [
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "fine sea salt (3% of mushroom weight",
+          "prepNote": "this is a preserve, not a seasoning)",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The aromatics, for simmering",
+      "items": [
+        {
+          "metricQty": 60,
+          "metricUnit": "g",
+          "usQty": 2.1,
+          "usUnit": "oz",
+          "item": "shallots, quartered",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "½ nutmeg, grated (about 1 g), or a whole half simmered and lifted",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 6,
+          "metricUnit": "whole",
+          "usQty": 6,
+          "usUnit": "whole",
+          "item": "black peppercorns",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "bay leaf",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.2,
+          "usUnit": "oz",
+          "item": "strip orange zest or 2 g ground allspice",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "clove",
+          "usQty": 1,
+          "usUnit": "clove",
+          "item": "garlic, crushed",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 75,
+          "metricUnit": "ml",
+          "usQty": 0.32,
+          "usUnit": "cup",
+          "item": "water (only if the mushrooms yield less liquid than needed)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To finish and stabilise",
+      "items": [
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "sherry vinegar or cider vinegar (optional",
+          "prepNote": "the pure Victorian version omits it; the vinegar guarantees keeping)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "dry sherry or Madeira (optional",
+          "prepNote": "and excellent)",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "The overnight cure",
+      "instruction": "Layer the mushrooms with the salt in your ceramic or glass bowl, pressing them down so the layers contact. Cover with a cloth and leave 12–18 hours at cool room temperature. By morning the salt has pulled a surprising depth of dark liquid from the mushrooms, which will have collapsed to about half their volume.",
+      "sensoryCue": "the bowl holds at least 300 ml of dark, tea-coloured liquid and the mushrooms have slumped and look thoroughly deflated. If the yield looks thin, stir gently, give it another 4 hours — the salt is still working."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "The hot extraction",
+      "instruction": "Tip the mushrooms and every drop of their liquid into a stainless pan. Add the shallots, nutmeg, peppercorns, bay, orange zest or allspice, and garlic. Set over the lowest heat and bring to the barest tremor — not a boil. Hold it there, uncovered, 45 minutes, pressing the mushrooms against the pan's side with a spoon every 10 minutes to squeeze out the last of their liquor.",
+      "timerMinutes": 45,
+      "sensoryCue": "the liquid has darkened further to deep mahogany, the mushrooms have gone grey-brown and lifeless (their flavour is now in the liquid, where it belongs), and the surface carries only the occasional slow bubble."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Strain without pressing",
+      "instruction": "Set a fine sieve or a colander lined with muslin over a clean pan and pour everything through. Let the mushrooms drain by gravity for 10 minutes, pressing only very gently at the end. You want the clear, dark liquor; hard squeezing pushes through cloudiness and sediment.",
+      "timerMinutes": 10,
+      "sensoryCue": "the strained liquor runs clear and dark — translucent mahogany held to the light — with no flecks or murk."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Reduce to ketchup strength",
+      "instruction": "Simmer the strained liquor over medium-low heat 10–20 minutes until it reduces by about a third and the flavour concentrates to an intense, salty-savoury depth. Add the vinegar and sherry if using, and simmer 2 minutes more. Taste with the tip of a spoon — it should be assertively salty, deeply mushroomy, and warming with nutmeg.",
+      "timerMinutes": 20,
+      "sensoryCue": "the sauce coats a spoon lightly — thinner than tomato ketchup, thicker than water — and a single drop on the tongue is a full, savoury statement. This is a seasoning sauce; intensity is the point."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "Bottle hot",
+      "instruction": "Pour through a funnel into the sterilised bottle, seal, cool, and refrigerate. The sauce keeps 3 months cold and improves for the first two weeks as the spice rounds into the mushroom.",
+      "sensoryCue": "after a week, the flavour has married — no sharp salt edge, just depth. The bottle, well handled (clean spoon, refrigerated), shows no fizz or cloudiness."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Mushrooms yielded little liquid overnight",
+      "rootCause": "Too little salt, or cured too briefly",
+      "immediateFix": "Weigh the salt at 3%; stir and extend the cure 4 hours"
+    },
+    {
+      "symptom": "Cloudy sauce",
+      "rootCause": "Boiled hard, or mushrooms squeezed in the strainer",
+      "immediateFix": "Lowest heat only; drain by gravity, press gently at most"
+    },
+    {
+      "symptom": "Too salty to use even in dashes",
+      "rootCause": "Salt ratio drifted high",
+      "immediateFix": "25 ml water + 5 minutes' re-simmer; use in cooking rather than at table"
+    },
+    {
+      "symptom": "Fermented smell or fizz in the bottle",
+      "rootCause": "Under-salted, under-refrigerated, or contaminated handling",
+      "immediateFix": "Discard; next batch: full 3% salt, vinegar added, clean spoon always"
+    }
+  ],
+  "chefTips": [
+    "never let it boil. A hard boil drives off the delicate aromatics with the steam and clouds the liquor; the old recipes call for \"keeping it just hot of the finger\" for a reason. The lowest flame you have, for 45 minutes, extracts more than a boil ever will.",
+    "if the finished sauce tastes unbearably salty on a spoon, that is close to correct — it is used in dashes, the way soy sauce is. But if it is *too* much even by that standard, 25 ml more water and 5 more minutes of simmering with the aromatics walks it back a step.",
+    "Slice or leave whole — both work. Sliced mushrooms salt faster and yield by morning; whole ones take a few hours longer. Either way, the salt does the work, not the knife.",
+    "Choose a non-reactive vessel for the overnight cure — glass, ceramic, or stainless. Aluminium and unlined copper react with the salt and taint the liquor."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/traditional-mushroom-ketchup/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/traditional-mushroom-ketchup/hero-16x9.webp",
+    "card4x3": "/images/recipes/traditional-mushroom-ketchup/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/traditional-mushroom-ketchup/card-4x3.webp",
+    "square1x1": "/images/recipes/traditional-mushroom-ketchup/square-1x1.webp",
+    "ogCard": "/images/og/traditional-mushroom-ketchup.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Traditional Mushroom Ketchup cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/traditional-mushroom-ketchup/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

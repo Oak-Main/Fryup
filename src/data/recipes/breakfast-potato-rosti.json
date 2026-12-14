@@ -1,0 +1,268 @@
+{
+  "id": "010",
+  "slug": "breakfast-potato-rosti",
+  "status": "published",
+  "titleEn": "Breakfast Potato Rösti",
+  "titleRegional": "Potato Rösti",
+  "pronunciationEn": "[breakfast potato rösti (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Crisp grated floury potato patties adopted onto modern British breakfast plates from late-20th-century caffs alongside fried bread (England (Traditional Caff & Farmhouse)).",
+  "spoSummary": "The Swiss technique that the British breakfast adopted as its own: potato grated raw, squeezed ferociously dry, and fried as a single golden cake with a shattering crust and a soft, almost mashed interior.  On the full English plate the rösti does the hash brown's job with more authority — one proper cake instead of a frozen triangle, and a crust the café's best cannot match because the home pan can take the time the caff griddle cannot spare.",
+  "headnote": "The Swiss technique that the British breakfast adopted as its own: potato grated raw, squeezed ferociously dry, and fried as a single golden cake with a shattering crust and a soft, almost mashed interior. On the full English plate the rösti does the hash brown's job with more authority — one proper cake instead of a frozen triangle, and a crust the café's best cannot match because the home pan can take the time the caff griddle cannot spare. The recipe has exactly one secret, and it is aggressive: the potato must be drier than you believe possible. Every gram of surface water steams instead of frying, and steam is the enemy of crust.",
+  "course": "potatoes-hash-and-bubble-and-squeak",
+  "legacyCategory": "potatoes-&-breads",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 20,
+    "passiveMinutes": 0,
+    "totalMinutes": 35
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The rösti",
+      "items": [
+        {
+          "metricQty": 600,
+          "metricUnit": "g",
+          "usQty": 21.2,
+          "usUnit": "oz",
+          "item": "floury potatoes (Maris Piper or King Edward)",
+          "prepNote": "peeled",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "clarified butter or ghee (or 20 g butter plus 15 ml neutral oil",
+          "prepNote": "the oil stops the butter burning over the long fry)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "g",
+          "usQty": 0.11,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "freshly cracked black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "onion",
+          "prepNote": "finely grated (about 30 g, optional; the Swiss would argue, the British breakfast wouldn't)",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To serve",
+      "items": [
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "rashers back bacon, crisped",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 220,
+          "metricUnit": "g",
+          "usQty": 7.8,
+          "usUnit": "oz",
+          "item": "large eggs, fried butter-basted in the rösti pan's fat",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "grilled tomato halves",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 0.35,
+          "usUnit": "oz",
+          "item": "chives",
+          "prepNote": "snipped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Brown breakfast sauce",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Grate and squeeze — the aggressive part",
+      "instruction": "Coarsely grate the potatoes (the large holes of a box grater). Pile onto a clean tea towel, gather the corners, and twist hard over the sink, squeezing until the towel is damp and no more water will come — 30–45 seconds of genuine effort. Turn the dry potato into a bowl, separate any clumps with your fingers, season with the salt, pepper, and grated onion if using, and toss lightly.",
+      "sensoryCue": "the potato strands feel dry and separate rather than wet and clumped, and the towel shows dampness, not drips. Weigh it if you doubt: you should have lost 100–150 g of water from the original 600 g of potato."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Pan and press",
+      "instruction": "Heat the clarified butter (or butter and oil) in the pan over medium heat until foaming. Add the potato, spread it evenly, and press it down firmly with a fish slice or the back of a spoon into a compact, even cake about 2 cm thick. Press for a full 20 seconds — the cake's cohesion is built by this pressure. Then leave it entirely alone.",
+      "sensoryCue": "the cake's edge looks packed and the butter foams gently around it; the potato strands bind into a single mass, not a loose heap. If strands slide apart at the edge, press again and give it 1 more minute before judging."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "The first crust — 8 minutes, untouched",
+      "instruction": "Fry 7–8 minutes over medium-low, without stirring, without peeking more than once. The underside builds the rösti's signature crust in silence; every lift resets the browning.",
+      "timerMinutes": 8,
+      "sensoryCue": "the edge of the cake is deep golden and the pan smells toasting-nutty rather than raw; a thin spatula slides fully under the cake with crisp resistance — the feeling of a crust releasing, not a mash gripping. When in doubt, 2 more minutes; a slow crust never burns at medium-low."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "The flip — plate method, then the second crust",
+      "instruction": "Place a dinner plate face-down over the pan, invert the whole thing in one confident motion, and slide the rösti back into the pan, crust-side up. Add the last of the butter around the edge, tilting to distribute. Fry 6–8 minutes more to match the first crust.",
+      "timerMinutes": 8,
+      "sensoryCue": "the second face matches the first — even deep gold — and a knife tip slides into the centre with no resistance: the interior is soft, steamed-through, almost creamy against the crust."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "Rest, wedge, and build the plate",
+      "instruction": "Slide the rösti onto a board, rest 2 minutes, and cut into wedges. Serve with the crisped bacon, the butter-basted eggs (fried in the rösti pan's last butter — the plate's fat economy), the grilled tomato, and brown sauce.",
+      "timerMinutes": 2,
+      "sensoryCue": "the eating test: the wedge's crust cracks audibly, the interior yields soft and buttery, and the egg yolk runs over both. This is the hash brown's elevation to a dish in its own right."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Fell apart at the flip",
+      "rootCause": "Wet potato, weak press, or early turn",
+      "immediateFix": "Squeeze harder, press 20 seconds, trust the 8 minutes"
+    },
+    {
+      "symptom": "No crust, just golden mash",
+      "rootCause": "Potato still wet, or heat too low to fry",
+      "immediateFix": "The damp-not-drip towel; the butter should foam, not merely melt"
+    },
+    {
+      "symptom": "Burnt outside, raw middle",
+      "rootCause": "Heat too high",
+      "immediateFix": "Medium-low for the full 8; the crust is patience's product"
+    },
+    {
+      "symptom": "Grey-tinged potato",
+      "rootCause": "Grated too early, oxidised",
+      "immediateFix": "Harmless — but grate-to-pan in 5 minutes, or hold in cold water and re-squeeze"
+    }
+  ],
+  "chefTips": [
+    "the squeeze is the one step home cooks skip and professionals never do. Potato is roughly 80% water, and every gram left on the strands must boil off before the pan's temperature can climb past steaming into frying — a wet rösti spends its first five minutes boiling itself grey. The 30 sec",
+    "the rösti's crust is a function of time and dryness, not heat. High heat browns the outside while the middle stays raw and the strands fall apart at the flip; medium-low for 8 minutes builds the crust and steams the interior through simultaneously. If you own an infrared thermometer, the p",
+    "Raw-grated is the classic; par-boiled is the insurance. The classic rösti grates raw potato and relies on the squeeze-dry for its crust; the par-boil variation (boil whole potatoes 8 minutes, chill, then grate) gives a fluffier interior and forgives a lighter squeeze. Both are gi",
+    "Grate just before frying — grated potato browns (oxidises) within minutes. The grey tint is harmless but the surface starch starts sticking; grate into a bowl of cold water if you must wait, then drain and squeeze twice as hard."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Egg Standard: British Lion Mark eggs are FSA-approved safe runny for all diners; non-Lion or unpasteurised US eggs should be cooked until whites and yolks are solid for vulnerable groups.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/breakfast-potato-rosti/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/breakfast-potato-rosti/hero-16x9.webp",
+    "card4x3": "/images/recipes/breakfast-potato-rosti/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/breakfast-potato-rosti/card-4x3.webp",
+    "square1x1": "/images/recipes/breakfast-potato-rosti/square-1x1.webp",
+    "ogCard": "/images/og/breakfast-potato-rosti.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Breakfast Potato Rösti cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/breakfast-potato-rosti/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

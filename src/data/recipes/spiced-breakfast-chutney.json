@@ -1,0 +1,308 @@
+{
+  "id": "076",
+  "slug": "spiced-breakfast-chutney",
+  "status": "published",
+  "titleEn": "Spiced Breakfast Chutney",
+  "titleRegional": "Breakfast Chutney",
+  "pronunciationEn": "[spiced breakfast chutney (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in West Country & Cornish home and caff breakfast cookery (Somerset & Dorset), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The brown sauce's chunky country cousin: a slow-cooked chutney of tomatoes, apples, and onions, vinegar-sweetened and warmly spiced, aged a fortnight into the dark, sticky condiment that belongs beside fried eggs, on a bacon bap, and under the sausage sandwich's lid.  Where brown breakfast sauce is smooth and sharp, chutney is textured and deep — whole soft pieces in a dark syrup, the preserve jar that makes a fry-up feel like harvest time.",
+  "headnote": "The brown sauce's chunky country cousin: a slow-cooked chutney of tomatoes, apples, and onions, vinegar-sweetened and warmly spiced, aged a fortnight into the dark, sticky condiment that belongs beside fried eggs, on a bacon bap, and under the sausage sandwich's lid. Where brown breakfast sauce is smooth and sharp, chutney is textured and deep — whole soft pieces in a dark syrup, the preserve jar that makes a fry-up feel like harvest time. The technique is chutney's universal law: cook the water out slowly until the spoon leaves a clean trail and the mixture mounds — the same ribbon logic as the beans and the ketchup, run at preserve scale — and then, critically, wait.",
+  "course": "beans-tomatoes-mushrooms-and-sauces",
+  "legacyCategory": "condiments-&-drinks",
+  "region": "west-country-and-cornish",
+  "countyOrigin": "Somerset & Dorset",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Mustard",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 25,
+    "cookMinutes": 60,
+    "passiveMinutes": 0,
+    "totalMinutes": 85
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 700,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The fruit and vegetables",
+      "items": [
+        {
+          "metricQty": 800,
+          "metricUnit": "g",
+          "usQty": 28.2,
+          "usUnit": "oz",
+          "item": "ripe tomatoes (or 2 × 400 g tins plum tomatoes",
+          "prepNote": "drained), chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 300,
+          "metricUnit": "g",
+          "usQty": 10.6,
+          "usUnit": "oz",
+          "item": "eating apples (2 medium)",
+          "prepNote": "peeled, cored, coarsely grated",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "onions",
+          "prepNote": "finely diced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "sultanas (or a 100/50 mix of sultanas and chopped dates)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The vinegar and sugar",
+      "items": [
+        {
+          "metricQty": 300,
+          "metricUnit": "ml",
+          "usQty": 1.27,
+          "usUnit": "cup",
+          "item": "malt vinegar (or cider vinegar for a gentler edge)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "soft dark brown sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 40,
+          "metricUnit": "g",
+          "usQty": 1.4,
+          "usUnit": "oz",
+          "item": "tomato purée",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The spice set",
+      "items": [
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "(3 g) ground ginger",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "(2 g) ground allspice",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "(2 g) mustard powder",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "½ tsp (1 g) ground cloves",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "½ tsp (1 g) cayenne",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "(3 g) fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 6,
+          "metricUnit": "whole",
+          "usQty": 6,
+          "usUnit": "whole",
+          "item": "black peppercorns, cracked",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "bay leaf",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "The all-in start",
+      "instruction": "Combine every ingredient in the pan and bring to a gentle simmer, stirring. It will look alarmingly wet and separated — vinegar pooling, sugar dissolving — which is correct: the hour that follows is the transformation.",
+      "sensoryCue": "a lazy simmer across the whole pan's surface, everything submerged or floating in the vinegar, the raw smell sharp in the nose. This is minute zero."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "The long reduction — 55–65 minutes",
+      "instruction": "Simmer uncovered at the barest bubbling, stirring every 10 minutes (every 5 toward the end), as the volume falls by nearly half, the fruit collapses, and the colour deepens from bright red-brown to dark mahogany.",
+      "timerMinutes": 10,
+      "sensoryCue": "at the hour's mark the chutney mounds on a spoon and the pan's base shows for 3 seconds when a spatula is dragged through — the trail test, the same law as every reduction on this site. The sultanas are plump and glossy, the onions have vanished into the body, and the texture is a thick, soft, chunky jam."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "The hot jar",
+      "instruction": "Fish out the bay leaf. Ladle the chutney into the hot sterilised jars to 5 mm from the rim, seal immediately, and invert for 30 seconds (the lid's seal pasteurises in the heat) before turning upright.",
+      "sensoryCue": "sealed lids that pull down with a faint click as the jars cool — the vacuum that says the jar will keep. Label with the date, and the two-week maturation clock starts."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "The wait — 2 weeks minimum, a month better",
+      "instruction": "Stored in a cool dark cupboard, the chutney's vinegar sharpness sinks into the fruit and the spices round out; at two weeks it is ready, at a month it is superb.",
+      "sensoryCue": "the opened jar smells dark and mellow — vinegar present but integrated, spice warm, fruit forward. A spoonful beside a fried egg is the moment the month of patience pays."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Too vinegary at eating",
+      "rootCause": "Not enough maturation, or malt-heavy",
+      "immediateFix": "The full month; cider vinegar next batch"
+    },
+    {
+      "symptom": "Fermented or fizzed in the cupboard",
+      "rootCause": "Under-reduced or unsterilised jars",
+      "immediateFix": "The trail test; proper sterilising — discard fizzy jars"
+    },
+    {
+      "symptom": "Set hard as a paste",
+      "rootCause": "Over-reduced past the trail",
+      "immediateFix": "Pull a shade looser; a spoon of hot vinegar re-loosens a stiff jar"
+    },
+    {
+      "symptom": "Bland, no spice character",
+      "rootCause": "Spices old or under-dosed",
+      "immediateFix": "Fresh-ground within 6 months; taste at the jar and note the correction"
+    }
+  ],
+  "chefTips": [
+    "the trail test matters more here than in any sauce on the site because chutney's safety and texture both live at its end: too loose, and the jar ferments in the cupboard; too tight, and it sets to a paste that no spoon can leave. The pan-off-the-heat judgement is the skill — chutney thicke",
+    "why the wait works is worth knowing, because it converts patience from superstition into policy: the chutney's raw vinegar is acetic acid in water, and over the weeks it slowly esterifies with the fruit's alcohols and absorbs into the sultanas' skins and the apple's pectin — the sharp edge",
+    "Everything chopped before the heat: chutney's long simmer does not wait for a knife to catch up. The tomatoes coarse, the apples grated (they melt into the body), the onions fine.",
+    "The pan: wide and heavy — stainless or enamelled, never bare aluminium (the vinegar attacks it). Wide means the water leaves in an hour, not three."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/spiced-breakfast-chutney/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/spiced-breakfast-chutney/hero-16x9.webp",
+    "card4x3": "/images/recipes/spiced-breakfast-chutney/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/spiced-breakfast-chutney/card-4x3.webp",
+    "square1x1": "/images/recipes/spiced-breakfast-chutney/square-1x1.webp",
+    "ogCard": "/images/og/spiced-breakfast-chutney.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Spiced Breakfast Chutney cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/spiced-breakfast-chutney/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

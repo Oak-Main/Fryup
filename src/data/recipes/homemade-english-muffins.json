@@ -1,0 +1,292 @@
+{
+  "id": "051",
+  "slug": "homemade-english-muffins",
+  "status": "published",
+  "titleEn": "Homemade English Muffins",
+  "titleRegional": "English Muffins",
+  "pronunciationEn": "[homemade english muffins (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Ulster Fry home and caff breakfast cookery (Ulster & Northern England), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The English muffin is the only major bread of the full English cooked on a griddle, not in the oven — and that single fact explains everything about it.  The dry heat of a heavy pan fries the dough's flat faces into the signature golden crust while the middle stays soft and stretchy, and it creates the craggy surface of \"nooks and crannies\" that holds butter in every pocket.",
+  "headnote": "The English muffin is the only major bread of the full English cooked on a griddle, not in the oven — and that single fact explains everything about it. The dry heat of a heavy pan fries the dough's flat faces into the signature golden crust while the middle stays soft and stretchy, and it creates the craggy surface of \"nooks and crannies\" that holds butter in every pocket. Shop muffins are a pale imitation because most factories bake them; the real thing is griddled, and the real thing you can make on a Saturday morning with one mixing bowl and a heavy frying pan. This is a wet dough — wetter than you will be comfortable with if you have made bread before. Resist adding flour.",
+  "course": "griddle-breads-farls-and-scones",
+  "legacyCategory": "potatoes-&-breads",
+  "region": "ulster-fry",
+  "countyOrigin": "Ulster & Northern England",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk"
+  ],
+  "timings": {
+    "prepMinutes": 90,
+    "cookMinutes": 20,
+    "passiveMinutes": 60,
+    "totalMinutes": 170
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 10,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The dough",
+      "items": [
+        {
+          "metricQty": 500,
+          "metricUnit": "g",
+          "usQty": 17.6,
+          "usUnit": "oz",
+          "item": "strong white bread flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 7,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "oz",
+          "item": "instant yeast (1 sachet) or 14 g fresh yeast",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 0.35,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 0.35,
+          "usUnit": "oz",
+          "item": "caster sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "unsalted butter",
+          "prepNote": "softened",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 350,
+          "metricUnit": "ml",
+          "usQty": 1.48,
+          "usUnit": "cup",
+          "item": "whole milk",
+          "prepNote": "warmed to about 37 °C, lukewarm, not hot",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 55,
+          "metricUnit": "g",
+          "usQty": 1.9,
+          "usUnit": "oz",
+          "item": "large egg, beaten",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "For shaping and cooking",
+      "items": [
+        {
+          "metricQty": 60,
+          "metricUnit": "g",
+          "usQty": 2.1,
+          "usUnit": "oz",
+          "item": "fine semolina or polenta",
+          "prepNote": "for dusting",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "g",
+          "usQty": 0.53,
+          "usUnit": "oz",
+          "item": "butter or 15 ml neutral oil",
+          "prepNote": "for the griddle",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Mix the dough",
+      "instruction": "Combine the flour, yeast, salt, and sugar in a large bowl. Add the butter, warm milk, and egg, and mix to a shaggy, very soft dough — it will look too wet to ever become bread. Beat it with the dough hook on medium for 6–8 minutes (or turn out onto an unfloured surface and slap-and-fold for 5 minutes) until it smooths into a tacky but springy ball that pulls cleanly from the bowl's sides.",
+      "timerMinutes": 8,
+      "sensoryCue": "the dough passes a rough windowpane: a small piece stretched between your fingers thins to translucent at the centre without tearing immediately, and the whole mass slowly reclaims its shape after you poke it. At this stage it is still too sticky to handle without oiling your hands — that is correct."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "First prove",
+      "instruction": "Shape the dough into a ball, return it to a lightly oiled bowl, cover, and leave 60–75 minutes until doubled in size and visibly domed and jiggly.",
+      "timerMinutes": 75,
+      "sensoryCue": "the dough has doubled and passes the poke test: a floured fingertip pressed 1 cm in leaves a slow-filling indent rather than springing straight back (under-proved) or collapsing (over-proved)."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Shape and second prove",
+      "instruction": "Turn the dough onto a semolina-dusted surface — do not punch it down flat; pour it out gently. Pat and roll to about 2 cm thick. Cut 10 rounds with a 9 cm cutter, pressing straight down without twisting (twisting seals the edges and costs you the rise). Re-roll the scraps for the last two muffins. Lift each onto a semolina-dusted tray, sprinkle the tops with more semolina, cover loosely, and prove 30–40 minutes until puffed and pillowy.",
+      "timerMinutes": 40,
+      "sensoryCue": "each muffin has visibly inflated to about 2.5 cm high and feels like a marshmallow — springy but leaving a slow dent when gently pressed. They will have spread slightly; that is the slack dough behaving as it should."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Griddle low and slow",
+      "instruction": "Heat a heavy frying pan, cast-iron skillet, or flat griddle over the lowest heat you can maintain a temperature at — this is a gentle 15–20 minute cook, not a sear. Melt a thin film of butter. Lay in the muffins in batches, leaving gaps, and cook 7–8 minutes per side until each face is deep golden brown and the sides have lost their raw, pale look. If the outside browns faster than the inside cooks, finish them 5 minutes in a 160 °C oven.",
+      "timerMinutes": 20,
+      "sensoryCue": "both faces are evenly golden with darker speckles where the semolina toasted, the sides show no raw dough ring when peeked at, and an instant-read thermometer pushed sideways into a muffin's centre reads at least 90 °C. Pressed gently, the muffin springs back."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "Cool before splitting — always",
+      "instruction": "Transfer to a wire rack and rest at least 15 minutes. Then split them not with a knife but by fork: insert a fork all the way around the muffin's equator, then pull the halves apart. The fork tines tear the crumb instead of slicing it, and torn crumb is where the nooks and crannies live.",
+      "timerMinutes": 15,
+      "sensoryCue": "the split faces reveal a honeycomb of irregular holes, soft and stretchy, ready to take butter into every pocket."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Dense, bready crumb, no holes",
+      "rootCause": "Dough too dry, or knife-split",
+      "immediateFix": "Full 350 ml milk; split with a fork, never a blade"
+    },
+    {
+      "symptom": "Faces burnt, middle raw",
+      "rootCause": "Griddle too hot",
+      "immediateFix": "Lowest sustainable flame; finish in a 160 °C oven if needed"
+    },
+    {
+      "symptom": "Muffins stuck to the pan",
+      "rootCause": "Insufficient semolina or butter",
+      "immediateFix": "Re-dust the tray before proving; a thin butter film before each batch"
+    },
+    {
+      "symptom": "Flat, biscuit-like muffins",
+      "rootCause": "Second prove skipped or cut edges sealed by twisting",
+      "immediateFix": "Prove the full 30–40 minutes; press the cutter straight down"
+    }
+  ],
+  "chefTips": [
+    "the hydration is the recipe. At roughly 75% (350 ml liquid to 500 g flour plus the egg), this dough makes the open, butter-holding crumb; at 65% it makes a dry, bready puck. If your flour is a soft southern European brand, hold back 20 ml of the milk at the start — strong bread flour with ",
+    "low heat is the griddle's whole discipline. A hot pan burns the faces in two minutes while the middle stays raw dough. If you hear more than a gentle sizzle, pull the pan off the heat for 30 seconds and turn the burner down. The café griddles run these for the better part of 20 minutes, an",
+    "Warm the milk to blood temperature. Thirty seconds past lukewarm is enough to stall the yeast; cold milk merely slows it. Test on your wrist — you should feel nothing at all.",
+    "Set up a proving space. The dough needs about an hour somewhere draught-free and kitchen-warm (around 21–24 °C). A cold kitchen adds 20 minutes; that is fine, the dough tells you when it is ready, not the clock."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Egg Standard: British Lion Mark eggs are FSA-approved safe runny for all diners; non-Lion or unpasteurised US eggs should be cooked until whites and yolks are solid for vulnerable groups.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "butcherSpecKey": "tattie-scones-and-ulster-farls",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Semolina-Dusted Proofed Rounds",
+      "tempC": 26,
+      "tempF": 79,
+      "textureCue": "Soft enriched dough cut 2 cm thick, coated in fine semolina, and proofed puffy.",
+      "imageAvif": "/images/process/homemade-english-muffins/stage-1.avif",
+      "imageWebp": "/images/process/homemade-english-muffins/stage-1.webp",
+      "alt": "Stage 1 semolina-dusted proofed English muffin dough rounds"
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Low Dry Cast-Iron Griddle Bake",
+      "tempC": 155,
+      "tempF": 311,
+      "textureCue": "Cooked slowly 6–7 min per side on dry cast iron until crisp golden faces form.",
+      "imageAvif": "/images/process/homemade-english-muffins/stage-2.avif",
+      "imageWebp": "/images/process/homemade-english-muffins/stage-2.webp",
+      "alt": "Stage 2 dry-griddling English muffins on cast iron"
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "93 °C Internal & Fork-Split Nooks",
+      "tempC": 93,
+      "tempF": 200,
+      "textureCue": "Cooled 15 min then split around equator strictly with a fork for craggy crannies.",
+      "imageAvif": "/images/process/homemade-english-muffins/stage-3.avif",
+      "imageWebp": "/images/process/homemade-english-muffins/stage-3.webp",
+      "alt": "Stage 3 finished fork-split toasted English muffins"
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/homemade-english-muffins/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/homemade-english-muffins/hero-16x9.webp",
+    "card4x3": "/images/recipes/homemade-english-muffins/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/homemade-english-muffins/card-4x3.webp",
+    "square1x1": "/images/recipes/homemade-english-muffins/square-1x1.webp",
+    "ogCard": "/images/og/homemade-english-muffins.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Homemade English Muffins cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/homemade-english-muffins/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

@@ -1,0 +1,219 @@
+{
+  "id": "027",
+  "slug": "crispy-breakfast-potato-cubes",
+  "status": "published",
+  "titleEn": "Crispy Breakfast Potato Cubes",
+  "titleRegional": "Crispy Potato Cubes",
+  "pronunciationEn": "[crispy breakfast potato cubes (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full English home and caff breakfast cookery (England (Traditional Caff & Farmhouse)), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The café's \"home fries\" — potato cut into small cubes, par-boiled, then fried in fat until every face is crisp and the insides stay fluffy.  They are the hash brown's honest cousin: less engineered, more forgiving, and better at soaking up egg yolk, because the cube's corners catch crust while its faces hold the soft middle.",
+  "headnote": "The café's \"home fries\" — potato cut into small cubes, par-boiled, then fried in fat until every face is crisp and the insides stay fluffy. They are the hash brown's honest cousin: less engineered, more forgiving, and better at soaking up egg yolk, because the cube's corners catch crust while its faces hold the soft middle. One pan, twenty minutes, and the full English's potato slot is filled with something better than anything frozen. The method is the steam-fry: cubes par-boiled until just tender, then fried covered to finish cooking through, then uncovered to build crust on three or four faces. The two-stage cook is what lets a home pan do what a caff griddle does all morning.",
+  "course": "potatoes-hash-and-bubble-and-squeak",
+  "legacyCategory": "potatoes-&-breads",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Milk"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "passiveMinutes": 0,
+    "totalMinutes": 30
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The potatoes",
+      "items": [
+        {
+          "metricQty": 700,
+          "metricUnit": "g",
+          "usQty": 24.7,
+          "usUnit": "oz",
+          "item": "floury potatoes (Maris Piper)",
+          "prepNote": "cut into 2 cm cubes",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "of bacon fat",
+          "prepNote": "goose fat, or a 50/50 butter-oil mix (15 g butter plus 15 ml oil)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "small onion, diced",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "g",
+          "usQty": 0.11,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "smoked paprika (optional)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "fresh rosemary or thyme",
+          "prepNote": "chopped (optional)",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Par-boil and dry",
+      "instruction": "Boil the cubes in well-salted water 6–7 minutes, drain, and let them sit in the colander 3 minutes to steam themselves dry. Shake once to roughen the surfaces.",
+      "timerMinutes": 7,
+      "sensoryCue": "the cubes' edges look slightly fuzzy and matte — the roughened starch surface that catches crust — and no water drips when the colander is tilted."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Fry covered to finish through, 8 minutes",
+      "instruction": "Heat the fat in a wide heavy pan over medium heat until it shimmers. Add the cubes in one layer, toss to coat, then cover and cook 8 minutes, tossing once halfway. The lid steams them tender while the pan-fried base starts to colour.",
+      "timerMinutes": 8,
+      "sensoryCue": "a cube cut in half at the 8-minute mark is fluffy-tender all the way through, its faces just beginning to show pale gold. If the centres are still firm, 3 more minutes lidded."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Uncover and crisp, 6–8 minutes",
+      "instruction": "Add the onion (if using), the salt, pepper, paprika, and herbs. Raise the heat to medium-high and fry uncovered 6–8 minutes, turning only every 2 minutes with a firm spatula — each turn gives a new face its crust and lets the fond build in the pan.",
+      "timerMinutes": 8,
+      "sensoryCue": "at least three faces of most cubes are deep golden and crusty, the onion is browned at its edges and sweet, and the pan's fond is dark but not black. The cubes rattle when the pan is shaken — the sound of crust, not steam."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Serve hot, straight from the pan",
+      "instruction": "Season again lightly at the pan if needed, and land the cubes beside the eggs while they still rattle.",
+      "sensoryCue": "the eating test: crust crackles, interior fluffs, and the yolk that runs over them disappears into the crevices — the cube's whole purpose."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Cubes fell apart",
+      "rootCause": "Par-boiled too long",
+      "immediateFix": "6–7 minutes to knife-resistance, not knife-soft"
+    },
+    {
+      "symptom": "Pale and soft, no crust",
+      "rootCause": "Crowded pan or no lid stage",
+      "immediateFix": "One layer, the full steam-fry sequence"
+    },
+    {
+      "symptom": "Burnt bits, raw centres",
+      "rootCause": "Heat too high for the uncover stage",
+      "immediateFix": "Medium-high after the cubes are tender, not before"
+    },
+    {
+      "symptom": "Greasy cubes",
+      "rootCause": "Too much fat or no steam-dry",
+      "immediateFix": "30 ml for 700 g; the 3-minute colander rest"
+    }
+  ],
+  "chefTips": [
+    "turning every 2 minutes rather than stirring constantly is what builds multi-face crust: each pause lets a face sit against the hot fat and brown properly. Constant stirring gives uniformly pale potatoes; the patient turn gives café cubes. And when the cubes come out, the pan's fond is wai",
+    "Uniform 2 cm cubes — the whole method depends on one cooking window. Lumps cook unevenly and the small bits burn before the big bits crisp.",
+    "Par-boil to just-tender, not soft: 6–7 minutes in boiling salted water, until a knife tip enters with slight resistance. Fully cooked cubes fall apart in the fry; barely-tender ones finish in the pan.",
+    "Drain and steam-dry 3 minutes in the colander — surface water is the crust's first enemy, as with every potato on this site."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/crispy-breakfast-potato-cubes/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/crispy-breakfast-potato-cubes/hero-16x9.webp",
+    "card4x3": "/images/recipes/crispy-breakfast-potato-cubes/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/crispy-breakfast-potato-cubes/card-4x3.webp",
+    "square1x1": "/images/recipes/crispy-breakfast-potato-cubes/square-1x1.webp",
+    "ogCard": "/images/og/crispy-breakfast-potato-cubes.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Crispy Breakfast Potato Cubes cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/crispy-breakfast-potato-cubes/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

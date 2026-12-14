@@ -1,0 +1,310 @@
+{
+  "id": "021",
+  "slug": "camping-fry-up",
+  "status": "published",
+  "titleEn": "Camping Fry-Up",
+  "titleRegional": "Campfire Fry-Up",
+  "pronunciationEn": "[camping fry-up (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full English home and caff breakfast cookery (England (Traditional Caff & Farmhouse)), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "Camping Fry-Up (Full English, England (Traditional Caff & Farmhouse)) cooks in 40 minutes (10 min prep, 30 min cook) using dual UK metric and US imperial precision with UK FSA thermal checks.",
+  "headnote": "The full English, cooked outdoors: one cast-iron pan over a single camp burner or fire grate, wind doing its worst, and every component of the plate produced in the pan's strict sequence. The camping fry-up is the oldest version of this dish — the fry-up was outdoor food before it was café food — and its constraints produce its doctrine: heat management by pan position, water measured before you start, and the fat economy running at its most honest, because there is no tap, no second pan, and no starting again. Rooted in the Full English tradition (England (Traditional Caff & Farmhouse)), reliable execution comes down to unhurried cold-pan fat rendering, verifying UK Food Standards Agency 75 °C (167 °F) core pork safety for 30 seconds, and landing every element onto pre-warmed stoneware plates in both UK and North American kitchens.",
+  "course": "complete-regional-plates-and-brews",
+  "legacyCategory": "full-plates",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "passiveMinutes": 0,
+    "totalMinutes": 40
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The plate",
+      "items": [
+        {
+          "metricQty": 320,
+          "metricUnit": "g",
+          "usQty": 11.3,
+          "usUnit": "oz",
+          "item": "pork sausages, pricked once",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "rashers back bacon",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 220,
+          "metricUnit": "g",
+          "usQty": 7.8,
+          "usUnit": "oz",
+          "item": "large eggs",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "baked beans (half a tin",
+          "prepNote": "the tin is the camp pot)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 140,
+          "metricUnit": "g",
+          "usQty": 4.9,
+          "usUnit": "oz",
+          "item": "slices thick bread",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "tomato, halved",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "mushrooms",
+          "prepNote": "halved if large",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Kit and fat",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "heavy cast-iron or carbon-steel pan, 26 cm, with a lid or a double layer of foil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 20,
+          "metricUnit": "g",
+          "usQty": 0.71,
+          "usUnit": "oz",
+          "item": "butter, 15 ml / 14 g oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "g",
+          "usQty": 0.11,
+          "usUnit": "oz",
+          "item": "salt, 1 g pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Brown sauce sachets or a small bottle",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Tongs, a fish slice, and a mug that doubles as a measuring cup",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Sausages over medium — 12 minutes, pan-shifted",
+      "instruction": "Prick the sausages once each. Over a medium flame, cook them 12 minutes, turning every 3, shifting the pan half off the burner whenever the spitting turns violent. A foil lid over the pan's half for the last 4 minutes helps the centres cook through on a crude flame. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "timerMinutes": 12,
+      "sensoryCue": "browned all over, taut-skinned, clear juices at a nick, and the pan holding its first slick of fat — the fry's currency, exactly as the kitchen version runs."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Bacon, then mushrooms and tomato — 8 minutes",
+      "instruction": "Bacon in the fat, pressed flat, 2–3 minutes a side to glassy-amber; lift to a warm plate (the pan's lid, inverted, is the camp plate-warmer). Mushrooms and tomato into the remaining fat for the last 5 minutes.",
+      "timerMinutes": 3,
+      "sensoryCue": "bacon flat and amber; mushrooms browned, not steamed; the tomato blistered and soft — the windbreak and the medium flame earning their keep, because a guttering flame grey-stews mushrooms where a steady one browns them."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Beans in the pan's corner, bread on the flame — 5 minutes",
+      "instruction": "Push everything to the pan's edges, tip the beans into the hot centre, and warm them 4–5 minutes until bubbling and slightly thickened. Meanwhile the bread toasts on the grill rack above or fries in a corner of fat for 45 seconds a side.",
+      "timerMinutes": 5,
+      "sensoryCue": "beans bubbling thick (camp beans want a shade thicker than kitchen beans — they cool faster in the open air); bread golden, holding its structure."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "The eggs, lidded — 3 minutes",
+      "instruction": "Clear the pan's centre, add the butter, crack in the eggs when it foams, and — the camp method — lid the pan and lift it half off the flame. The lid's trapped steam sets the whites from above while the pan's base fries them from below: a basted egg without the basting, built for a flame that will not hold a steady medium.",
+      "sensoryCue": "whites fully set, tops filmed not raw, yolks still liquid — the lid's steam has done the spoon's work. Pull the pan fully off the heat the moment the whites lose their shine; carryover finishes them."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "Plate on the board, mugs poured",
+      "instruction": "The whole pan to the table — a board on the grass, a bench at the fire — and serve from it: sausages, bacon, mushrooms, tomato around the pan's edge, beans ladled, eggs lifted last, bread for the yolk. Sauce sachets opened with the teeth, tea from the billy.",
+      "sensoryCue": "the eating test, outdoors: every component at outdoor temperature — which cools faster than any kitchen, so eat with intent — and the plate tastes exactly like the café's, plus woodsmoke and weather. The pan wipes with a paper towel and goes back in the crate; the fat economy's ledger closes for the morning."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "One side burnt, one raw",
+      "rootCause": "Flame uneven, pan parked dead centre",
+      "immediateFix": "Rotate the pan a quarter-turn every few minutes; park components by the gradient"
+    },
+    {
+      "symptom": "Everything cooled instantly",
+      "rootCause": "No windbreak, plates cold",
+      "immediateFix": "Windbreak up; serve from the hot pan, not onto cold plates"
+    },
+    {
+      "symptom": "Eggs rubbery",
+      "rootCause": "Full flame under the lid",
+      "immediateFix": "Lid plus half-off-the-flame; pull at the shine-loss"
+    },
+    {
+      "symptom": "Beans scorched at the base",
+      "rootCause": "Crude flame at full under a thin corner",
+      "immediateFix": "Keep the beans moving; pan-shift every minute"
+    }
+  ],
+  "chefTips": [
+    "the pan-shift is the outdoor cook's only thermostat, and it works because cast iron holds heat: half off the flame, the pan's far side keeps cooking from stored heat while the near side rests — a gradient you can park components across. The kitchen cook has dials; the camp cook has geograp",
+    "the water discipline deserves its place in the method: a camp fry-up's most common failure is the pan washed between stages — the sequence depends on the accumulated fat, and the camp tap (or the water bottle) tempts the tidy-minded cook into ruining it. The pan is never washed until the b",
+    "All water measured before the flame goes on: rinse water for the mushrooms, a cup for tea, and nothing more than you carry. The camp cook's oldest rule — the pan is not a washing-up bowl.",
+    "Wind management is heat management: a windbreak around the burner (a rucksack, a folding screen, a well-placed rock) is worth a whole temperature setting. Without one, the flame gutters and the pan swings hot and cold with every gust. A camp burner's medium flame runs a pan surfa"
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "butcherSpecKey": "cumberland-lincolnshire-sausages",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/camping-fry-up/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/camping-fry-up/hero-16x9.webp",
+    "card4x3": "/images/recipes/camping-fry-up/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/camping-fry-up/card-4x3.webp",
+    "square1x1": "/images/recipes/camping-fry-up/square-1x1.webp",
+    "ogCard": "/images/og/camping-fry-up.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Camping Fry-Up cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/camping-fry-up/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

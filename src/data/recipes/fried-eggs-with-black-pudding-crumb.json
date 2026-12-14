@@ -1,0 +1,271 @@
+{
+  "id": "033",
+  "slug": "fried-eggs-with-black-pudding-crumb",
+  "status": "published",
+  "titleEn": "Fried Eggs with Black Pudding Crumb",
+  "titleRegional": "Black Pudding Crumb Eggs",
+  "pronunciationEn": "[blak PUD-ing]",
+  "speechLang": "en-GB",
+  "etymologyNote": "From Old English blod-puding, Lancashire and Hebridean blood-and-grain sausage served thick-sliced across British and Irish morning plates (Scotland & North West England).",
+  "spoSummary": "The black pudding demoted to its best supporting role: crumbled into a hot pan and fried to dark, crunchy rubble, then scattered over crispy-edged fried eggs like the world's most British bacon crumb.  It is the 5-minute upgrade that turns two plain fried eggs into a plate with texture, smoke, and iron-rich depth — and it uses the piece of black pudding that's too small to slice, which is the café economy in a single move.",
+  "headnote": "The black pudding demoted to its best supporting role: crumbled into a hot pan and fried to dark, crunchy rubble, then scattered over crispy-edged fried eggs like the world's most British bacon crumb. It is the 5-minute upgrade that turns two plain fried eggs into a plate with texture, smoke, and iron-rich depth — and it uses the piece of black pudding that's too small to slice, which is the café economy in a single move. Rooted in the Full Scottish tradition (Scotland & North West England), reliable execution comes down to unhurried cold-pan fat rendering, verifying UK Food Standards Agency 75 °C (167 °F) core pork safety for 30 seconds, and landing every element onto pre-warmed stoneware plates in both UK and North American kitchens.",
+  "course": "sausages-bacon-and-puddings",
+  "legacyCategory": "eggs-&-vegetables",
+  "region": "full-scottish",
+  "countyOrigin": "Scotland & North West England",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Traditional British"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk"
+  ],
+  "timings": {
+    "prepMinutes": 5,
+    "cookMinutes": 8,
+    "passiveMinutes": 0,
+    "totalMinutes": 13
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The crumb",
+      "items": [
+        {
+          "metricQty": 120,
+          "metricUnit": "g",
+          "usQty": 4.2,
+          "usUnit": "oz",
+          "item": "black pudding",
+          "prepNote": "skin removed, crumbled into rough 1 cm pieces",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "butter (only if the pudding is lean",
+          "prepNote": "most renders its own)",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The eggs",
+      "items": [
+        {
+          "metricQty": 220,
+          "metricUnit": "g",
+          "usQty": 7.8,
+          "usUnit": "oz",
+          "item": "large eggs",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "neutral oil",
+          "prepNote": "or the crumb pan's rendered pudding fat",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To serve",
+      "items": [
+        {
+          "metricQty": 140,
+          "metricUnit": "g",
+          "usQty": 4.9,
+          "usUnit": "oz",
+          "item": "slices thick toast or fried bread",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "chives",
+          "prepNote": "snipped (optional)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Brown breakfast sauce",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Fry the crumb to dark rubble, 4–5 minutes",
+      "instruction": "Heat the pan (dry, or with the butter if the pudding is lean) over medium-high and add the crumbled pudding. Fry 4–5 minutes, stirring only every minute, until the pieces are dark and crisp at their edges — some almost black at the tips — and the pan holds a slick of rendered, mahogany fat. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "timerMinutes": 5,
+      "sensoryCue": "the crumb rattles dryly when stirred, smells smoky and spiced, and no piece remains soft or greasy. It should crackle between finger and thumb."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Lift the crumb, fry the eggs in its fat, 3 minutes",
+      "instruction": "Scoop the crumb onto a plate, leaving the rendered fat in the pan — top up with a teaspoon of oil only if the pan looks dry. Over medium-high heat, crack in the eggs and fry to the crispy-edged master's spec: 90 seconds to 2 minutes, until the whites' edges go lace-gold and the yolks still run.",
+      "timerMinutes": 2,
+      "sensoryCue": "lace-edged whites, liquid yolks — cooked in the pudding's own spiced fat, which seasons the eggs before the salt touches them."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Build and eat immediately",
+      "instruction": "Eggs onto the toast, the dark crumb scattered generously over the whites — pressing it in lightly so it clings to the setting white — pepper over, chives if using.",
+      "sensoryCue": "the first bite: shatter of egg-lace, then the crumb's smoky crunch, then the yolk running through both. Three textures, one forkful, thirteen minutes' work."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Crumb chewy, not crunchy",
+      "rootCause": "Under-fried or crowded",
+      "immediateFix": "Medium-high, one layer, the full 4–5 minutes to the rattle"
+    },
+    {
+      "symptom": "Crumb burnt bitter",
+      "rootCause": "Heat too high past minute 3, or stirred to constantly",
+      "immediateFix": "Dark is the aim, black is not; pull at the mahogany stage"
+    },
+    {
+      "symptom": "Eggs greasy",
+      "rootCause": "Pan overloaded with rendered fat",
+      "immediateFix": "Pour off to a 2–3 mm slick before the eggs"
+    },
+    {
+      "symptom": "Crumb slid off the egg",
+      "rootCause": "Egg fully set before the crumb landed",
+      "immediateFix": "Scatter while the white's top face is still tacky from the pan"
+    }
+  ],
+  "chefTips": [
+    "the press is the move that makes the plate: the crumb scatters off a wet egg white if merely sprinkled, but pressed in gently while the white's top face is still tacky from the pan, it embeds half a millimetre and stays through every cut of the fork. The same physics governs the café's pep",
+    "Crumble by hand, not knife — torn pieces of uneven size fry into a mix of crunch and chew, which is the texture you want. Knife-diced goes uniform and bead-like.",
+    "Skin off completely — the skin fries to leather and ruins the crumb's bite.",
+    "One pan, two stages: crumb first (it renders the fat the eggs will fry in), eggs second."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "butcherSpecKey": "bury-black-and-white-pudding",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/fried-eggs-with-black-pudding-crumb/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/fried-eggs-with-black-pudding-crumb/hero-16x9.webp",
+    "card4x3": "/images/recipes/fried-eggs-with-black-pudding-crumb/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/fried-eggs-with-black-pudding-crumb/card-4x3.webp",
+    "square1x1": "/images/recipes/fried-eggs-with-black-pudding-crumb/square-1x1.webp",
+    "ogCard": "/images/og/fried-eggs-with-black-pudding-crumb.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Fried Eggs with Black Pudding Crumb cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/fried-eggs-with-black-pudding-crumb/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

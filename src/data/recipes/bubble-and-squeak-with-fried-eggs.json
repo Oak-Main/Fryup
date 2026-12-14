@@ -1,0 +1,324 @@
+{
+  "id": "014",
+  "slug": "bubble-and-squeak-with-fried-eggs",
+  "status": "published",
+  "titleEn": "Bubble and Squeak with Fried Eggs",
+  "titleRegional": "Bubble & Eggs",
+  "pronunciationEn": "[BUB-ul und skweek]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Named in 18th-century London kitchens for the audible hiss and pop of cold roast cabbage and mash frying crisp in dripping (Somerset & Home Counties).",
+  "spoSummary": "Bubble and Squeak with Fried Eggs (West Country & Cornish, Somerset & Home Counties) cooks in 35 minutes (10 min prep, 25 min cook) using dual UK metric and US imperial precision with UK FSA thermal checks.",
+  "headnote": "The bubble-and-squeak master's most famous pairing, given its own record because the pairing changes the cooking: when a fried egg lands on top, the bubble cake's job shifts from side dish to foundation — it must be shaped thicker, crusted harder, and fried in more fat, because it is about to be sauced by a yolk and eaten as the plate's centre rather than its edge. This is the dish every British fridge-full-of-leftovers eventually becomes, and the one that explains why the recipe exists at all: the cake is the plate, the egg is the sauce, and together they are a complete breakfast from nothing.",
+  "course": "potatoes-hash-and-bubble-and-squeak",
+  "legacyCategory": "potatoes-&-breads",
+  "region": "west-country-and-cornish",
+  "countyOrigin": "Somerset & Home Counties",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "passiveMinutes": 0,
+    "totalMinutes": 35
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Reheat Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The bubble cakes",
+      "items": [
+        {
+          "metricQty": 500,
+          "metricUnit": "g",
+          "usQty": 17.6,
+          "usUnit": "oz",
+          "item": "cold cooked floury potatoes",
+          "prepNote": "roughly mashed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 8.8,
+          "usUnit": "oz",
+          "item": "cold cooked cabbage or sprouts",
+          "prepNote": "squeezed very dry",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "softened, plus 30 g for frying",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "spring onions, sliced",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 40,
+          "metricUnit": "g",
+          "usQty": 1.4,
+          "usUnit": "oz",
+          "item": "mature Cheddar",
+          "prepNote": "grated (optional)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "g",
+          "usQty": 0.11,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 0.5,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "grated nutmeg",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The eggs",
+      "items": [
+        {
+          "metricQty": 220,
+          "metricUnit": "g",
+          "usQty": 7.8,
+          "usUnit": "oz",
+          "item": "large eggs",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "neutral oil (to buffer the butter at egg heat)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To serve",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Brown breakfast sauce",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 140,
+          "metricUnit": "g",
+          "usQty": 4.9,
+          "usUnit": "oz",
+          "item": "slices thick toast, or fried bread's last stand",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "A grilled tomato half each (optional)",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Mix, shape, chill",
+      "instruction": "Combine the potato, cabbage, spring onion, butter, cheese, salt, pepper, and nutmeg until the mix holds when squeezed. Shape two 3 cm-thick cakes, pressing firmly. Chill 20 minutes.",
+      "timerMinutes": 20,
+      "sensoryCue": "each cake holds a clean edge and feels compact and firm; a thumb pressed in the centre leaves a slow-filling dent, not a crumble."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "First crust — 8 minutes, undisturbed",
+      "instruction": "Heat the frying butter in a heavy pan over medium-low until foaming. Lay in the cakes and leave them entirely alone 7–8 minutes, until the undersides build a deep, continuous crust.",
+      "timerMinutes": 8,
+      "sensoryCue": "the edges show deep gold creeping up the sides, and a fish slide passes fully under each cake with crisp resistance — the feeling of a bonded crust, not a sticky base."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Flip and second crust — 6–7 minutes",
+      "instruction": "Flip each cake with a confident single turn (they are sturdier than the master's whole-pan version — one spatula does it). Add a small knob of butter (10 g) around the edges for the second face. Cook 6–7 minutes to a matching crust.",
+      "timerMinutes": 7,
+      "sensoryCue": "both faces deep golden, the sides showing no raw ring, and a cake is steaming hot throughout, with its centre held at 75 °C for 30 seconds on a clean probe — hot through, which matters more with a thick cake than a thin one."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "The eggs in the same pan, 3 minutes",
+      "instruction": "Lift the cakes to warm plates. Add the oil and the last of the butter to the pan's residual fat and fry the 4 eggs over medium heat to the butter-basted master's spec — basting the hot fat over the whites until set, 2–3 minutes, yolks liquid.",
+      "timerMinutes": 3,
+      "sensoryCue": "set whites, lace edges, running yolks — and the eggs carry the pan's whole history: butter, crust fond, the faint sweetness of the cabbage's edges. The pan has seasoned its own sauce."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "Landing — two eggs per cake, yolk broken at the table",
+      "instruction": "Two fried eggs draped across each hot cake, pepper over, sauce and toast alongside. The first cut breaks the yolks, and the eater works the yolk down into the crust's cracks with the fork's edge — the dish's ritual and its whole point.",
+      "sensoryCue": "the eating test: the crust crackles under the fork, the yolk disappears into its fissures, and every forkful from the first to the last carries egg, crust, and the soft cabbage-sweet middle. The plate is complete, and it was leftovers twelve hours ago."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Cake collapsed to hash under the eggs",
+      "rootCause": "Too thin or under-chilled",
+      "immediateFix": "3 cm, pressed firm, the full 20-minute chill"
+    },
+    {
+      "symptom": "Crust tore at the flip",
+      "rootCause": "Turned early or wet mix",
+      "immediateFix": "The full 8 minutes; squeeze the cabbage harder"
+    },
+    {
+      "symptom": "Yolk cooked before the cake's second side",
+      "rootCause": "Sequencing inverted",
+      "immediateFix": "Cakes finish first and hold warm; eggs always last"
+    },
+    {
+      "symptom": "Centre cold",
+      "rootCause": "Thick cake rushed",
+      "immediateFix": "Medium-low; check the centre is steaming hot throughout and hold at 75 °C for 30 seconds"
+    }
+  ],
+  "chefTips": [
+    "the 3 cm thickness is calculated for the egg to come: a thicker cake takes the probe's assurance, but it also holds structural integrity when the yolk is broken and the fork starts working — a 1.5 cm cake disintegrates into hash at the second forkful, which is a fine dish but not this one.",
+    "the eggs' position matters more here than on any plate with toast: they sit on a domed, crusted surface, not a flat one, so the working yolk runs outward as well as down — and the cake's raised rim, formed by pressing the edges slightly thinner than the centre at shaping, is what keeps the",
+    "The master's two laws hold unchanged: cold, dry potato and squeezed-dry cabbage. Warm mash glues; wet cabbage steams. If the leftovers are coming straight from a roast dinner, chill everything at least an hour first — the dish is planned leftovers, not improvised ones.",
+    "Shape two substantial cakes, not eight small ones — about 300 g each, 8–9 cm across, 3 cm thick, pressed firm. The cake must carry an egg and survive a fork worked through it; a thin cake shatters under the payload."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": true,
+    "coreTempRule": "UK FSA Leftover Reheating Rule: Reheat bubble-and-squeak until steaming hot throughout, verifying the centre holds 75 °C (167 °F) for 30 seconds on a clean digital probe.",
+    "storageAndReheatRule": "Use cooked potato and cabbage mix within 2 days of originally cooking, stored at <=5 °C (41 °F). Reheat the cakes or disc only once to 75 °C (167 °F) for 30 seconds and never reheat them a second time."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never use hot freshly boiled wet potatoes or un-squeezed cabbage, and never reheat bubble-and-squeak more than once."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/bubble-and-squeak-with-fried-eggs/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/bubble-and-squeak-with-fried-eggs/hero-16x9.webp",
+    "card4x3": "/images/recipes/bubble-and-squeak-with-fried-eggs/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/bubble-and-squeak-with-fried-eggs/card-4x3.webp",
+    "square1x1": "/images/recipes/bubble-and-squeak-with-fried-eggs/square-1x1.webp",
+    "ogCard": "/images/og/bubble-and-squeak-with-fried-eggs.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Bubble and Squeak with Fried Eggs cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/bubble-and-squeak-with-fried-eggs/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

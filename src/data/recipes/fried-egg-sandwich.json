@@ -1,0 +1,222 @@
+{
+  "id": "032",
+  "slug": "fried-egg-sandwich",
+  "status": "published",
+  "titleEn": "Fried Egg Sandwich",
+  "titleRegional": "Fried Egg Sandwich",
+  "pronunciationEn": "[fried egg sandwich (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Ulster Fry home and caff breakfast cookery (Belfast & East London), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The simplest perfect thing in the whole fry-up canon: a hot, crispy-edged fried egg on soft buttered white bread with brown sauce, eaten in five bites and remembered all day.  It is the breakfast cooked when there is no time for breakfast — eight minutes from fridge to first bite — and it is also the dish that tests a cook quietly, because with four ingredients there is nowhere for a mistake to hide.",
+  "headnote": "The simplest perfect thing in the whole fry-up canon: a hot, crispy-edged fried egg on soft buttered white bread with brown sauce, eaten in five bites and remembered all day. It is the breakfast cooked when there is no time for breakfast — eight minutes from fridge to first bite — and it is also the dish that tests a cook quietly, because with four ingredients there is nowhere for a mistake to hide. The sandwich's one technical decision is the egg's yolk: run, half-set, or broken-into-the-bread? The canonical answer here is run — the yolk is the sandwich's sauce, joining the brown sauce in a two-sauce system that needs no improvement — and the method protects it: eggs fried lace-edged in a hot pan, bread softened by the egg's own steam, assembly inside sixty seconds.",
+  "course": "griddle-breads-farls-and-scones",
+  "legacyCategory": "potatoes-&-breads",
+  "region": "ulster-fry",
+  "countyOrigin": "Belfast & East London",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Traditional British"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk"
+  ],
+  "timings": {
+    "prepMinutes": 3,
+    "cookMinutes": 5,
+    "passiveMinutes": 0,
+    "totalMinutes": 8
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 1,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The sandwich",
+      "items": [
+        {
+          "metricQty": 110,
+          "metricUnit": "g",
+          "usQty": 3.9,
+          "usUnit": "oz",
+          "item": "large eggs",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "neutral oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 120,
+          "metricUnit": "g",
+          "usQty": 4.2,
+          "usUnit": "oz",
+          "item": "slices soft white bread — thick-cut, the softest loaf in the house",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 8,
+          "metricUnit": "g",
+          "usQty": 0.28,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "softened",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "(10 g) brown breakfast sauce",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Seasoning",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Fry the eggs hot and fast, 2 minutes",
+      "instruction": "Heat the oil in a small pan over medium-high until it shimmers. Crack in the eggs and fry 60–90 seconds without touching, until the edges bubble into lace and the whites are set at their rims, then tilt the pan and spoon the hot oil over the tops of the whites for 30 seconds more to set them fully. Yolks stay liquid and unbroken.",
+      "sensoryCue": "whites fully opaque with golden lacy fringes; yolks domed, wobbling, whole. The lace edge is the sandwich's crunch budget — guard it."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Bread, sauce, egg — in 60 seconds",
+      "instruction": "Lay both buttered slices on the plate, sauce-side up on one. Slide the first egg onto the sauce slice, salt and pepper it, and crown with the second egg. Cap with the second slice, butter-side down, and press very gently — a 2-second press to settle, not a squash.",
+      "sensoryCue": "the sandwich holds when lifted; the lace edges peek out at the sides; a faint yolk tremor shows through the bread's dome. Cut diagonally with a serrated knife — one clean saw, no downward press, or the yolk flees out the back."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Eat standing up, in the next two minutes",
+      "instruction": "This sandwich peaks at minute one and declines every minute after — the lace softens, the bread steams, the yolk sets. The window is short and the reward is absolute.",
+      "sensoryCue": "the eating test: crust of lace, giving bread, sauce-sharp, yolk running down the wrist. If the wrist is not involved, the egg was overcooked — see Troubleshooting and try again tomorrow."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Yolk broke in the pan",
+      "rootCause": "Cold egg or early flip",
+      "immediateFix": "Room-temperature eggs; baste, never flip — the crispy-edge master's rule"
+    },
+    {
+      "symptom": "No lace edge, just a flat white egg",
+      "rootCause": "Oil too shallow or pan too cool",
+      "immediateFix": "2–3 mm of shimmering oil, medium-high"
+    },
+    {
+      "symptom": "Sandwich fell apart mid-bite",
+      "rootCause": "Over-pressed or overloaded with sauce",
+      "immediateFix": "The 2-second settle-press; 2 tsp sauce, not a flood"
+    },
+    {
+      "symptom": "Bread soggy by bite three",
+      "rootCause": "Assembled too early, or yolk broken at the cut",
+      "immediateFix": "Serrated diagonal cut, eat within two minutes"
+    }
+  ],
+  "chefTips": [
+    "the two-egg build is deliberate: one egg slides, two eggs stack. The lower egg's white cushions the bread, the upper egg's yolk sits dead centre where the first bite lands, and the lace fringes meet the crust at every corner. One-egg sandwiches are a different, sadder geometry.",
+    "Soft bread, no toast. The fried egg sandwich runs on contrast: crisp egg-lace against yielding bread. Toasting turns it into a different, drier sandwich. If your bread is only \"day-old soft\", 10 seconds in the microwave wraps it back to yielding.",
+    "Butter both slices now, edge to edge, while the pan heats — buttering after the egg lands is how sandwiches tear.",
+    "Brown sauce on the *bread*, not on the egg — the sauce under the egg stays put; sauce over the egg slides."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Egg Standard: British Lion Mark eggs are FSA-approved safe runny for all diners; non-Lion or unpasteurised US eggs should be cooked until whites and yolks are solid for vulnerable groups.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/fried-egg-sandwich/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/fried-egg-sandwich/hero-16x9.webp",
+    "card4x3": "/images/recipes/fried-egg-sandwich/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/fried-egg-sandwich/card-4x3.webp",
+    "square1x1": "/images/recipes/fried-egg-sandwich/square-1x1.webp",
+    "ogCard": "/images/og/fried-egg-sandwich.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Fried Egg Sandwich cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/fried-egg-sandwich/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

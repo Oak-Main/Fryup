@@ -1,0 +1,205 @@
+{
+  "id": "023",
+  "slug": "classic-beans-on-toast",
+  "status": "published",
+  "titleEn": "Classic Beans on Toast",
+  "titleRegional": "Beans on Toast",
+  "pronunciationEn": "[classic beans on toast (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Adopted into everyday British caff culture in the early 1900s as savoury tomato-sauced haricot beans paired with buttered toast (England (Traditional Caff & Farmhouse)).",
+  "spoSummary": "The national dish that never apologises: hot beans on thick buttered toast, eaten with a fork, costing about sixty pence.  It is the student's dinner, the builder's elevenses, the children's tea, and — cooked properly — a genuinely excellent plate.",
+  "headnote": "The national dish that never apologises: hot beans on thick buttered toast, eaten with a fork, costing about sixty pence. It is the student's dinner, the builder's elevenses, the children's tea, and — cooked properly — a genuinely excellent plate. Properly means three small decisions: thick bread, real butter, and beans reduced to a sauce that clings instead of soaking. Eight minutes, and the thing most people get wrong is that they rush the bean's two minutes in the pan. Grounded in the Full English breakfast canon (England (Traditional Caff & Farmhouse)), this formulation balances cast-iron heat control, clear dual UK metric and US imperial measurements, and practical expat pantry notes so home cooks anywhere deliver proper British caff texture without guesswork.",
+  "course": "beans-tomatoes-mushrooms-and-sauces",
+  "legacyCategory": "eggs-&-vegetables",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Milk"
+  ],
+  "timings": {
+    "prepMinutes": 2,
+    "cookMinutes": 6,
+    "passiveMinutes": 0,
+    "totalMinutes": 8
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 1,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The toast",
+      "items": [
+        {
+          "metricQty": 140,
+          "metricUnit": "g",
+          "usQty": 4.9,
+          "usUnit": "oz",
+          "item": "thick slices white or wholemeal bread, cut 2 cm thick",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "g",
+          "usQty": 0.53,
+          "usUnit": "oz",
+          "item": "salted butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The beans",
+      "items": [
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "baked beans (half a tin)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "A pinch of salt — taste first; the beans are already seasoned",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Toast the bread to a two-tone finish",
+      "instruction": "Toast the slices until deep gold at the surface with a yielding middle — the toaster's second-highest setting usually. Butter both slices immediately, edge to edge, while the toast is scalding so the butter melts in.",
+      "sensoryCue": "the toast rings faintly when tapped (crisp) and the butter has melted fully with no dry corners. Stack the two slices; the beans go on top of the pair."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "The bean's two minutes",
+      "instruction": "Beans and butter into a small pan over medium heat. Stir often, and let them bubble 2 minutes until the sauce visibly thickens and steams hard — a spatula dragged through leaves a 2-second trail. Pepper over.",
+      "timerMinutes": 2,
+      "sensoryCue": "the bean sauce mounds slightly and clings to each bean; no thin red water pooling at the pan's edge. If it sloshes, 1 more minute."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Land and eat at once",
+      "instruction": "Spoon the beans over the stacked toast, mounding them centre-plate so the crisp border stays crisp for the first three forkfuls. Eat with a fork, from the plate, immediately.",
+      "sensoryCue": "the first bite: crisp buttered edge, then soft middle soaked with bean sauce, then the bean itself. The plate emptied inside five minutes is the dish's whole specification."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Soggy toast by the second forkful",
+      "rootCause": "Thin bread, or beans not reduced",
+      "immediateFix": "2 cm slices; the pan's full 2 minutes"
+    },
+    {
+      "symptom": "Beans cold in the middle",
+      "rootCause": "Straight from the tin",
+      "immediateFix": "The pan always; the microwave's uneven heat is why this dish went wrong for a generation"
+    },
+    {
+      "symptom": "Bland issue",
+      "rootCause": "Straight-tin beans, no finish",
+      "immediateFix": "Butter, pepper, and a pinch of salt after tasting — the pan minute carries seasoning in"
+    },
+    {
+      "symptom": "Butter pooled, not soaked",
+      "rootCause": "Toast cooled before buttering",
+      "immediateFix": "Butter while scalding; the melt-in is the point"
+    }
+  ],
+  "chefTips": [
+    "the pan minute is the entire difference between a café plate and a canteen one. Tinned beans at ambient temperature are tepid and thin; two minutes of bubbling heats them to the plate's temperature *and* reduces their sauce by enough to cling — the same ribbon logic the homemade master use",
+    "Thick-cut bread is the structure. Thin toast drowns in two minutes; 2 cm slices hold their crisp edge to the last forkful. Day-old bread toasts *better* than fresh — drier surfaces crisp faster.",
+    "The bean's pan minute is the upgrade: beans straight from the tin are tepid and thin; two minutes in a small pan with butter thickens their sauce and heats them through. It is the difference between \"beans on toast\" and the dish."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "butcherSpecKey": "british-beans-and-brown-sauce",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/classic-beans-on-toast/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/classic-beans-on-toast/hero-16x9.webp",
+    "card4x3": "/images/recipes/classic-beans-on-toast/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/classic-beans-on-toast/card-4x3.webp",
+    "square1x1": "/images/recipes/classic-beans-on-toast/square-1x1.webp",
+    "ogCard": "/images/og/classic-beans-on-toast.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Classic Beans on Toast cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/classic-beans-on-toast/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

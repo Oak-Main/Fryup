@@ -1,0 +1,300 @@
+{
+  "id": "070",
+  "slug": "sage-and-onion-breakfast-sausages",
+  "status": "published",
+  "titleEn": "Sage-and-Onion Breakfast Sausages",
+  "titleRegional": "Sage & Onion Sausages",
+  "pronunciationEn": "[sage-and-onion breakfast sausages (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full English home and caff breakfast cookery (England (Traditional Caff & Farmhouse)), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The homemade Lincolnshire's softer-spoken sibling: the same coarse-chopped pork base, with sweet cooked onion folded through the mix and the sage doubled.  The onion changes everything about the sausage's character — it mellows the pepper, sweetens the fat as it renders, and gives the cooked link a juicy, yielding interior that the all-meat version trades for snap.",
+  "headnote": "The homemade Lincolnshire's softer-spoken sibling: the same coarse-chopped pork base, with sweet cooked onion folded through the mix and the sage doubled. The onion changes everything about the sausage's character — it mellows the pepper, sweetens the fat as it renders, and gives the cooked link a juicy, yielding interior that the all-meat version trades for snap. This is the Sunday-supper sausage as much as the breakfast one, and it is the mixture that medieval English cooks would recognise without a word of explanation. The one technique worth learning here is the onion's preparation: grated and wrung dry, or finely diced and sweated cool — never raw and wet, which weeps water into the mix and loosens the bind. Two routes are given; both work; the grated-wrung route is the old one and the better one.",
+  "course": "sausages-bacon-and-puddings",
+  "legacyCategory": "proteins",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Traditional British"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 30,
+    "cookMinutes": 20,
+    "passiveMinutes": 60,
+    "totalMinutes": 110
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 10,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The meat",
+      "items": [
+        {
+          "metricQty": 700,
+          "metricUnit": "g",
+          "usQty": 24.7,
+          "usUnit": "oz",
+          "item": "pork shoulder",
+          "prepNote": "cut into 2 cm chunks, partially frozen",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "pork belly or fatty pork",
+          "prepNote": "cut into 2 cm chunks, partially frozen",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The onion",
+      "items": [
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "onion (2 medium)",
+          "prepNote": "grated on the fine holes, then wrung hard in a tea towel, or 200 g onion, very finely diced and sweated in 10 g butter until translucent, cooled",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The seasoning",
+      "items": [
+        {
+          "metricQty": 8,
+          "metricUnit": "g",
+          "usQty": 0.28,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 12,
+          "metricUnit": "g",
+          "usQty": 0.42,
+          "usUnit": "oz",
+          "item": "dried sage",
+          "prepNote": "rubbed fine (or 25 g fresh sage, very finely chopped), doubled from the Lincolnshire base",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "ground ginger",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "ground nutmeg",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The binder",
+      "items": [
+        {
+          "metricQty": 60,
+          "metricUnit": "g",
+          "usQty": 2.1,
+          "usUnit": "oz",
+          "item": "rusk or fine dry breadcrumbs",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 60,
+          "metricUnit": "ml",
+          "usQty": 0.25,
+          "usUnit": "cup",
+          "item": "cold water (less than the plain base",
+          "prepNote": "the onion brings its own moisture back)",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The casings",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "length natural hog casing (about 2 metres), soaked and flushed — or skinless, shaped in cling film",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Chop the meat coarse, as the base",
+      "instruction": "Pulse the chilled pork to distinct 3–4 mm flecks in two batches; combine in the chilled bowl. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "sensoryCue": "coarse gravel, not porridge — the same standard as the Lincolnshire master, and the same freeze-pulse-rescue if it smears."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Fold in the onion and seasoning",
+      "instruction": "Add the wrung onion to the meat, then the salt, pepper, sage, ginger, and nutmeg. Toss through, sprinkle the rusk evenly, add the cold water gradually, and work with your hand 1–2 minutes until sticky and cohesive. Fry the test patty: 1 spoonful, 3 minutes in a pan, tasted hot and cool.",
+      "timerMinutes": 2,
+      "sensoryCue": "the mix is sticky and holds when squeezed, the onion flecks are distributed throughout with no wet pockets, and the test patty reads sage-forward, onion-sweet, properly salted — a shade bold, because cooking mutes it."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Stuff and link",
+      "instruction": "Onto the soaked, flushed casing; feed steadily, let the filling fill, twist 12–15 cm links with alternating twists, and prick each link twice.",
+      "sensoryCue": "plump, even links with slight give under finger-pressure; no wet, loose sections where the onion pooled. Any section that feels underfilled gets gently massaged toward the next twist."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Overnight rest, then cook",
+      "instruction": "Refrigerate uncovered 12–24 hours — the rest does double duty here, marrying the seasoning and drying the onion-damp surface. Cook over medium-low in a dry or barely-oiled pan, 12–15 minutes, turning every 3 minutes.",
+      "timerMinutes": 15,
+      "sensoryCue": "deep, even browning; taut skins; clear juices at a nick; the interior juicy with visible onion flecks and meat grain — softer than the plain Lincolnshire, sweeter, and just as sage-true."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Loose, crumbly mix that won't bind",
+      "rootCause": "Wet onion, or too little working",
+      "immediateFix": "Wring the onion hard; the full 1–2 minutes of hand-working"
+    },
+    {
+      "symptom": "Onion burnt flecks in the cooked sausage",
+      "rootCause": "Raw onion bits catching against the pan",
+      "immediateFix": "Grate finer, or the sweated route"
+    },
+    {
+      "symptom": "Sausages burst",
+      "rootCause": "Overfilled or unpricked, as ever",
+      "immediateFix": "Finger-pressure give and two pin-pricks"
+    },
+    {
+      "symptom": "Sage reads barely",
+      "rootCause": "Undoubled herb, or old dried sage",
+      "immediateFix": "Fresh dried sage (it fades in the jar) and the full doubling"
+    }
+  ],
+  "chefTips": [
+    "the doubled sage is not a typo but the recipe's identity: with onion's sweetness in the mix, the sage needs twice the presence to read at all — sweetness is the great masker of herbs. This is why sage-and-onion stuffing tastes more of sage than the sum of its ingredients suggests, and why ",
+    "the onion changes the doneness margin: a link with sweet cooked onion in the mix browns faster than the plain base (the onion's sugars caramelise on the casing) while its interior holds moisture longer, so the probe is worth using — 71 °C internal, as ever for pork, checked at the plump mi",
+    "The onion's water is the recipe's one hazard. A grated onion yields 30–40 ml of juice; wrung hard in a tea towel, it yields half that — and the wrung onion goes in damp-dry, flavour intact, structure safe. Raw-and-wet onion makes a loose mixture that stuffs sloppy and cooks crumb",
+    "The same cold discipline as the Lincolnshire base: meat and bowl partially frozen, hands cold, the whole mix assembled in under 15 minutes."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "butcherSpecKey": "cumberland-lincolnshire-sausages",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/sage-and-onion-breakfast-sausages/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/sage-and-onion-breakfast-sausages/hero-16x9.webp",
+    "card4x3": "/images/recipes/sage-and-onion-breakfast-sausages/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/sage-and-onion-breakfast-sausages/card-4x3.webp",
+    "square1x1": "/images/recipes/sage-and-onion-breakfast-sausages/square-1x1.webp",
+    "ogCard": "/images/og/sage-and-onion-breakfast-sausages.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Sage-and-Onion Breakfast Sausages cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/sage-and-onion-breakfast-sausages/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

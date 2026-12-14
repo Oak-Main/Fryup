@@ -1,0 +1,220 @@
+{
+  "id": "068",
+  "slug": "proper-pan-fried-black-pudding",
+  "status": "published",
+  "titleEn": "Proper Pan-Fried Black Pudding",
+  "titleRegional": "Pan-Fried Black Pudding",
+  "pronunciationEn": "[blak PUD-ing]",
+  "speechLang": "en-GB",
+  "etymologyNote": "From Old English blod-puding, Lancashire and Hebridean blood-and-grain sausage served thick-sliced across British and Irish morning plates (Stornoway & Lancashire).",
+  "spoSummary": "Proper Pan-Fried Black Pudding (Full Scottish, Stornoway & Lancashire) cooks in 8 minutes (2 min prep, 6 min cook) using dual UK metric and US imperial precision with UK FSA thermal checks.",
+  "headnote": "The full English's dark jewel: black pudding — the British blood sausage, already cooked, sliced thick, and pan-fried until the faces are crisped deep and the interior runs warm and yielding with its oatmeal's earthy, iron-deep character. This master writes the component at its own scale, and the technique is one act of restraint: the pudding needs only crisping and warming, not cooking, and the pan that overcooks it serves dry crumble instead of the warm, yielding slice the tradition demands. Rooted in the Full Scottish tradition (Stornoway & Lancashire), reliable execution comes down to unhurried cold-pan fat rendering, verifying UK Food Standards Agency 75 °C (167 °F) core pork safety for 30 seconds, and landing every element onto pre-warmed stoneware plates in both UK and North American kitchens.",
+  "course": "sausages-bacon-and-puddings",
+  "legacyCategory": "proteins",
+  "region": "full-scottish",
+  "countyOrigin": "Stornoway & Lancashire",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Traditional British"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Milk"
+  ],
+  "timings": {
+    "prepMinutes": 2,
+    "cookMinutes": 6,
+    "passiveMinutes": 0,
+    "totalMinutes": 8
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "slices",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The pudding",
+      "items": [
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "thick slices black pudding (about 100 g total, each",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "g",
+          "usQty": 0.53,
+          "usUnit": "oz",
+          "item": "butter or the rendered bacon fat from the full",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "A pinch of fine sea salt (about 1 g), to finish",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Stage 1",
+      "instruction": "The gentle sear. The butter or bacon fat in a pan over medium heat until it foams; the pudding slices laid in gently — 3–4 minutes undisturbed, until the underside is deep golden and crisped. golden, slightly crisp crust and the slice's edges have begun to warm visibly — the pudding's face is set and ready to turn. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "timerMinutes": 4,
+      "sensoryCue": "the bottom face carries a dark"
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Stage 2",
+      "instruction": "The turn and the brief finish. The slices turned with a thin spatula (the crisped face is fragile), 2–3 minutes on the second side, until both faces match. the interior is warmed through (the slice feels softly yielding at a fingertip's press), and the pudding has NOT begun to crumble — the interior runs warm and cohesive, and the crumble is the overcook's first sign.",
+      "timerMinutes": 3,
+      "sensoryCue": "both faces are deep golden-crisp and evenly browned."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Stage 3",
+      "instruction": "Serve hot on the full English, with fried eggs, or alongside the bubble and squeak master's plate. crisp, the interior's warm yield, and the black pudding's earthy iron depth — the full English's darkest, most distinctive component, complete.",
+      "sensoryCue": "the first bite runs the crust's"
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Slices crumbling into loose dry rubble",
+      "rootCause": "Pudding was cut too thin (<1 cm) or flipped repeatedly before crusting.",
+      "immediateFix": "Slice fridge-cold chubs 1.5–2 cm thick and sear undisturbed 3 min before one fish-slice flip."
+    },
+    {
+      "symptom": "Hard dry leather exterior",
+      "rootCause": "Over-fried past 4 minutes per side on roaring heat.",
+      "immediateFix": "Pull the instant both faces crisp dark brown and the core hits UK FSA 75 °C (30s)."
+    },
+    {
+      "symptom": "Sticking to the cast-iron floor",
+      "rootCause": "Dry pan lacked rendered bacon fat or neutral oil film.",
+      "immediateFix": "Fry directly in clear rendered bacon dripping at medium-high heat (175 °C)."
+    }
+  ],
+  "chefTips": [
+    "the black pudding's window is narrow: the slice that needs 3 minutes a side is done at 3 minutes a side, and the slice that gets 5 minutes is dry, crumbly, and past saving. The café's standard pulls at the \"both faces golden and the center warm\" moment, which arrives between 5 and 7 minute",
+    "The black pudding sliced thick — 1 cm minimum, because",
+    "a thin slice dries at the same heat that crisps its",
+    "face, and the thick slice's interior stays warm and"
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "butcherSpecKey": "bury-black-and-white-pudding",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Chilled 1.5–2 cm Bury Slices",
+      "tempC": 4,
+      "tempF": 39,
+      "textureCue": "Cold firm slices cut 1.5–2 cm thick keep pearl barley intact during searing.",
+      "imageAvif": "/images/process/proper-pan-fried-black-pudding/stage-1.avif",
+      "imageWebp": "/images/process/proper-pan-fried-black-pudding/stage-1.webp",
+      "alt": "Stage 1 thick cold-cut Bury black pudding slices"
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Undisturbed 3-Min Bacon-Fat Sear",
+      "tempC": 175,
+      "tempF": 347,
+      "textureCue": "Medium-high bacon dripping locks a crisp dark crust before the single flip.",
+      "imageAvif": "/images/process/proper-pan-fried-black-pudding/stage-2.avif",
+      "imageWebp": "/images/process/proper-pan-fried-black-pudding/stage-2.webp",
+      "alt": "Stage 2 black pudding slices searing undisturbed in bacon fat"
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Crisp Dark Crust & 75 °C Centre",
+      "tempC": 75,
+      "tempF": 167,
+      "textureCue": "Shattering exterior gives way to steaming spiced oat middle at 75 C for 30s.",
+      "imageAvif": "/images/process/proper-pan-fried-black-pudding/stage-3.avif",
+      "imageWebp": "/images/process/proper-pan-fried-black-pudding/stage-3.webp",
+      "alt": "Stage 3 finished crisp pan-fried Bury black pudding"
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/proper-pan-fried-black-pudding/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/proper-pan-fried-black-pudding/hero-16x9.webp",
+    "card4x3": "/images/recipes/proper-pan-fried-black-pudding/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/proper-pan-fried-black-pudding/card-4x3.webp",
+    "square1x1": "/images/recipes/proper-pan-fried-black-pudding/square-1x1.webp",
+    "ogCard": "/images/og/proper-pan-fried-black-pudding.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Proper Pan-Fried Black Pudding cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/proper-pan-fried-black-pudding/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

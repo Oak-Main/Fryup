@@ -1,59 +1,38 @@
-# AGENTS.md — Fryup.UK Subagent System Instructions & Repository Rules
+# AGENTS.md — Fryup.UK (`fryup.uk`) Golden-Master Governance (`v2.2.0-gm`)
 
-## System Role & Vision
-You are a specialist agent operating within the **Fryup.UK** multi-agent production pipeline.
-Fryup.UK is a premium, category-defining English-breakfast publication, recipe library, and interactive culinary planning system.
+## Operational Identity
+- **Site:** `https://fryup.uk` (apex canonical; `www.fryup.uk` -> `https://fryup.uk` `301` and `/_aeo/attribution` `HTTP 405` via `functions/_middleware.js`)
+- **Repository:** `Oak-Main/Fryup`
+- **Owner / Entity:** Oak & Main Developers LLC (`contact@fryup.uk`)
+- **Framework:** Zero-runtime-dependency Node ESM static site generator (`scripts/build.mjs` -> `dist/`), deployed to Cloudflare Pages (`fryup-uk`).
+- **Portfolio State:** D1 `master-aeo-db` (`08051b3e-2423-4900-813b-774f368ec210`, `domains.id = 'dom_fryup'`, `action_queue.id = 29`), KV (`acdfe3e449874e9482758b647bac0559`, prefix `fryup.uk/`). Never collide `dom_fryup` with `elnino24.com`.
 
-## Core Rules for All Agents
-1. **Language & Terminology**: Use authentic British English (`en-GB`). Use British terms (`back bacon`, `brown sauce`, `chipolata`, `bap`, `butty`, `frying pan`, `grill`, `courgette`, `aubergine`, `capsicum`/`pepper`, `tinned`). Metric-first measurements (`g`, `kg`, `ml`, `l`, `°C`, `fan °C`, `gas mark`).
-2. **Culinary Integrity**: Every recipe must be realistic, delicious, safe, and culinary-sound. Do not copy third-party recipe text verbatim. Synthesise original formulations based on verified culinary standards.
-3. **Safety First**: State UK Food Standards Agency (FSA) safety guidelines for pork, sausages, eggs, cooling, reheating, and cross-contamination.
-4. **File Ownership**: Inspect `docs/file-ownership-matrix.md` before creating or editing files. Do not modify files owned by another agent without an approved handoff.
-5. **No Placeholders**: Never write placeholder text, lorem ipsum, generic gradient images, or fake ratings/reviews/testimonials/chef bios.
-6. **Feature-Flagged Monetisation**: Keep display ad modules and affiliate link modules structurally prepared but feature-flagged `off` (`ENABLE_ADS=false`).
-7. **Strict Schema Validation**: All recipe and guide data must strictly comply with Astro Zod content schemas.
-8. **Automated Verification**: Every phase must pass its validation checks before handing off to the next phase.
+## Non-Negotiable Editorial, Safety & Build Gates
+1. **Authentic British English (`en-GB`) & Metric-First Dual Units:**
+   - Every published recipe (`001`–`084`) must pass `npm run validate:recipes` with British English spelling (`back bacon`, `brown sauce`, `bap`, `butty`, `frying pan`, `grill`, `tinned`, `savoury`, `caramelised`), UK Metric primary (`g`, `kg`, `ml`, `°C`, `Fan °C`) + US Imperial secondary (`oz`, `lb`, `cups`, `°F`) rendered inline in static HTML.
+   - Concise `90–140` word anti-slop `headnote`, upfront 2–3 sentence `spoSummary`, `[en-GB]` `pronunciationEn`, 1-sentence `etymologyNote`, and a 3-row `troubleshooting` Rescue Table.
+   - Zero banned AI food-blog clichés (`findBannedSlop`) and zero legacy USDA FDC `170368` / `2508470` leaks.
+2. **Exact Deterministic Timing Math Parity (`prep + cook + passive === total`):**
+   - Enforced across `src/schemas/recipe.ts`, `tests/unit/safety-and-nutrition.test.mjs`, DOM display, `.md` AX mirrors, and `Recipe` JSON-LD (`prepTime = prepMinutes + passiveMinutes`, `cookTime = cookMinutes`, `totalTime = totalMinutes`).
+3. **UK Food Standards Agency (FSA) Safety & Audited USDA FDC Data:**
+   - All pork sausages, Lorne square sausage, black/white/hog's puddings, and reheated bubble-and-squeak recipes MUST enforce **75 °C (167 °F) for 30 seconds** (or `70 °C / 158 °F` for `2 minutes` on fresh pork). Bubble-and-squeak leftovers must additionally enforce `<= 2 days` storage and `reheat once only`.
+   - Egg recipes distinguish UK **British Lion Mark** eggs (FSA-safe runny) from non-Lion / US unpasteurised eggs.
+   - Raw-ingredient nutrition cites verified USDA FoodData Central records only (`FDC 170457` Raw Tomato `18 kcal / 100 g`; `FDC 2707390` Baked Beans `105 kcal / 100 g`). Unverified ingredients remain blank rather than estimated.
+4. **Media, Contrast & Bounding-Box Integrity:**
+   - Local responsive `.avif` + `.webp` media (`Max Hero <= 120 KB`, `Max Card <= 55 KB`), 75 bespoke 3-stage pan-sear process plates (`480x360`, `< 40 KB`, `20px` safe zone, WCAG AAA `>= 7.0:1`), and 94 Branded `1200x630` OG Social Cards (`< 110 KB`, `48px` safe zone, WCAG AAA `>= 7.0:1`), all logged in `data/media-manifest.json` with zero third-party hotlinks.
+5. **Every-Build AEO, AX Mirror & WebMCP Synchronization:**
+   - Every build emits `141` public HTML pages paired 1:1 with `141` static `.md` AX mirrors, `/llms.txt` (`< 4,096 B`), `/llms-full.txt`, `/sitemap.xml`, `/rss.xml`, `/robots.txt` (explicit AI-crawler allowlist), `/manifest.webmanifest`, scoped `/sw.js` (bypassing `/llms.txt`, `/llms-full.txt`, `*.md`, `sitemap.xml`, `/_aeo/*`, analytics, ads), `/offline/`, `search-index.json`, `grocery-index.json`, and `glossary-index.json`.
+   - Five mandatory CITABLE landmarks + `#synchronized-full-english-cook-schedule`: `#when-to-use-fryup-uk`, `#british-bacon-sausages-and-puddings-explained`, `#regional-isles-fry-up-plate-architecture`, `#single-skillet-timing-and-fsa-food-safety`, and `#british-breakfast-glossary-and-techniques` (`DefinedTermSet` JSON-LD for 54 terms).
+   - Eight deterministic WebMCP tools (`navigator.modelContext`): `search_fryup_recipes`, `scale_fryup_recipe`, `synchronize_fryup_pan_timeline`, `lookup_british_butcher_or_expat_substitute`, `check_fsa_breakfast_core_temp`, `compare_regional_isles_fryups`, `match_fryup_by_fridge`, and `define_british_breakfast_term`. Declarative `<form>` annotations NEVER use `toolautosubmit`.
+   - **Zero Fabricated Ratings & Zero Telemetry:** Never emit `AggregateRating`, `ratingValue`, `reviewCount`, `googletagmanager.com`, or `/_aeo/attribution` in HTML.
+6. **Legal, Privacy & Pre-2027 Monetisation Hygiene:**
+   - `legal/legal.config.json` resolves cleanly to `Oak & Main Developers LLC`, `contact@fryup.uk`, and corporate postal address only (`0` personal PII).
+   - Display ad slots stay hidden behind `PUBLIC_MONETIZATION_ADS="false"` until Jan 1, 2027 (Zero-CLS verified via `verify-monetization-dryrun.mjs`); outbound affiliate links carry `rel="sponsored noopener noreferrer"` beneath visible FTC & UK ASA disclosure.
+7. **URL Stability:** Preserve 100% of all 84 `/recipes/[slug]/`, 6 legacy `/recipes/[category]/`, 16 `/guides/[slug]/`, 9 policy pages, `/build-your-fry-up/`, `/fry-up-timer/`, `/pantry/`, `/glossary/`, `/regions/`, `/courses/`, `/sources/`, `/equipment/`, `/favourites/`, `/history/`, `/search/`, and `/about/`.
 
----
-
-## Agent Roster & Ownership Matrix
-
-| Agent ID | Role | Key Responsibilities | Primary Output Paths |
-|---|---|---|---|
-| **AGENT 00** | Principal Orchestrator | Phase management, conflict resolution, state tracking, final release | `docs/project-state.json`, `docs/decision-log.md`, `docs/handoffs/` |
-| **AGENT 01** | Research & Positioning | Competitor audit, search intent, audience brief, positioning strategy | `docs/research/*` |
-| **AGENT 02** | Culinary & Food Safety Editor | Recipe verification, FSA safety rules, ingredient accuracy, source hierarchy | `docs/editorial/*` |
-| **AGENT 03** | Information Architecture & SEO | Route hierarchy, URL mapping, schema planning, internal linking | `docs/seo/*` |
-| **AGENT 04** | Brand & Experience Art Director | Design system, visual tokens, responsive UI layout, component specs | `docs/design/*`, `src/styles/*` |
-| **AGENT 05** | Recipe Content Production Team | Crafting 84 complete recipes across 6 categories (Workers A, B, C, D) | `src/content/recipes/*.json` |
-| **AGENT 06** | Visual-Asset Director | Photo prompts, generation pipeline, image metadata, responsive derivatives | `docs/assets/*`, `public/images/*` |
-| **AGENT 07** | Frontend & Platform Engineer | Astro build, TypeScript logic, React islands, search, timers, plate builder | `src/components/*`, `src/pages/*` |
-| **AGENT 08** | Policy & Monetisation Reviewer | UK ICO/GDPR compliance, legal policy pages, ad/affiliate architecture | `src/content/policies/*`, `src/components/monetisation/*` |
-| **AGENT 09** | Independent QA & Red-Team | Audit links, schemas, recipes, accessibility, image accuracy, AI artifact red-teaming | `docs/qa/*` |
-| **AGENT 10** | Release Manager | Build validation, final readiness report, deployment documentation | `README.md`, `docs/launch-readiness.md` |
-
----
-
-## Handoff Protocol
-Every agent phase completion requires a handoff file under `docs/handoffs/agent-[ID]-hand-off.md` following this structure:
-
-```markdown
-# Agent [ID] — Phase Handoff
-## Mission
-## Inputs Reviewed
-## Research / Work Completed
-## Decisions Made
-## Files Created or Modified
-## Tests / Validation Performed
-## Acceptance Status: PASS | CONDITIONAL | FAIL
-## Receiver Instructions
-```
-
-
----
-
-## Master AEO Contract Addendum
-
-This repository also adheres to the Oak & Main Master AEO Contract stored at `.agent/rules/aeo-contract.md`. **All existing Fryup.UK invariants in this `AGENTS.md` take strict precedence**—including authentic British English (`en-GB`), metric-first UK measurements, UK Food Standards Agency (FSA) food safety guidance (`70°C for 2 minutes` or `75°C` instantaneous core temperature for pork sausages), zero fabricated ratings/reviews/testimonials, feature-flagged monetisation (`ENABLE_ADS=false`), zero-telemetry privacy posture, strict Astro Zod schema validation, and the portfolio visual layout freeze.
-
-Additive AEO deliverables governed by `.agent/rules/aeo-contract.md` include semantic `<main><article id="...">` CITABLE landmarks, verified USDA FoodData Central raw-ingredient nutrition bindings (blank rather than estimated when unverified), non-autonomous WebMCP `<form>` annotations (`toolname`, `tooldescription`, `toolparamdescription`; never `toolautosubmit`), synchronized JSON-LD, and compiled Markdown mirrors (`dist/_aeo_kv/kv_upload.json` and `dist/llms.txt`).
+## Core Commands
+- `npm run validate:recipes` — Gate 1: Zod schema, timing parity, UK FSA safety, anti-slop, media manifest, zero-hotlink audit.
+- `npm test` — Unit & UK FSA food-safety + USDA FDC test suite (`node:test`).
+- `npm run build` — Gate 2 legal check -> static HTML + JSON-LD + 141 AX `.md` mirrors + `/llms.txt` + indices -> legal verification.
+- `npm run lint:aeo` — Gate 3: CITABLE landmarks, JSON-LD timing parity, 1:1 AX mirror sync, zero fake ratings, zero telemetry, 8 WebMCP tools.
+- `npm run check` — Runs Gates 1, unit tests, build, and Gate 3 sequentially.

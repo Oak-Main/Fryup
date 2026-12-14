@@ -1,0 +1,204 @@
+{
+  "id": "079",
+  "slug": "traditional-fried-bread",
+  "status": "published",
+  "titleEn": "Traditional Fried Bread",
+  "titleRegional": "Traditional Fried Bread",
+  "pronunciationEn": "[traditional fried bread (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Ulster Fry home and caff breakfast cookery (Belfast & London Caffs), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "Traditional Fried Bread (Ulster Fry, Belfast & London Caffs) cooks in 8 minutes (2 min prep, 6 min cook) using dual UK metric and US imperial precision with UK FSA thermal checks.",
+  "headnote": "The full English's most indulgent component: thick white bread fried in the accumulated bacon fat until the faces turn deep golden-crisp and the crumb runs saturated with the fat's salty perfume — the tradition's toast, the plate's foundation, and the component that separates the proper café fry-up from the health-conscious pretender. The fried bread is the fat economy's final dividend: the bacon has rendered, the mushrooms and tomatoes have cooked, and the bread goes into the pan's remaining fat to drink what the full English has built. Rooted in the Ulster Fry tradition (Belfast & London Caffs), reliable execution comes down to unhurried cold-pan fat rendering, verifying UK Food Standards Agency 75 °C (167 °F) core pork safety for 30 seconds, and landing every element onto pre-warmed stoneware plates in both UK and North American kitchens.",
+  "course": "griddle-breads-farls-and-scones",
+  "legacyCategory": "potatoes-&-breads",
+  "region": "ulster-fry",
+  "countyOrigin": "Belfast & London Caffs",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Traditional British"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)"
+  ],
+  "timings": {
+    "prepMinutes": 2,
+    "cookMinutes": 6,
+    "passiveMinutes": 0,
+    "totalMinutes": 8
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "slices",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The bread",
+      "items": [
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "thick slices white bread",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "The rendered bacon fat from the full English's pan",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "to finish while hot",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Stage 1",
+      "instruction": "The fry — one side at a time. The fat in a pan over medium heat until it shimmers; a slice of bread laid gently into the fat; and fried 2–3 minutes undisturbed until the underside is deep golden and crisp. brown and has visibly absorbed the fat's color — the surface should look saturated and crisp, not pale and oily (pale means the fat was too cool). Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "timerMinutes": 3,
+      "sensoryCue": "the bread's underside is deep golden-"
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Stage 2",
+      "instruction": "The turn and the finish. The slice turned with a spatula; the second side fried 2–3 minutes more to match; and the finished slice lifted to drain briefly on kitchen paper (the excess fat leaves, the absorbed fat stays). the crumb within is saturated and yielding, and the slice holds its shape at a lift without crumbling — the fried bread's architecture is the crisp exterior and the fat-saturated interior, and the contrast is the component's entire identity.",
+      "timerMinutes": 3,
+      "sensoryCue": "both faces are deep golden-crisp and evenly browned."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Stage 3",
+      "instruction": "Serve hot on the plate's foundation — the fried bread runs beneath the full English's components as their base, or beside them as their sweep. the saturated crumb, and the bacon fat's salty perfume — the full English's foundation, complete.",
+      "sensoryCue": "the first bite runs the crisp face and evenly browned."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Heavy oil-logged greasy sponge",
+      "rootCause": "Fresh soft sandwich bread dropped into lukewarm fat below 165 °C.",
+      "immediateFix": "Use day-old thick white bloomer and verify clear bacon fat shimmers at 180 °C before frying."
+    },
+    {
+      "symptom": "Black bitter specks coating the crust",
+      "rootCause": "Burnt sausage/bacon sediment left in the skillet before frying bread.",
+      "immediateFix": "Wipe dark crumbs out quickly with folded kitchen paper while retaining clear amber dripping."
+    },
+    {
+      "symptom": "Pale soggy underside on second side",
+      "rootCause": "Bread absorbed all oil on side one leaving side two dry.",
+      "immediateFix": "Add 10 g fresh butter or spoon of reserved dripping right before flipping onto side two."
+    }
+  ],
+  "chefTips": [
+    "the fried bread's honest confession: this is the full English's least healthful component and its most beloved — the café tradition holds that a proper fry-up runs fried bread, not toast, and the fat's flavour is the reason. The cook who substitutes toast for health is running a lawful but",
+    "The bread thick-sliced — a standard sandwich slice is",
+    "too thin (it burns before it crisps) and the café's",
+    "thick cut holds the fat's saturation without"
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "butcherSpecKey": "tattie-scones-and-ulster-farls",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Day-Old Thick White Bloomer Slice",
+      "tempC": 20,
+      "tempF": 68,
+      "textureCue": "Slightly stale 24-hour white loaf absorbs half the fat of fresh sandwich bread.",
+      "imageAvif": "/images/process/traditional-fried-bread/stage-1.avif",
+      "imageWebp": "/images/process/traditional-fried-bread/stage-1.webp",
+      "alt": "Stage 1 day-old thick farmhouse white bread prep for fried bread"
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "180 °C Clear Bacon-Fat Flash Fry",
+      "tempC": 180,
+      "tempF": 356,
+      "textureCue": "Hot shimmering bacon dripping seals outer starch instantly on contact (2m/side).",
+      "imageAvif": "/images/process/traditional-fried-bread/stage-2.avif",
+      "imageWebp": "/images/process/traditional-fried-bread/stage-2.webp",
+      "alt": "Stage 2 frying bread golden in clear hot bacon dripping"
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Dry Shatter-Crisp Gold Crust",
+      "tempC": 180,
+      "tempF": 356,
+      "textureCue": "Brief 10s drain on paper leaves crisp dry face with tender butter-soft centre.",
+      "imageAvif": "/images/process/traditional-fried-bread/stage-3.avif",
+      "imageWebp": "/images/process/traditional-fried-bread/stage-3.webp",
+      "alt": "Stage 3 finished crisp golden traditional British fried bread"
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/traditional-fried-bread/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/traditional-fried-bread/hero-16x9.webp",
+    "card4x3": "/images/recipes/traditional-fried-bread/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/traditional-fried-bread/card-4x3.webp",
+    "square1x1": "/images/recipes/traditional-fried-bread/square-1x1.webp",
+    "ogCard": "/images/og/traditional-fried-bread.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Traditional Fried Bread cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/traditional-fried-bread/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}
