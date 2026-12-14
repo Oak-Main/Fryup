@@ -1,7 +1,11 @@
 {
   "domain": "fryup.uk",
   "repo": "Oak-Main/Fryup",
-  "branch": "wave3-b1/fryup-v2-2-golden-master",
+  "branch": "main",
+  "prNumber": 23,
+  "mergeCommitSha": "72fb69ebe13cfbc344e8cf3fe25e48c5daca2518",
+  "pagesProject": "fryup-uk",
+  "pagesUrl": "https://50cf9d94.fryup-uk.pages.dev",
   "wave": "Wave 3 Batch 1",
   "sprint": "v2.2-golden-master",
   "version": "2.2.0-gm",
@@ -12,13 +16,14 @@
   "d1DomainId": "dom_fryup",
   "d1ActionQueueId": 29,
   "kvNamespaceId": "acdfe3e449874e9482758b647bac0559",
-  "currentPhase": "GATE_5_GIT_CI_PR",
+  "kvSyncedKeys": 285,
+  "currentPhase": "GATE_7_GOLDEN_MASTER_LOCKED",
   "recipeBatches": {
     "batch_1_001_028": "DONE",
     "batch_2_029_056": "DONE",
     "batch_3_057_084": "DONE"
   },
-  "gatesPassed": [1, 2, 3, "4A", "4B"],
+  "gatesPassed": [1, 2, 3, "4A", "4B", 5, 6, 7],
   "publishedRecipeCount": 84,
   "quarantinedStubCount": 0,
   "glossaryTermCount": 54,
@@ -31,5 +36,9 @@
   "desktopMaxCls": 0,
   "mobileMaxCls": 0,
   "adsDryRunMaxCls": 0,
-  "status": "READY_FOR_CI_AND_DEPLOY"
+  "liveHttpsChecksPassed": 54,
+  "liveHttpsChecksTotal": 54,
+  "goldenMaster": true,
+  "status": "GOLDEN_MASTER_LOCKED",
+  "lockedAt": "2026-12-14T16:27:00Z"
 }

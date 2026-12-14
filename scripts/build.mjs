@@ -2368,7 +2368,8 @@ Sitemap: ${SITE.origin}/sitemap.xml
 
   writeOut(
     '_redirects',
-    `/sitemap-index.xml /sitemap.xml 301
+    `https://www.fryup.uk/* https://fryup.uk/:splat 301
+/sitemap-index.xml /sitemap.xml 301
 /recipes/eggs-and-vegetables/ /recipes/eggs-&-vegetables/ 301
 /recipes/potatoes-and-breads/ /recipes/potatoes-&-breads/ 301
 /recipes/condiments-and-drinks/ /recipes/condiments-&-drinks/ 301
