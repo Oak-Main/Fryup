@@ -1,0 +1,325 @@
+{
+  "id": "016",
+  "slug": "builders-breakfast",
+  "status": "published",
+  "titleEn": "Builder’s Breakfast",
+  "titleRegional": "Builder’s Fry-Up",
+  "pronunciationEn": "[BIL-duz BREK-fust / tee]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full English home and caff breakfast cookery (England (Traditional Caff & Farmhouse)), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The plate that built Britain: the mid-morning \"builder's\" served from vans and caffs to scaffolders, plasterers and roofers since the post-war years.  It is a full English with the volume turned up and the fripperies stripped out — double eggs, extra bread fried in the fat, beans and sausage doing the heavy lifting, no garnish, no apology — served with a mug of builder's tea strong enough to stand a spoon in.",
+  "headnote": "The plate that built Britain: the mid-morning \"builder's\" served from vans and caffs to scaffolders, plasterers and roofers since the post-war years. It is a full English with the volume turned up and the fripperies stripped out — double eggs, extra bread fried in the fat, beans and sausage doing the heavy lifting, no garnish, no apology — served with a mug of builder's tea strong enough to stand a spoon in. The plate exists to fuel six hours of physical work, and it does its job without ceremony. The method is the café fry-up's sequence at maximum economy, and the recipe's one refinement is the fat discipline: everything cooks in the one pan, the fried bread drinks what the bacon renders, and the eggs baste in what remains. One pan, one plate, twenty minutes.",
+  "course": "complete-regional-plates-and-brews",
+  "legacyCategory": "full-plates",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 5,
+    "cookMinutes": 20,
+    "passiveMinutes": 0,
+    "totalMinutes": 25
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 1,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The plate",
+      "items": [
+        {
+          "metricQty": 240,
+          "metricUnit": "g",
+          "usQty": 8.5,
+          "usUnit": "oz",
+          "item": "pork sausages, pricked once each",
+          "prepNote": "3 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "rashers back bacon",
+          "prepNote": "3 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 165,
+          "metricUnit": "g",
+          "usQty": 5.8,
+          "usUnit": "oz",
+          "item": "large eggs",
+          "prepNote": "3 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "thick slices white bread, for fried bread",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "baked beans (half a tin)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "button mushrooms",
+          "prepNote": "halved",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "slices black pudding",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Fat and seasoning",
+      "items": [
+        {
+          "metricQty": 10,
+          "metricUnit": "ml",
+          "usQty": 0.7,
+          "usUnit": "tbsp",
+          "item": "neutral oil",
+          "prepNote": "to start",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 0.35,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "g",
+          "usQty": 0.11,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Brown breakfast sauce, generously applied",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    },
+    {
+      "group": "The tea",
+      "items": [
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 0.2,
+          "usUnit": "oz",
+          "item": "tea bags, 300 ml just-boiled water, 50 ml milk — one builder's mug",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Sausages first, 10 minutes",
+      "instruction": "Film the pan with oil over medium heat and brown the sausages all over, turning every 3 minutes, dropping the heat if they spit hard. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "timerMinutes": 3,
+      "sensoryCue": "browned on all sides, juices clear at a nick, the pan holding its first rendered slick."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Bacon, then black pudding and mushrooms, 6 minutes",
+      "instruction": "Add the bacon to the pan's fat, press flat for 10 seconds so it doesn't curl, and cook 2–3 minutes a side until the fat renders glassy. Add the black pudding and mushrooms for the last 4 minutes, turning the pudding once.",
+      "timerMinutes": 3,
+      "sensoryCue": "bacon flat and amber-edged, pudding crusted and intact, mushrooms browned and glossy."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Fried bread in the fat, 3 minutes",
+      "instruction": "Lay the bread into the pan's accumulated fat, press flat, and fry 90 seconds a side until deep gold.",
+      "sensoryCue": "both slices golden and crisp-edged, the pan's excess fat now largely drunk by the bread — this is the plate's fuel reserve."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Eggs basted, 2–3 minutes; beans on the hob alongside",
+      "instruction": "Clear the pan's centre, add the butter, and crack in the eggs when it foams — basting the hot fat over the whites until set, yolks running. The beans warm in their own small pan with a splash of water and a stir, 4–5 minutes.",
+      "timerMinutes": 5,
+      "sensoryCue": "whites set with lace fringes, yolks liquid; beans hot and thickened slightly, not skinned."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "The plate",
+      "instruction": "Beans to one side (contained — they must not reach the eggs), then eggs, bacon, sausages, pudding, mushrooms, and the two fried breads propped at the edge. Pepper over the eggs, brown sauce across the bacon, tea poured.",
+      "sensoryCue": "the finished plate is heft over style — every zone full, the tea steaming beside it, and enough food that the last fried bread is mopping the plate clean."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Plate greasy rather than crisp",
+      "rootCause": "Fat poured onto the plate with the food",
+      "immediateFix": "Fried bread drinks the surplus before the eggs go in — sequence, not restraint"
+    },
+    {
+      "symptom": "Everything ready but the beans",
+      "rootCause": "Beans left to the end",
+      "immediateFix": "Beans on from step 3; they want 5 minutes at a murmur"
+    },
+    {
+      "symptom": "Bacon curled",
+      "rootCause": "Not pressed at contact",
+      "immediateFix": "The 10-second flat press, immediately"
+    },
+    {
+      "symptom": "Tea stewed and bitter",
+      "rootCause": "Boiled, not steeped",
+      "immediateFix": "Water just off the boil, 3–4 minutes, bags out — builder's is strong, not stewed"
+    }
+  ],
+  "chefTips": [
+    "on a real building site this plate's arithmetic is deliberate: the fried bread and beans are slow-release ballast, the eggs and sausage are the protein, and the whole plate pushes lunch past two o'clock. Cook it with that intent — the bread goes in the fat to carry calories, not to be dain",
+    "The tea brews first — it needs 3–4 minutes steeping while the fry cooks, so it's pouring as the plate lands. Builder's tea is a separate skill: strong, tan-not-brown, with enough milk to make it a drink rather than a test.",
+    "Bread and bacon out of the fridge 15 minutes ahead. Cold ingredients on a hot pan cook unevenly and this plate has no slack in it.",
+    "One plate, warmed — in the oven at its lowest (about 100 °C) or on top of the warm pan, handle off."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "butcherSpecKey": "cumberland-lincolnshire-sausages",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/builders-breakfast/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/builders-breakfast/hero-16x9.webp",
+    "card4x3": "/images/recipes/builders-breakfast/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/builders-breakfast/card-4x3.webp",
+    "square1x1": "/images/recipes/builders-breakfast/square-1x1.webp",
+    "ogCard": "/images/og/builders-breakfast.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Builder’s Breakfast cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/builders-breakfast/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

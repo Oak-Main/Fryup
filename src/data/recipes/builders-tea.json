@@ -1,0 +1,217 @@
+{
+  "id": "017",
+  "slug": "builders-tea",
+  "status": "published",
+  "titleEn": "Builder’s Tea: Strong, Milky British Tea",
+  "titleRegional": "Builder’s Tea",
+  "pronunciationEn": "[BIL-duz BREK-fust / tee]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Coined in 20th-century British building sites and transport caffs for brisk, strong Assam-Kenyan tea poured hot with cold milk (England (Traditional Caff & Farmhouse)).",
+  "spoSummary": "Builder's tea is strong, milky British tea brewed with 1 tea bag and 300 ml freshly boiled water for 3–4 minutes, then finished with 50 ml whole milk.  The tea that fuels the country's physical work: strong, hot, milky, and sweet enough to matter — brewed in a mug at the building site's urn, the caff's counter, and every kitchen where the fry-up is being cooked.",
+  "headnote": "Builder's tea is strong, milky British tea brewed with 1 tea bag and 300 ml freshly boiled water for 3–4 minutes, then finished with 50 ml whole milk. The tea that fuels the country's physical work: strong, hot, milky, and sweet enough to matter — brewed in a mug at the building site's urn, the caff's counter, and every kitchen where the fry-up is being cooked. It is not delicate, and it is not trying to be. Builder's tea is a functional beverage with exactly four variables — strength, steep, milk, sugar — and each has a correct setting that this record states plainly, because the mug beside a full English is half the meal. The name is affectionate and the drink is democratic: one method, one mug, no equipment beyond a kettle and a teaspoon.",
+  "course": "complete-regional-plates-and-brews",
+  "legacyCategory": "condiments-&-drinks",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Milk"
+  ],
+  "timings": {
+    "prepMinutes": 1,
+    "cookMinutes": 4,
+    "passiveMinutes": 0,
+    "totalMinutes": 5
+  },
+  "temperatures": [
+    {
+      "label": "Fresh Boil Brew Temp",
+      "celsius": 99,
+      "fahrenheit": 210,
+      "note": "Rest kettle 20 seconds off click; never re-boil stale water."
+    }
+  ],
+  "yield": {
+    "baseServings": 1,
+    "unitLabel": "mugs",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The mug",
+      "items": [
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 0.2,
+          "usUnit": "oz",
+          "item": "teabag — a strong everyday blend: the big red boxes, the yellow-lid tins, whichever the caff buys in bulk",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 300,
+          "metricUnit": "ml",
+          "usQty": 1.27,
+          "usUnit": "cup",
+          "item": "freshly drawn water",
+          "prepNote": "boiled once",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "ml",
+          "usQty": 3.3,
+          "usUnit": "tbsp",
+          "item": "whole milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "(4",
+          "prepNote": "8 g) white sugar, or none, the honest range",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Bag in the warm mug, water over",
+      "instruction": "Teabag into the rinsed mug, then the just-boiled water poured directly onto the bag. The water should be off the boil's ferocity — a 20-second rest after the kettle clicks is the working compromise between \"boiling\" and \"stewed\".",
+      "sensoryCue": "the bag bobs once and settles, and the water begins colouring immediately — amber at 15 seconds, deep tan by a minute. If nothing happens for 10 seconds, the water was not hot enough or the bag is stale; start again, life is short."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Steep 3–4 minutes, working it",
+      "instruction": "Leave the bag in and give it a periodic press and fold against the mug's side with the teaspoon — four or five presses across the steep. Three minutes gives strong; four gives the full site-hut standard. Past four and a half, tannins turn the cup from strong to bitter, and no quantity of milk retrieves it.",
+      "sensoryCue": "at the pull point the liquor is a deep, opaque tan — the colour of strong brick tea, through which the bag's shadow barely shows — and the steam carries malt and tannin in equal measure. Pale amber is a hotel cup; this is not that."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Bag out, then milk, then sugar — in that order",
+      "instruction": "Squeeze the bag gently against the side on exit (wringing it aggressively adds bitterness), then the milk, then the sugar, stirred twenty turns. The order matters to the brew: milk into the tea binds the tannins and softens the colour to the traditional café-au-tan; tea into cold milk brews unevenly and thin.",
+      "sensoryCue": "the finished mug is a light tan-brown, opaque, with a fine foam at its surface from the stir — the \"worried\" look of a properly worked cup. Hot enough that the first sip is a test of respect and a small blow across the top."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Serve beside the plate, refill unasked",
+      "instruction": "The mug lands at the plate's upper right, and the second cup goes on without being asked — the truest measure of a good caff and of most households.",
+      "sensoryCue": "the eating test: a forkful of fry-up, a sip of tea, and the palate reset for the next forkful — the two dishes completing each other, which is the only pairing ceremony this meal has ever needed."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Thin, watery cup",
+      "rootCause": "Water not boiling, bag squeezed out early, or skimpy steep",
+      "immediateFix": "Fresh boil, full 3–4 minutes, the press-and-fold"
+    },
+    {
+      "symptom": "Bitter, stewed cup",
+      "rootCause": "Over-steeped past 4½ minutes, or bag wrung hard",
+      "immediateFix": "The timer's discipline; a gentle squeeze only"
+    },
+    {
+      "symptom": "Skin forming on the surface",
+      "rootCause": "Milk added to cooling tea",
+      "immediateFix": "Milk while the tea is scalding hot; skin is a temperature problem, not a milk problem"
+    },
+    {
+      "symptom": "Flat, \"hollow\" taste",
+      "rootCause": "Re-boiled water",
+      "immediateFix": "Fresh cold water, boiled once — the oldest rule and the most ignored"
+    }
+  ],
+  "chefTips": [
+    "the fry-up's relationship to its tea is architectural: the plate is salt, fat, and starch, and the mug is the tannin astringency that resets the palate between components — the same job the grilled tomato does, delivered hot. This is why builder's tea is strong and slightly bitter rather t",
+    "Fresh, cold water, boiled once. Re-boiled water has lost its dissolved air and brews a flat cup — the one point of genuine technical disagreement in a dish with few. Fill the kettle fresh even for one mug.",
+    "The mug warms or the tea doesn't: rinse the mug with a splash of the boiling water before brewing, and tip it out. A cold mug steals the first five degrees of a drink that is entirely about being hot.",
+    "Know your recipient's sugar order before you pour. Asking is the ritual; guessing is how tea gets tipped down the sink."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Fresh Cold Water & Warmed Mug",
+      "tempC": 99,
+      "tempF": 210,
+      "textureCue": "Freshly drawn aerated water boiled once and poured 20s off click over strong tea.",
+      "imageAvif": "/images/process/builders-tea/stage-1.avif",
+      "imageWebp": "/images/process/builders-tea/stage-1.webp",
+      "alt": "Stage 1 freshly boiled kettle water pouring onto Assam tea bag"
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "3–4 Min Press-and-Fold Steep",
+      "tempC": 92,
+      "tempF": 198,
+      "textureCue": "Periodic teaspoon press builds deep opaque brick-tan liquor without stewing past 4.5m.",
+      "imageAvif": "/images/process/builders-tea/stage-2.avif",
+      "imageWebp": "/images/process/builders-tea/stage-2.webp",
+      "alt": "Stage 2 steeping strong brick-tan Builders tea"
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Bag Out, Cold Whole Milk Last",
+      "tempC": 82,
+      "tempF": 180,
+      "textureCue": "Gentle bag squeeze, 50 ml whole milk into hot tea -> warm tan with fine froth.",
+      "imageAvif": "/images/process/builders-tea/stage-3.avif",
+      "imageWebp": "/images/process/builders-tea/stage-3.webp",
+      "alt": "Stage 3 finished steaming mug of British Builders tea"
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "bacon-butty-with-brown-sauce",
+    "traditional-fried-bread"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/builders-tea/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/builders-tea/hero-16x9.webp",
+    "card4x3": "/images/recipes/builders-tea/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/builders-tea/card-4x3.webp",
+    "square1x1": "/images/recipes/builders-tea/square-1x1.webp",
+    "ogCard": "/images/og/builders-tea.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Builder’s Tea cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/builders-tea/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

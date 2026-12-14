@@ -1,0 +1,217 @@
+{
+  "id": "022",
+  "slug": "cheesy-beans-on-toast",
+  "status": "published",
+  "titleEn": "Cheesy Beans on Toast",
+  "titleRegional": "Cheesy Beans Toast",
+  "pronunciationEn": "[cheesy beans on toast (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Adopted into everyday British caff culture in the early 1900s as savoury tomato-sauced haricot beans paired with buttered toast (England (Traditional Caff & Farmhouse)).",
+  "spoSummary": "Beans on toast with its coat on: the classic plate finished under the grill with a blanket of melted Cheddar that browns at its peaks and strings at the fork.  It is the version that turns a snack into a meal, the one cooked when someone in the house has had a day, and its one technical rule is the cheese's timing — under the grill just long enough to melt and freckle, never long enough to split into grease.",
+  "headnote": "Beans on toast with its coat on: the classic plate finished under the grill with a blanket of melted Cheddar that browns at its peaks and strings at the fork. It is the version that turns a snack into a meal, the one cooked when someone in the house has had a day, and its one technical rule is the cheese's timing — under the grill just long enough to melt and freckle, never long enough to split into grease. Grounded in the Full English breakfast canon (England (Traditional Caff & Farmhouse)), this formulation balances cast-iron heat control, clear dual UK metric and US imperial measurements, and practical expat pantry notes so home cooks anywhere deliver proper British caff texture without guesswork.",
+  "course": "beans-tomatoes-mushrooms-and-sauces",
+  "legacyCategory": "eggs-&-vegetables",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Milk",
+    "Fish"
+  ],
+  "timings": {
+    "prepMinutes": 3,
+    "cookMinutes": 10,
+    "passiveMinutes": 0,
+    "totalMinutes": 13
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 1,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The base",
+      "items": [
+        {
+          "metricQty": 140,
+          "metricUnit": "g",
+          "usQty": 4.9,
+          "usUnit": "oz",
+          "item": "thick slices white or wholemeal bread",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "g",
+          "usQty": 0.53,
+          "usUnit": "oz",
+          "item": "salted butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "baked beans (half a tin)",
+          "prepNote": "or the quick stovetop breakfast beans",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "for the pan minute",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The cheese",
+      "items": [
+        {
+          "metricQty": 60,
+          "metricUnit": "g",
+          "usQty": 2.1,
+          "usUnit": "oz",
+          "item": "mature Cheddar",
+          "prepNote": "grated, grated, never sliced; sliced cheese insulates instead of blanketing",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "chives or a shake of Worcestershire sauce (optional",
+          "prepNote": "both traditional)",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Toast, butter, beans — the classic build",
+      "instruction": "Toast the bread deep gold, butter both slices hot, and run the beans through their 2-minute pan with the extra butter until the sauce clings. Mound the beans on the buttered toast, leaving a 1 cm buttered border visible.",
+      "sensoryCue": "the bean mound sits proud of the toast's edge with a visible crisp border, and the sauce is thick enough that no bean slides. The border is the crunch insurance; the blanket will not save a drowned slice."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "The cheese blanket, 2–3 minutes under the grill",
+      "instruction": "Scatter the grated Cheddar evenly over the beans — full coverage, some onto the border's inner edge where it fuses toast to topping. Grill 2–3 minutes until fully melted, glossy, and freckled with brown at the highest points.",
+      "timerMinutes": 3,
+      "sensoryCue": "the cheese has melted into one continuous, glossy blanket with golden-brown freckles at its peaks, and a fork lifted through it draws strings. Pale-and-solid means 30 more seconds; split-and-greasy means 30 too many. The window is small and worth watching in person."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Finish and eat from the plate",
+      "instruction": "Pepper over, chives or a shake of Worcestershire if using, and serve immediately — the strings and the crisp border both decline by the minute. A fork, a plate, no ceremony.",
+      "sensoryCue": "the eating test: crisp buttered edge, then bean, then molten cheese, in one forkful — and the fork's lift leaves strings that require a small, dignified twirl."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Cheese solid and pale",
+      "rootCause": "Under-grilled, or slices instead of grate",
+      "immediateFix": "Fine grate, the full 2–3 minutes"
+    },
+    {
+      "symptom": "Cheese split into grease",
+      "rootCause": "Over-grilled or ultra-mild cheese",
+      "immediateFix": "Pull at first melt; mature Cheddar holds its emulsion best"
+    },
+    {
+      "symptom": "Toast sodden underneath",
+      "rootCause": "Beans too thin or border too narrow",
+      "immediateFix": "The pan minute; the 1 cm crisp border"
+    },
+    {
+      "symptom": "Beans cooled by the grill time",
+      "rootCause": "Built before the toast was hot",
+      "immediateFix": "Build fast: hot toast, hot beans, straight under the grill"
+    }
+  ],
+  "chefTips": [
+    "mature Cheddar, grated fine, is the melting cheese that also tastes like Cheddar — mild cheeses melt better and taste of less, and the extra-strong blocks split. If your grill runs savage, pull the tray at the first full melt and let the residual heat freckle the peaks: the carryover works",
+    "Grate the cheese fine-to-medium — fine grate melts before the toast scorches; thick shreds stay solid on top while the toast waits.",
+    "Grill tray ready and rack at the top shelf, about 10 cm from the element. The whole finish is 2–3 minutes; the tray's position decides whether that is melty or burnt.",
+    "The beans' pan minute (the classic beans on toast master's rule) runs while the toast toasts."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "butcherSpecKey": "british-beans-and-brown-sauce",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/cheesy-beans-on-toast/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/cheesy-beans-on-toast/hero-16x9.webp",
+    "card4x3": "/images/recipes/cheesy-beans-on-toast/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/cheesy-beans-on-toast/card-4x3.webp",
+    "square1x1": "/images/recipes/cheesy-beans-on-toast/square-1x1.webp",
+    "ogCard": "/images/og/cheesy-beans-on-toast.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Cheesy Beans on Toast cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/cheesy-beans-on-toast/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

@@ -1,0 +1,220 @@
+{
+  "id": "031",
+  "slug": "foolproof-poached-eggs",
+  "status": "published",
+  "titleEn": "Foolproof Poached Eggs",
+  "titleRegional": "Poached Eggs",
+  "pronunciationEn": "[foolproof poached eggs (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full English home and caff breakfast cookery (England (Traditional Caff & Farmhouse)), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "Foolproof Poached Eggs (Full English, England (Traditional Caff & Farmhouse)) cooks in 6 minutes (2 min prep, 4 min cook) using dual UK metric and US imperial precision with UK FSA thermal checks.",
+  "headnote": "The poached egg that doesn't scatter: the vinegar-water method, the swirl-or-no-swirl debate settled, and the three-minute clock that delivers a set white and a liquid yolk — the eggs Benedict master's foundation and the full English's gentler egg component. The technique is one physical fact: the white sets at a lower temperature than it adheres, and a brief rolling boil's agitation breaks the white's adhesion before it sets — the vinegar's acid accelerating the set, the swirl's centrifugal force wrapping the white around the yolk. Grounded in the Full English breakfast canon (England (Traditional Caff & Farmhouse)), this formulation balances cast-iron heat control, clear dual UK metric and US imperial measurements, and practical expat pantry notes so home cooks anywhere deliver proper British caff texture without guesswork.",
+  "course": "eggs-and-dairy",
+  "legacyCategory": "eggs-&-vegetables",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Eggs",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 2,
+    "cookMinutes": 4,
+    "passiveMinutes": 0,
+    "totalMinutes": 6
+  },
+  "temperatures": [
+    {
+      "label": "Bare-Shimmer Poach Water",
+      "celsius": 85,
+      "fahrenheit": 185,
+      "note": "Tiny bubbles on pot floor only; zero rolling boil."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The eggs",
+      "items": [
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "large eggs, at room temperature, the freshest",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1000,
+          "metricUnit": "ml",
+          "usQty": 4.2,
+          "usUnit": "cups",
+          "item": "water",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "white wine vinegar (or any mild vinegar)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "for the water",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Stage 1",
+      "instruction": "The water's bare simmer. The water and vinegar in a wide pan brought to a bare simmer — around 85 °C (185 °F), the surface barely trembling with a few small bubbles at the edges, never a rolling boil. movement and the vinegar's scent rises — the water is at the poaching zone (a rolling boil's turbulence scatters the white before it sets).",
+      "sensoryCue": "the surface shows the gentlest"
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Stage 2",
+      "instruction": "The crack and the slip. Each egg cracked into a small cup, then slipped gently into the simmering water — the egg dropping into the water's top 2 cm, the white beginning to turn opaque at its edges within seconds. If running the swirl method: a spoon stirred around the pan's edge to create a gentle vortex before the egg goes in — the rotation wrapping the white around the yolk. thinnest edges within 15 seconds of the egg's entry — the vinegar's acid has accelerated the protein set, and the egg's shape is holding rather than scattering.",
+      "sensoryCue": "the white has begun to set at its"
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Stage 3",
+      "instruction": "The three-minute clock. The eggs poached at the barest simmer — 3 to 4 minutes for a set white and a liquid yolk — then lifted with a slotted spoon and drained briefly on a clean cloth or kitchen paper. (springing back at a fingertip's gentle press), the yolk still liquid within its white envelope (visible as a soft dome that trembles at the plate's tilt) — the poached egg's architecture at its perfect balance.",
+      "timerMinutes": 4,
+      "sensoryCue": "the white is fully set and opaque"
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Stage 4",
+      "instruction": "Serve immediately on buttered toast, an English muffin, or beside the full English's other components. it runs — the poached egg's signature, and the three-minute clock's proof.",
+      "sensoryCue": "the first forkful breaks the yolk and"
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Wispy white shreds clouding the water",
+      "rootCause": "Thin watery outer white was not drained before dropping.",
+      "immediateFix": "Crack each fresh egg into a fine-mesh sieve for 20 seconds so thin albumen drains off cleanly."
+    },
+    {
+      "symptom": "Eggs tearing apart on impact",
+      "rootCause": "Pot was at a vigorous rolling boil rather than an 85 °C bare shimmer.",
+      "immediateFix": "Lower flame until tiny bubbles cling to the pot floor with zero surface turbulence."
+    },
+    {
+      "symptom": "Watery pool soaking buttered toast",
+      "rootCause": "Poached egg transferred directly from water without resting.",
+      "immediateFix": "Blot the slotted spoon briefly on folded kitchen paper for 3 seconds before plating."
+    }
+  ],
+  "chefTips": [
+    "the swirl-or-no-swirl debate, settled diplomatically: the vortex method (the whirlpool stirred before the egg goes in) does wrap the white more tightly around the yolk, but it only works cleanly with very fresh eggs (whose whites hold together naturally) and one egg at a time. For two or m",
+    "The eggs at room temperature — cold eggs hit the water",
+    "and the temperature drop tightens the white unevenly.",
+    "The freshest eggs you can find: the older the egg, the"
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Egg Standard: British Lion Mark eggs are FSA-approved safe runny for all diners; non-Lion or unpasteurised US eggs should be cooked until whites and yolks are solid for vulnerable groups.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Fine-Sieve Strained Fresh Eggs",
+      "tempC": 20,
+      "tempF": 68,
+      "textureCue": "Draining watery outer white through a fine sieve eliminates wispy water tails.",
+      "imageAvif": "/images/process/foolproof-poached-eggs/stage-1.avif",
+      "imageWebp": "/images/process/foolproof-poached-eggs/stage-1.webp",
+      "alt": "Stage 1 fine-sieve straining fresh eggs for clean poaching"
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "85 °C Bare-Shimmer Water Drop",
+      "tempC": 85,
+      "tempF": 185,
+      "textureCue": "Tiny bubbles cling to pot base with zero rolling boil; zero vinegar needed.",
+      "imageAvif": "/images/process/foolproof-poached-eggs/stage-2.avif",
+      "imageWebp": "/images/process/foolproof-poached-eggs/stage-2.webp",
+      "alt": "Stage 2 gentle 85 C bare-shimmer egg poaching stage"
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Tight Oval White & Warm Runny Core",
+      "tempC": 65,
+      "tempF": 149,
+      "textureCue": "3 min lift on slotted spoon; dry brief second on paper before buttered muffin.",
+      "imageAvif": "/images/process/foolproof-poached-eggs/stage-3.avif",
+      "imageWebp": "/images/process/foolproof-poached-eggs/stage-3.webp",
+      "alt": "Stage 3 finished neat poached eggs on toast"
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/foolproof-poached-eggs/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/foolproof-poached-eggs/hero-16x9.webp",
+    "card4x3": "/images/recipes/foolproof-poached-eggs/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/foolproof-poached-eggs/card-4x3.webp",
+    "square1x1": "/images/recipes/foolproof-poached-eggs/square-1x1.webp",
+    "ogCard": "/images/og/foolproof-poached-eggs.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Foolproof Poached Eggs cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/foolproof-poached-eggs/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

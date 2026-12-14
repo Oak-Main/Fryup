@@ -1,0 +1,214 @@
+{
+  "id": "018",
+  "slug": "butter-basted-fried-eggs",
+  "status": "published",
+  "titleEn": "Butter-Basted Fried Eggs",
+  "titleRegional": "Basted Fried Eggs",
+  "pronunciationEn": "[butter-basted fried eggs (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full English home and caff breakfast cookery (England (Traditional Caff & Farmhouse)), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "Butter-Basted Fried Eggs (Full English, England (Traditional Caff & Farmhouse)) cooks in 4 minutes (1 min prep, 3 min cook) using dual UK metric and US imperial precision with UK FSA thermal checks.",
+  "headnote": "The café's fried egg at its most controlled: eggs cracked into foaming butter and basted with the hot butter's spoonfuls — the whites setting evenly and the edges crisping gently rather than aggressively. Where the full English master's eggs fry in bacon fat (the fat economy's dividend), this master writes the butter-based version: the standalone breakfast egg, the component for the plate without the full English's meat, and the technique that gives the cook the most control over the white's set and the yolk's run. Grounded in the Full English breakfast canon (England (Traditional Caff & Farmhouse)), this formulation balances cast-iron heat control, clear dual UK metric and US imperial measurements, and practical expat pantry notes so home cooks anywhere deliver proper British caff texture without guesswork.",
+  "course": "eggs-and-dairy",
+  "legacyCategory": "eggs-&-vegetables",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Eggs",
+    "Milk"
+  ],
+  "timings": {
+    "prepMinutes": 1,
+    "cookMinutes": 3,
+    "passiveMinutes": 0,
+    "totalMinutes": 4
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The eggs",
+      "items": [
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "large eggs, at room temperature",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "fresh chives",
+          "prepNote": "chopped (optional garnish)",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Stage 1",
+      "instruction": "The butter's foam. The butter in a nonstick pan over medium heat until it foams and the foam begins to subside — around 30 seconds. bubbles have begun to shrink — the pan is at the butter's ideal egg temperature (not the smoke point, which burns the butter's solids).",
+      "sensoryCue": "the butter has foamed and the foam's"
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Stage 2",
+      "instruction": "The eggs and the baste. The eggs gently tipped into the foaming butter, the heat dropped to medium-low, and the basting beginning: a spoon used to scoop the hot butter from the pan's edges and pour it over the egg whites' surfaces — repeatedly, for 2–3 minutes, until the whites are fully set and the edges have crisped in the butter's pool. (the basting cooks their tops without flipping), the edges are golden-crisp where they met the pan, and the yolks remain liquid under their barely-filmed surfaces — the basted egg's signature is the white's even set without the flip's risk.",
+      "timerMinutes": 3,
+      "sensoryCue": "the whites are opaque and just-set"
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Stage 3",
+      "instruction": "Serve immediately, salted, on buttered toast or beside the full English's other components. butter-crisp edge, then the yolk's run — the café's egg, complete in three minutes.",
+      "sensoryCue": "the first forkful runs the white's"
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Runny transparent albumen around the yolk",
+      "rootCause": "Butter was not spooned steadily across the thick inner egg white.",
+      "immediateFix": "Tilt the skillet slightly and spoon foaming butter over the inner white for 25–30 seconds."
+    },
+    {
+      "symptom": "Bitter dark burnt butter taste",
+      "rootCause": "Burner ran too hot, scorching milk solids before the white set.",
+      "immediateFix": "Hold heat strictly medium-low (130–135 °C) or mix 5 ml neutral oil with the butter."
+    },
+    {
+      "symptom": "Egg stuck fast to the skillet",
+      "rootCause": "Butter had not melted completely across the base before cracking.",
+      "immediateFix": "Wait for gentle foaming butter to coat the iron cleanly before sliding eggs from a ramekin."
+    }
+  ],
+  "chefTips": [
+    "the basting method's advantage over the flip: the yolk never meets the pan, which means it stays liquid and pristine (the flip risks a broken yolk or an over-set bottom). The spoon's repeated pour over the whites does the flip's work from above — the hot butter cooking the white's surface ",
+    "The pan at medium heat before the butter goes in —",
+    "the butter should foam on contact, not slowly melt (the",
+    "foam is the temperature's confirmation)."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Egg Standard: British Lion Mark eggs are FSA-approved safe runny for all diners; non-Lion or unpasteurised US eggs should be cooked until whites and yolks are solid for vulnerable groups.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Foaming Salted Butter Cushion",
+      "tempC": 135,
+      "tempF": 275,
+      "textureCue": "Unsalted butter foams gently over medium-low heat without browning dark.",
+      "imageAvif": "/images/process/butter-basted-fried-eggs/stage-1.avif",
+      "imageWebp": "/images/process/butter-basted-fried-eggs/stage-1.webp",
+      "alt": "Stage 1 foaming butter pan prep for butter-basted eggs"
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Tilted-Pan Continuous Spoon Baste",
+      "tempC": 130,
+      "tempF": 266,
+      "textureCue": "Pan tilted gently; warm butter spooned continuously over raw albumen rim.",
+      "imageAvif": "/images/process/butter-basted-fried-eggs/stage-2.avif",
+      "imageWebp": "/images/process/butter-basted-fried-eggs/stage-2.webp",
+      "alt": "Stage 2 continuous butter basting over fried egg white"
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Tender Satin White & Glossy Yolk",
+      "tempC": 65,
+      "tempF": 149,
+      "textureCue": "Spotless ivory tender white with zero burnt underside and rich runny yolk.",
+      "imageAvif": "/images/process/butter-basted-fried-eggs/stage-3.avif",
+      "imageWebp": "/images/process/butter-basted-fried-eggs/stage-3.webp",
+      "alt": "Stage 3 finished butter-basted fried eggs"
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/butter-basted-fried-eggs/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/butter-basted-fried-eggs/hero-16x9.webp",
+    "card4x3": "/images/recipes/butter-basted-fried-eggs/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/butter-basted-fried-eggs/card-4x3.webp",
+    "square1x1": "/images/recipes/butter-basted-fried-eggs/square-1x1.webp",
+    "ogCard": "/images/og/butter-basted-fried-eggs.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Butter-Basted Fried Eggs cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/butter-basted-fried-eggs/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

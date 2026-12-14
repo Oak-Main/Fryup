@@ -1,0 +1,381 @@
+{
+  "id": "006",
+  "slug": "big-batch-full-english-for-six",
+  "status": "published",
+  "titleEn": "Big-Batch Full English for Six",
+  "titleRegional": "Big Batch Fry-Up",
+  "pronunciationEn": "[big-batch full english for six (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full English home and caff breakfast cookery (England (Traditional Caff & Farmhouse)), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The full English scaled to the table it was invented for: six people, one kitchen, one cook, and everything landing hot at the same moment.  This is the oven-tray architecture running at full extension — two staggered roasting trays for the volume, one pan for the eggs in shifts, and a timing map that counts backwards from the moment six plates land together.",
+  "headnote": "The full English scaled to the table it was invented for: six people, one kitchen, one cook, and everything landing hot at the same moment. This is the oven-tray architecture running at full extension — two staggered roasting trays for the volume, one pan for the eggs in shifts, and a timing map that counts backwards from the moment six plates land together. Cook it once and every brunch, birthday morning and Boxing Day hangover is solved. The doctrine of the big batch is delegation by zone: the oven takes everything that benefits from even heat (sausages, bacon, pudding, tomatoes, mushrooms, potatoes), the hob takes only what needs a pan (eggs, beans, fried bread), and the cook's job shifts from cooking to conducting. The failure mode of big breakfasts is serialization — six plates of progressively colder food.",
+  "course": "complete-regional-plates-and-brews",
+  "legacyCategory": "full-plates",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 25,
+    "cookMinutes": 55,
+    "passiveMinutes": 0,
+    "totalMinutes": 80
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 6,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The meats",
+      "items": [
+        {
+          "metricQty": 960,
+          "metricUnit": "g",
+          "usQty": 33.9,
+          "usUnit": "oz",
+          "item": "pork sausages, pricked once each",
+          "prepNote": "12 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 600,
+          "metricUnit": "g",
+          "usQty": 21.2,
+          "usUnit": "oz",
+          "item": "rashers smoked back bacon",
+          "prepNote": "12 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 600,
+          "metricUnit": "g",
+          "usQty": 21.2,
+          "usUnit": "oz",
+          "item": "thick slices black pudding",
+          "prepNote": "12 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The tray vegetables and potato",
+      "items": [
+        {
+          "metricQty": 750,
+          "metricUnit": "g",
+          "usQty": 26.5,
+          "usUnit": "oz",
+          "item": "medium vine tomatoes, halved through the equator",
+          "prepNote": "6 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 450,
+          "metricUnit": "g",
+          "usQty": 15.9,
+          "usUnit": "oz",
+          "item": "chestnut mushrooms",
+          "prepNote": "halved if large",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 450,
+          "metricUnit": "g",
+          "usQty": 15.9,
+          "usUnit": "oz",
+          "item": "red onions, cut into wedges",
+          "prepNote": "3 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1000,
+          "metricUnit": "g",
+          "usQty": 2.2,
+          "usUnit": "lb",
+          "item": "potatoes",
+          "prepNote": "par-boiled 8 minutes, cooled, cut into wedges",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The pan components",
+      "items": [
+        {
+          "metricQty": 660,
+          "metricUnit": "g",
+          "usQty": 23.3,
+          "usUnit": "oz",
+          "item": "large eggs",
+          "prepNote": "12 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 60,
+          "metricUnit": "g",
+          "usQty": 2.1,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "plus more for the eggs in shifts",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 600,
+          "metricUnit": "g",
+          "usQty": 21.2,
+          "usUnit": "oz",
+          "item": "slices thick white bread, for fried bread",
+          "prepNote": "12 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 600,
+          "metricUnit": "g",
+          "usQty": 21.2,
+          "usUnit": "oz",
+          "item": "baked beans (1½ tins) or the homemade British-style baked beans",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Seasoning and fat",
+      "items": [
+        {
+          "metricQty": 45,
+          "metricUnit": "ml",
+          "usQty": 3,
+          "usUnit": "tbsp",
+          "item": "olive oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "(4 g) brown sugar",
+          "prepNote": "for the tomatoes",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 0.35,
+          "usUnit": "oz",
+          "item": "fresh thyme leaves",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "mushroom ketchup",
+          "prepNote": "for the beans (optional)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Brown breakfast sauce and tomato ketchup, to serve",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Tray 1 — potatoes and onions, 25 minutes alone",
+      "instruction": "Preheat the oven and the empty trays. Toss the potato and onion wedges with half the oil, half the salt and pepper, and half the thyme on the hot tray 1. Roast 25 minutes, turning once at 15. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "timerMinutes": 25,
+      "sensoryCue": "the wedges are deeply golden on their cut faces with crisp edges and fluffy centres, the onions charred at their tips and soft within, the tray carrying a film of golden fond — the base layer of the whole breakfast."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Tray 2 — everything else, plus 20 minutes",
+      "instruction": "As tray 1 passes 25 minutes, load tray 2: sausages at one end, bacon laid flat in the middle, black pudding and mushrooms tossed in the remaining oil at the other end, tomato halves cut-face up with the sugar, salt, and a drop of oil in the corner. Return both trays to the oven, tray 2 above tray 1, and roast 20 minutes more, turning the sausages and mushrooms once at 10. The sausages are done at 71 °C (160 °F) in the centre.",
+      "timerMinutes": 25,
+      "sensoryCue": "the sausages are browned all over with taut skins and clear juices; the bacon lies flat, its fat glassy amber; the pudding is crusted and holding; the mushrooms are browned and glossed; the tomatoes have slumped jammy. Everything on both trays is within five minutes of done — which is to say, exactly on schedule."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "The beans and the fried bread — the hob's long shift, 15 minutes",
+      "instruction": "While tray 2 cooks, warm the beans in a large pan with the mushroom ketchup at the barest simmer — 15 minutes thickens them to café consistency. In a second pan, fry the bread in batches in the butter, 90 seconds a side, holding the finished slices in the low oven on the warm plates' shelf.",
+      "timerMinutes": 15,
+      "sensoryCue": "the beans mound slowly on a spoon, darkened and savoury; the fried bread is golden and still bread-soft inside, all 12 slices warm in the holding oven."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "The eggs — three shifts, 10 minutes, as the trays come out",
+      "instruction": "Pull both trays. Put the egg pan(s) over medium heat with a generous knob of butter. Fry 4 eggs at a time, basting to the butter-basted master's spec — 2–3 minutes per shift — sliding each shift onto the warm plates as it finishes. The trays' components hold their heat on their hot metal while the eggs run.",
+      "timerMinutes": 3,
+      "sensoryCue": "every egg across all 12: whites fully set, yolks liquid, edges laced gold. The shift rhythm is unbroken — the second shift's butter goes in as the first shift's plates leave the hob."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "The landing — six plates, one moment",
+      "instruction": "Plates from the holding oven, each assembled in the café's order: beans contained to one side, egg at the crown, bacon and sausage flanking, pudding, mushroom, and a potato wedge or two at the sides, tomato and onion filling, fried bread propped. The trays go to the table on boards for seconds.",
+      "sensoryCue": "the table test: six plates, every component at eating temperature simultaneously, the last plate's yolk as runny as the first's. The big batch's single measure of success — synchrony."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Trays steamed, nothing browned",
+      "rootCause": "Crowded trays or a cool oven",
+      "immediateFix": "Two genuinely large trays, preheated; 220 °C verified"
+    },
+    {
+      "symptom": "Last plates' eggs overcooked",
+      "rootCause": "Shifts too slow, pan too hot",
+      "immediateFix": "Medium heat, 3-minute shifts rehearsed; baste, never flip"
+    },
+    {
+      "symptom": "Bacon pale from the oven",
+      "rootCause": "Tray crowded or pulled unpulled",
+      "immediateFix": "5-minute early pull plus the egg-pan flash for shatter"
+    },
+    {
+      "symptom": "Potatoes raw-centred",
+      "rootCause": "Skipped the par-boil",
+      "immediateFix": "8 minutes boiling, cooled — non-negotiable at this volume"
+    }
+  ],
+  "chefTips": [
+    "the oven's bacon does not shatter like the pan's — it renders flat and goes glassy-crisp at the edges, which is the honest trade for feeding six. If full shatter matters to the table, pull the oven bacon 5 minutes early and flash it, in batches, 45 seconds a side in the egg pan between egg",
+    "basting is what makes the big batch's eggs possible: a flipped egg for twelve risks six broken yolks, but a basted egg never turns and never breaks, and the 3-minute shift keeps even the last plate's egg at running-yolk temperature. This is why every high-volume kitchen on earth bastes.",
+    "Two trays, two arrivals, one oven at 220 °C (fan 200 °C). Tray 1 (potatoes and onions) starts alone; tray 2 (meats, tomatoes, mushrooms) joins it 25 minutes later. Both must be large — a crowded tray steams everything at exactly the moment you cannot afford it.",
+    "The eggs' three-shift plan: four eggs at a time in a 28 cm pan, three rounds of 3 minutes — 10 minutes total including re-buttering. Or, the calmer route: two non-stick pans run side by side, four shifts of two pans each. Decide before you start; the egg stage is not the moment f"
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "butcherSpecKey": "cumberland-lincolnshire-sausages",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/big-batch-full-english-for-six/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/big-batch-full-english-for-six/hero-16x9.webp",
+    "card4x3": "/images/recipes/big-batch-full-english-for-six/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/big-batch-full-english-for-six/card-4x3.webp",
+    "square1x1": "/images/recipes/big-batch-full-english-for-six/square-1x1.webp",
+    "ogCard": "/images/og/big-batch-full-english-for-six.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Big-Batch Full English for Six cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/big-batch-full-english-for-six/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

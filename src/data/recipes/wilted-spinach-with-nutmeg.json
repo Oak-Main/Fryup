@@ -1,0 +1,205 @@
+{
+  "id": "084",
+  "slug": "wilted-spinach-with-nutmeg",
+  "status": "published",
+  "titleEn": "Wilted Spinach with Nutmeg",
+  "titleRegional": "Wilted Spinach",
+  "pronunciationEn": "[wilted spinach with nutmeg (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full Welsh home and caff breakfast cookery (South Wales & Coastal Caffs), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The full English's green note, done the classic way: spinach wilted fast in butter, seasoned with salt, pepper, and — the quiet signature — a grating of whole nutmeg, which has partnered spinach in the British kitchen for four centuries.  On the plate it takes the vegetable slot with a lighter hand than the mushrooms: silky, buttery, faintly sweet-spiced, and gone in three forkfuls, which is exactly what a green should be beside a plate of browned, salted, fried things.",
+  "headnote": "The full English's green note, done the classic way: spinach wilted fast in butter, seasoned with salt, pepper, and — the quiet signature — a grating of whole nutmeg, which has partnered spinach in the British kitchen for four centuries. On the plate it takes the vegetable slot with a lighter hand than the mushrooms: silky, buttery, faintly sweet-spiced, and gone in three forkfuls, which is exactly what a green should be beside a plate of browned, salted, fried things. The technique is speed and drainage. Spinach is 90% water and collapses in under three minutes; the only failure is serving it as a green swamp. The pan must be hot, the wilt brief, and the water pressed out before the plate.",
+  "course": "beans-tomatoes-mushrooms-and-sauces",
+  "legacyCategory": "eggs-&-vegetables",
+  "region": "full-welsh",
+  "countyOrigin": "South Wales & Coastal Caffs",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Milk"
+  ],
+  "timings": {
+    "prepMinutes": 3,
+    "cookMinutes": 4,
+    "passiveMinutes": 0,
+    "totalMinutes": 7
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The spinach",
+      "items": [
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 8.8,
+          "usUnit": "oz",
+          "item": "baby spinach (or 300 g grown spinach",
+          "prepNote": "thick stems stripped)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 20,
+          "metricUnit": "g",
+          "usQty": 0.71,
+          "usUnit": "oz",
+          "item": "unsalted butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "freshly cracked black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The finish",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "¼ whole nutmeg, grated fine (about 0.5 g) — or 1 g ground nutmeg in a pinch, though the whole-grated is brighter",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "cold, to finish (optional)",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Hot pan, butter foaming, spinach in — 3 minutes",
+      "instruction": "Melt the butter in a wide pan over medium-high heat until it foams. Add the spinach in handfuls if the pan looks crowded — the first handful collapses in 20 seconds and makes room for the next. Toss or stir constantly; this is a fast, hot wilt, not a braise.",
+      "sensoryCue": "at 2–3 minutes the spinach is uniformly collapsed and glossy-dark, still bright green at the thickest stems, with no standing water beyond a few spoonfuls at the pan's edge. Grey-green and sludgy means overcooked; pale and raw-stemmed means 30 more seconds."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Drain, season, nutmeg",
+      "instruction": "Tip the spinach into a sieve held over the sink and press gently with the spoon's back — two presses, not a wringing — to drive out the free water. Return to the pan off the heat, season with salt and pepper, and grate the nutmeg straight over. Toss once, add the cold finish butter if using, and serve immediately.",
+      "sensoryCue": "the spinach sits in a glossy, buttery clump — not a puddle — and the first taste is butter-salt, then the nutmeg's warm sweetness arriving after. The nutmeg should be a note, not a fragrance event: a quarter of a nut is generous, half a nut is a mistake."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Land beside the plate's centre of gravity",
+      "instruction": "A small neat mound between the eggs and the sausage — close enough that the yolk can be dragged through it, far enough that it keeps its own silkiness dry.",
+      "sensoryCue": "the eating test: yolk and spinach in one forkful, the nutmeg under the richness, the plate's heaviness answered by a green that costs the plate nothing in virtue."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Green swamp on the plate",
+      "rootCause": "No drain, or overcooked to grey",
+      "immediateFix": "The sieve-and-press; hot-fast wilt, 3 minutes maximum"
+    },
+    {
+      "symptom": "Gritty texture",
+      "rootCause": "Unwashed grown spinach",
+      "immediateFix": "The cold-water wash and spin, always, for field spinach"
+    },
+    {
+      "symptom": "Nutmeg overpowers",
+      "rootCause": "Half a nut, or stale pre-ground overcompensated",
+      "immediateFix": "The quarter-nut rule; fresh grated, fine"
+    },
+    {
+      "symptom": "Spinach turned grey-green",
+      "rootCause": "Heat too low, wilt too long",
+      "immediateFix": "Medium-high, constant tossing, pull at the bright-dark stage"
+    }
+  ],
+  "chefTips": [
+    "the nutmeg-spinach partnership is chemistry as much as tradition: nutmeg's warm, woody aromatics round out spinach's green bitterness and its iron-mineral edge, the way nutmeg rounds an Alfredo or a béchamel. The British kitchen has paired them since the herb gardens of the Tudor house, an",
+    "Baby spinach needs no stemming and only a rinse; grown spinach wants its thick stems stripped and a thorough wash in cold water, then a spin or pat dry — it holds field grit that ruins the dish's silkiness.",
+    "Wet-washed spinach can go into the pan damp — a spoonful of clinging water helps the wilt — but dripping-wet spinach steams the butter. Shake the colander like you mean it.",
+    "Grate the nutmeg now — a microplane or the fine side of a box grater over the pan, last thing. Pre-ground nutmeg fades to dust in the jar; the freshly grated smells like a different spice."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "butcherSpecKey": "welsh-laverbread-and-cockles",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/wilted-spinach-with-nutmeg/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/wilted-spinach-with-nutmeg/hero-16x9.webp",
+    "card4x3": "/images/recipes/wilted-spinach-with-nutmeg/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/wilted-spinach-with-nutmeg/card-4x3.webp",
+    "square1x1": "/images/recipes/wilted-spinach-with-nutmeg/square-1x1.webp",
+    "ogCard": "/images/og/wilted-spinach-with-nutmeg.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Wilted Spinach with Nutmeg cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/wilted-spinach-with-nutmeg/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

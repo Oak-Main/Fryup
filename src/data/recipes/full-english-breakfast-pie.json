@@ -1,0 +1,351 @@
+{
+  "id": "037",
+  "slug": "full-english-breakfast-pie",
+  "status": "published",
+  "titleEn": "Full English Breakfast Pie",
+  "titleRegional": "Breakfast Pie",
+  "pronunciationEn": "[full english breakfast pie (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full English home and caff breakfast cookery (England (Traditional Caff & Farmhouse)), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The full English baked into a pie: a buttery shortcrust case loaded with a bacon, sausage, and black pudding filling bound in a savory egg custard, baked until the filling sets and the pastry turns deep gold.  Somewhere between a quiche and a pork pie in spirit, it is the dish that turns breakfast into a picnic, a brunch into a centrepiece, and last night's fry-up philosophy into a cold slab you can eat with your hands at a football match.",
+  "headnote": "The full English baked into a pie: a buttery shortcrust case loaded with a bacon, sausage, and black pudding filling bound in a savory egg custard, baked until the filling sets and the pastry turns deep gold. Somewhere between a quiche and a pork pie in spirit, it is the dish that turns breakfast into a picnic, a brunch into a centrepiece, and last night's fry-up philosophy into a cold slab you can eat with your hands at a football match. The technique is custard-pie discipline: the case is blind-baked to withstand a wet filling, the components are pre-cooked and cooled (raw sausage in a custard releases its water and floods the set), and the custard itself is built on the double-cream-and-egg ratio that sets to a tender slice rather than a rubbery one.",
+  "course": "griddle-breads-farls-and-scones",
+  "legacyCategory": "modern-fry-ups",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Traditional British"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 30,
+    "cookMinutes": 50,
+    "passiveMinutes": 0,
+    "totalMinutes": 80
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Oven / Fan Setting",
+      "celsius": 200,
+      "fanCelsius": 180,
+      "fahrenheit": 400,
+      "note": "Gas Mark 6 · preheat heavy baking trays thoroughly."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The pastry",
+      "items": [
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "plain flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "cold butter",
+          "prepNote": "cubed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 55,
+          "metricUnit": "g",
+          "usQty": 1.9,
+          "usUnit": "oz",
+          "item": "large egg, beaten",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "A splash of ice water (about 15 ml), only if needed",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    },
+    {
+      "group": "The filling",
+      "items": [
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "rashers back bacon, chopped",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 240,
+          "metricUnit": "g",
+          "usQty": 8.5,
+          "usUnit": "oz",
+          "item": "pork sausages, skins removed, meat crumbled",
+          "prepNote": "3 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "black pudding",
+          "prepNote": "diced small",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "chestnut mushrooms",
+          "prepNote": "sliced and browned",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "spring onions, sliced, or ½ small onion, sweated",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 40,
+          "metricUnit": "g",
+          "usQty": 1.4,
+          "usUnit": "oz",
+          "item": "mature Cheddar",
+          "prepNote": "grated",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The custard",
+      "items": [
+        {
+          "metricQty": 220,
+          "metricUnit": "g",
+          "usQty": 7.8,
+          "usUnit": "oz",
+          "item": "large eggs",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "ml",
+          "usQty": 0.85,
+          "usUnit": "cup",
+          "item": "double cream",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "ml",
+          "usQty": 0.42,
+          "usUnit": "cup",
+          "item": "whole milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "g",
+          "usQty": 0.11,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 0.5,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "ground nutmeg",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Make and rest the pastry",
+      "instruction": "Rub the butter into the flour and salt to breadcrumbs, mix in the egg to a dough — adding the ice water only if it refuses to come together — wrap, and chill 30 minutes. Roll to a 3 mm circle and line a 23 cm loose-bottomed tin, trimming the overhang. Chill again 15 minutes, then blind-bake as planned. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "timerMinutes": 30,
+      "sensoryCue": "the blind-baked shell is evenly pale-gold with a dry, sandy base — no grey doughy patches, no bubbles. It should smell baked, not raw."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Cook the filling components",
+      "instruction": "In a frying pan over medium heat: brown the crumbled sausagemeat 6–7 minutes to cooked-through and crumbly; add the bacon for the last 4 minutes; the black pudding for the final 2; the mushrooms alongside until browned and dry. Tip everything to a bowl, cool 10 minutes, and fold in the spring onions and Cheddar. The sausagemeat is done at 71 °C (160 °F).",
+      "timerMinutes": 7,
+      "sensoryCue": "every component cooked and cooling, the mushrooms dry (no weeping juice in the bowl's bottom), the mixture warm-not-hot."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Build the custard",
+      "instruction": "Whisk the eggs, cream, milk, salt, pepper, and nutmeg until completely homogenous — 30 seconds of vigorous whisking.",
+      "sensoryCue": "the custard is one even pale-yellow liquid with no streaks of white or yolk; a spoon dipped and lifted runs smooth."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Fill and bake — 35–40 minutes at 180 °C",
+      "instruction": "Scatter the filling evenly into the shell, pour the custard over (stop 5 mm short of the rim — it rises), and bake 35–40 minutes until the custard is set at the edges with a whisper of a wobble at the very centre, and the top is gold with freckles where the Cheddar caught.",
+      "timerMinutes": 40,
+      "sensoryCue": "the pie's centre wobbles as one when the tin is nudged — set, not sloshy, with the faintest tremor that carryover will finish. A knife inserted 3 cm from centre comes out clean-ish; wet batter means more time, and the foil shield goes on if the pastry's rim darkens early."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "Rest 20 minutes, then slice",
+      "instruction": "The rest finishes the centre and sets the slice. Serve warm or at room temperature — the pie's party trick is that room temperature is its best temperature.",
+      "sensoryCue": "the cut slice holds as a clean wedge — pastry, custard, components in cross-section — and the eating is the full English in a new key: bacon and sausage and pudding suspended in a soft, savoury custard, the pastry's butter under everything."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Soggy base",
+      "rootCause": "Case not blind-baked, or wet components",
+      "immediateFix": "The full blind-bake; mushrooms and sausage cooked dry"
+    },
+    {
+      "symptom": "Custard wept a ring",
+      "rootCause": "Overbaked past the wobble",
+      "immediateFix": "Pull earlier; the carryover is real"
+    },
+    {
+      "symptom": "Filling floated in the custard",
+      "rootCause": "Components still hot when poured",
+      "immediateFix": "The 10-minute cool, always"
+    },
+    {
+      "symptom": "Pastry rim burnt",
+      "rootCause": "Oven fierce at the top",
+      "immediateFix": "A foil ring over the rim from minute 25"
+    }
+  ],
+  "chefTips": [
+    "the wobble is the whole game: custard's carryover continues cooking the centre for ten minutes after the oven, and the pie pulled at perfect-wobble slices at perfect-set — while the pie pulled at already-firm slices at overcooked, with the weeping ring where water separates from over-set e",
+    "the pastry's egg-vs-water choice is worth stating plainly: this recipe binds with a whole egg, which makes a dough that is sturdier and roll-out easier than the water-only classic — a deliberate engineering choice for a wet custard filling that a delicate pastry would soak through. The tra",
+    "Blind-bake the case: the custard is wet and an unbaked base goes soggy in minutes. 20 minutes at 200 °C with baking paper and baking beans, then 5 minutes more naked, until the base is sandy-dry and just golden. This single step is the pie's structural insurance.",
+    "Cook and cool every filling component. Crumbled sausage browned through, bacon cooked to just-done (it bakes further), mushrooms browned dry, black pudding lightly seared — all cooled 10 minutes before the custard meets them. Hot components scramble the custard on contact and wee"
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "butcherSpecKey": "cumberland-lincolnshire-sausages",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/full-english-breakfast-pie/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/full-english-breakfast-pie/hero-16x9.webp",
+    "card4x3": "/images/recipes/full-english-breakfast-pie/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/full-english-breakfast-pie/card-4x3.webp",
+    "square1x1": "/images/recipes/full-english-breakfast-pie/square-1x1.webp",
+    "ogCard": "/images/og/full-english-breakfast-pie.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Full English Breakfast Pie cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/full-english-breakfast-pie/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

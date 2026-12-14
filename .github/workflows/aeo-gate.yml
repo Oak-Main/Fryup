@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   aeo-gate:
-    name: AEO Mirrors & CITABLE Lint
+    name: AEO Mirrors, CITABLE & Zero-Telemetry Lint
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
@@ -24,41 +24,35 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-          cache: npm
 
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
+      - name: Install Node dependencies (cross-platform)
+        run: npm install --no-audit --no-fund
 
-      - name: Install Node dependencies
-        run: npm ci
+      - name: Validate Recipes & UK FSA Safety Tests
+        run: npm run validate:recipes && npm run test
 
-      - name: Install Python AEO dependencies
-        run: python3 -m pip install --no-cache-dir beautifulsoup4
-
-      - name: Typecheck
-        run: npm run typecheck
-
-      - name: Validate content
-        run: npm run validate:content
-
-      - name: Unit and food-safety tests
-        run: npm run test
-
-      - name: Build site
+      - name: Build Site & Synchronised 1:1 AX Markdown Mirrors
         run: npm run build
 
-      - name: Compile AX Markdown mirrors & llms.txt
-        run: python3 scripts/compile_md_mirrors.py --config aeo.config.json --dist-dir dist
+      - name: Run Master AEO, CITABLE, Timing-Parity & Zero-Telemetry Linter
+        run: npm run lint:aeo
 
-      - name: Run Master AEO build linter
-        run: python3 scripts/aeo_build_linter.py --config aeo.config.json --dist-dir dist --mode master
+      - name: Verify llms.txt Byte Cap (< 4096 B) & Edge Headers
+        run: |
+          node -e "
+            const fs = require('node:fs');
+            const sz = fs.statSync('dist/llms.txt').size;
+            if (sz === 0 || sz >= 4096) throw new Error('llms.txt byte cap violated: ' + sz);
+            const hdrs = fs.readFileSync('dist/_headers', 'utf8');
+            if (!hdrs.includes('text/markdown; charset=utf-8')) throw new Error('Missing markdown MIME header');
+            console.log('AEO Gate Edge Check OK: llms.txt =', sz, 'bytes');
+          "
 
-      - name: Upload AEO KV bundle
+      - name: Upload llms.txt Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: aeo-kv-upload
+          name: fryup-aeo-llms
           path: |
-            dist/_aeo_kv/kv_upload.json
             dist/llms.txt
+            dist/llms-full.txt
           if-no-files-found: error

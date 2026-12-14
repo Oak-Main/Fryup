@@ -1,0 +1,383 @@
+{
+  "id": "024",
+  "slug": "classic-full-english-breakfast",
+  "status": "published",
+  "titleEn": "Classic Full English Breakfast",
+  "titleRegional": "Classic Full English",
+  "pronunciationEn": "[classic full english breakfast (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full English home and caff breakfast cookery (England (Traditional Caff & Farmhouse)), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The Full English is not a recipe — it is a military operation disguised as breakfast.  Ten components, each with its own clock, all arriving on one plate at one moment: bacon, sausages, eggs, mushrooms, tomatoes, beans, black pudding, hash browns, toast, and tea.",
+  "headnote": "The Full English is not a recipe — it is a military operation disguised as breakfast. Ten components, each with its own clock, all arriving on one plate at one moment: bacon, sausages, eggs, mushrooms, tomatoes, beans, black pudding, hash browns, toast, and tea. The café cook who makes it look easy is running a reverse-clock timing map in their head, starting the sausages twenty-five minutes before service and adding each component at the exact minute that brings everything to doneness together. This master teaches that map — the Full English timing architecture essay at this site's foundation — and the result is the plate that fuels a nation's mornings and its hangovers with equal generosity.",
+  "course": "complete-regional-plates-and-brews",
+  "legacyCategory": "full-plates",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 20,
+    "cookMinutes": 25,
+    "passiveMinutes": 0,
+    "totalMinutes": 45
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The proteins",
+      "items": [
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "rashers back bacon",
+          "prepNote": "6 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 300,
+          "metricUnit": "g",
+          "usQty": 10.6,
+          "usUnit": "oz",
+          "item": "pork sausages",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "thick slices black pudding",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "large eggs",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The vegetables",
+      "items": [
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "button mushrooms",
+          "prepNote": "halved",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "medium tomatoes, halved",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14.1,
+          "usUnit": "oz",
+          "item": "baked beans (Heinz",
+          "prepNote": "the canon)",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The starch",
+      "items": [
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "hash browns",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "thick slices",
+          "usQty": 4,
+          "usUnit": "thick slices",
+          "item": "bread, for toast",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The everything else",
+      "items": [
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.8,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 0.14,
+          "usUnit": "oz",
+          "item": "fine sea salt; 2 g black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Builder's tea, brewed strong, to serve",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "T−25: the sausages",
+      "instruction": "The sausages into the oven (or a cold pan over the lowest heat — the cold-pan method renders the fat before the skin sets). Cooked 20–25 minutes, turned once, until deep golden and cooked through — internal 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes. the juices run clear at a prick, and the fat has rendered into the pan's floor — the sausages are the longest clock and they start everything.",
+      "timerMinutes": 25,
+      "sensoryCue": "the skins are taut and deep golden and evenly browned."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "T−20: the bacon",
+      "instruction": "The bacon into a cold pan over medium-low heat — the cold start renders the fat before the meat seizes, and the bacon cooks in its own fat without added oil. Cooked 10–12 minutes, turning once, until the fat is crisp and the meat is browned. five minutes and the rashers turn golden at their edges — the fat in the pan is now the cooking medium for everything that follows (the fat economy's foundation).",
+      "timerMinutes": 12,
+      "sensoryCue": "the fat renders visibly in the first"
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "T−15: the hash browns",
+      "instruction": "The hash browns into the oven beside the sausages (or into a separate pan with a spoon of the bacon's rendered fat) — 15 minutes, turned once, until deep golden and crisp at both faces. golden and rigid at a touch — they should resist a fork's press before yielding to it.",
+      "timerMinutes": 15,
+      "sensoryCue": "the hash browns' surfaces are deep"
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "T−12: the black pudding",
+      "instruction": "The black pudding slices into the bacon's rendered fat — 3–4 minutes a side, until the faces are crisped and the interior warmed through. center is warm to the touch — black pudding does not need to be cooked through (it is pre-cooked), only crisped and warmed.",
+      "timerMinutes": 4,
+      "sensoryCue": "the faces are dark-crisp and the"
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "T−10: the mushrooms",
+      "instruction": "The mushrooms, cut-side down and undisturbed, into the accumulated fat — 8–10 minutes total, turned once, until the cut faces are golden and the caps have released and reabsorbed their moisture. the caps are glossy — never stirred (which steams them grey), only turned once at the golden-face mark.",
+      "timerMinutes": 10,
+      "sensoryCue": "the cut faces carry a golden crust and"
+    },
+    {
+      "stepNumber": 6,
+      "phaseTitle": "T−8: the tomatoes",
+      "instruction": "The tomato halves, cut-side up, into the pan's remaining space (or under the grill) — 6–8 minutes, until the skins blister and the cut faces slump slightly. has softened without collapsing — the tomato should hold its shape at a fork's lift but yield at the bite.",
+      "timerMinutes": 8,
+      "sensoryCue": "the skins have wrinkled and the flesh"
+    },
+    {
+      "stepNumber": 7,
+      "phaseTitle": "T−5: the beans",
+      "instruction": "The beans into a small pot over the lowest heat, barely simmering — 5 minutes to warm through, with a pinch of black pepper stirred in. barely thickened — never boiled, which breaks the sauce's texture and leaves the beans dry.",
+      "timerMinutes": 5,
+      "sensoryCue": "the beans are hot and their sauce has"
+    },
+    {
+      "stepNumber": 8,
+      "phaseTitle": "T−3: the toast",
+      "instruction": "The bread into the toaster — 3 minutes to a deep golden, buttered immediately. butter melting into the crumb — the toast's job is to be the plate's foundation and its final sweep.",
+      "timerMinutes": 3,
+      "sensoryCue": "deep golden, buttered while hot, the"
+    },
+    {
+      "stepNumber": 9,
+      "phaseTitle": "T−2: the eggs",
+      "instruction": "The eggs cracked into the bacon fat's deepest pool — the pan still over medium heat — and cooked 90 seconds to 2 minutes, until the whites are fully set and the edges are crisped in the fat. lacy-crisp, the yolks still liquid — the eggs are the last component because their window is the narrowest, and the fat they fry in is the accumulated perfume of everything that came before.",
+      "timerMinutes": 2,
+      "sensoryCue": "the whites are opaque and the edges"
+    },
+    {
+      "stepNumber": 10,
+      "phaseTitle": "T−0: the assembly — thirty seconds",
+      "instruction": "Everything on the plate: the toast as foundation, the meats grouped (bacon, sausage, black pudding), the mushrooms and tomatoes beside, the beans in their corner, the eggs crowning. The tea poured. golds, reds, and whites, every component at its own perfect temperature, and the tea steaming beside — the Full English, complete, the timing map's proof.",
+      "sensoryCue": "the plate is a landscape of browns and evenly browned."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Sausages and bacon cold by the time eggs finish",
+      "rootCause": "Everything sat on cold plates while eggs cooked last.",
+      "immediateFix": "Pre-warm stoneware plates and rest finished sausages and black pudding in an 80 °C oven."
+    },
+    {
+      "symptom": "Watery tomato and mushroom juice flooding toast",
+      "rootCause": "Mushrooms were stirred early and tomatoes seared skin-side down first.",
+      "immediateFix": "Sear mushrooms undisturbed cut-side down 4 min and sear tomato halves cut-side down first."
+    },
+    {
+      "symptom": "Split burst sausage casings",
+      "rootCause": "Sausages hit a roaring hot pan or were pricked with a fork.",
+      "immediateFix": "Always start sausages in a cold pan over medium-low heat; verify 75 °C core with a single probe."
+    }
+  ],
+  "chefTips": [
+    "the cold-pan doctrine is the café's quiet secret: bacon added to a hot pan seizes before its fat renders, producing rubbery fat and dry meat. The cold pan gives the fat time to melt into the pan's floor, and the bacon then fries in its own medium — the same rendering logic the Chicharrón m",
+    "the mushrooms' undisturbed rule is the component's only technique: stirred mushrooms release their moisture continuously and steam to a grey, rubbery texture; undisturbed mushrooms sear their cut face golden, then release their moisture in one burst that they reabsorb as they rest — the sa",
+    "the eggs-in-bacon-fat is the Full English's signature flavour: the yolks land on the plate carrying the bacon's smoky perfume, and the crisp edges carry the mushrooms' and tomatoes' caramelised notes. A separate pan with fresh oil produces cleaner eggs and a lesser plate — the fat economy'",
+    "Read the timing map in the technique essay — the"
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "butcherSpecKey": "cumberland-lincolnshire-sausages",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Cold-Pan Sausage Start & Staging",
+      "tempC": 160,
+      "tempF": 320,
+      "textureCue": "Thick sausages start in cold cast iron; plates warm at 80 C before heat rises.",
+      "imageAvif": "/images/process/classic-full-english-breakfast/stage-1.avif",
+      "imageWebp": "/images/process/classic-full-english-breakfast/stage-1.webp",
+      "alt": "Stage 1 cold-pan sausage start schematic for Classic Full English Breakfast"
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Fat Economy & 75 °C Core Check",
+      "tempC": 75,
+      "tempF": 167,
+      "textureCue": "Sausages probe 75 C for 30s; rendered bacon dripping fries mushrooms and pudding.",
+      "imageAvif": "/images/process/classic-full-english-breakfast/stage-2.avif",
+      "imageWebp": "/images/process/classic-full-english-breakfast/stage-2.webp",
+      "alt": "Stage 2 thermal check and fat-economy rendering for Full English"
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "T-0 Hot Plate & Sausage Breakwater",
+      "tempC": 80,
+      "tempF": 176,
+      "textureCue": "Lacy fried eggs crown hot toast with sausages corralling glossy beans cleanly.",
+      "imageAvif": "/images/process/classic-full-english-breakfast/stage-3.avif",
+      "imageWebp": "/images/process/classic-full-english-breakfast/stage-3.webp",
+      "alt": "Stage 3 finished Classic Full English plated hot with runny eggs"
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "pan-fried-british-back-bacon",
+    "proper-pan-fried-black-pudding",
+    "builders-tea"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/classic-full-english-breakfast/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/classic-full-english-breakfast/hero-16x9.webp",
+    "card4x3": "/images/recipes/classic-full-english-breakfast/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/classic-full-english-breakfast/card-4x3.webp",
+    "square1x1": "/images/recipes/classic-full-english-breakfast/square-1x1.webp",
+    "ogCard": "/images/og/classic-full-english-breakfast.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "A sizzling traditional Full English Breakfast served on a dark rustic plate with sausages, bacon, fried egg, black pudding, baked beans, tomatoes, mushrooms, and fried bread.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/classic-full-english-breakfast/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

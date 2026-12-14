@@ -1,0 +1,324 @@
+{
+  "id": "046",
+  "slug": "higher-protein-full-english-breakfast",
+  "status": "published",
+  "titleEn": "Higher-Protein Full English Breakfast",
+  "titleRegional": "High-Protein Fry-Up",
+  "pronunciationEn": "[higher-protein full english breakfast (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Modern British Caff home and caff breakfast cookery (Modern British Kitchens), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "Higher-Protein Full English Breakfast (Modern British Caff, Modern British Kitchens) cooks in 35 minutes (10 min prep, 25 min cook) using dual UK metric and US imperial precision with UK FSA thermal checks.",
+  "headnote": "The full English re-weighted for the training table: same architecture, same browned-and-buttered character, with the protein components doubled and the starch-and-sugar slots quietly reassigned. A classic full English runs roughly 25–30 g of protein; this plate runs 50 g and upwards, without becoming a bodybuilder's joke — the eggs get an extra, the bacon doubles, the sausage stays, black pudding adds its iron and protein, and the beans go from garnish to a proper protein-bearing pool. The hash brown's slot goes to the crispy breakfast potato cubes at half portion, or disappears on the strictest day. The design principle is honest: the fry-up's pleasures are fat, salt, and crust, and this plate keeps all three while shifting the calorie share from toast-and-beans toward egg-and-meat.",
+  "course": "complete-regional-plates-and-brews",
+  "legacyCategory": "full-plates",
+  "region": "vegetarian-vegan-and-modern-caff",
+  "countyOrigin": "Modern British Kitchens",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Naturally Gluten-Free",
+    "Higher Protein"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "passiveMinutes": 0,
+    "totalMinutes": 35
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 1,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The protein core",
+      "items": [
+        {
+          "metricQty": 330,
+          "metricUnit": "g",
+          "usQty": 11.6,
+          "usUnit": "oz",
+          "item": "large eggs — 3 for the plate, 3 for a soft scramble stacked alongside",
+          "prepNote": "6 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 300,
+          "metricUnit": "g",
+          "usQty": 10.6,
+          "usUnit": "oz",
+          "item": "rashers back bacon — grilled or pan-crisped",
+          "prepNote": "6 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 160,
+          "metricUnit": "g",
+          "usQty": 5.6,
+          "usUnit": "oz",
+          "item": "good pork sausages",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "thick slices black pudding",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The re-weighted supports",
+      "items": [
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "quick stovetop breakfast beans (protein-bearing",
+          "prepNote": "sauce-clinging)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "crispy breakfast potato cubes (the half portion)",
+          "prepNote": "or none, on the strict day",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "large tomato, halved and grilled",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "chestnut mushrooms",
+          "prepNote": "halved",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To finish",
+      "items": [
+        {
+          "metricQty": 15,
+          "metricUnit": "g",
+          "usQty": 0.53,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 0.3,
+          "usUnit": "tbsp",
+          "item": "olive oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 0.35,
+          "usUnit": "oz",
+          "item": "chives",
+          "prepNote": "snipped",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "The tray stage — 15 minutes at 200 °C",
+      "instruction": "Tomato half and mushrooms roasted with the oil, salt, and pepper; the potato cubes run their par-boil-and-crisp sequence (or re-crisp from a batch) on the same tray. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "sensoryCue": "tomato slumped and jammy; mushrooms browned; cubes deep-gold and rattling-crisp on two faces minimum."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "The pan stage — sausages, bacon, pudding",
+      "instruction": "Sausages 12 minutes over medium-low to browned and clear-juiced; bacon added for the last 6, pressed flat to glassy fat; black pudding crusted for the final 4.",
+      "timerMinutes": 12,
+      "sensoryCue": "all three meats browned in sequence in the one pan, the fat economy running as ever, everything holding heat on the warm plate while the eggs stage begins."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "The fried eggs — 3, basted, 3 minutes",
+      "instruction": "Three eggs into the pan's fat, basted to set whites and liquid yolks, lace edges.",
+      "sensoryCue": "whites set, yolks running — three of them, crowning the plate in a row."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "The scramble — 4 minutes, parallel",
+      "instruction": "While the fried eggs run, beat the remaining 3 eggs (with the 2 extra whites if using) and scramble them in a second pan over medium heat with the butter, stirring constantly to small, soft-set curds — the café firm-soft, not the creamy run-off-heat version, so the two egg preparations read differently on the plate. Chives through at the end.",
+      "sensoryCue": "the scramble holds soft defined curds with no wetness pooling — distinct from the fried eggs' runny yolks, a second texture on the same plate."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "Assemble the re-weighted plate",
+      "instruction": "Fried eggs at the crown, scramble beside in its mound, bacon fanned, sausages and black pudding flanking, beans and potato cubes at the sides, tomato and mushrooms filling.",
+      "sensoryCue": "the plate is visibly heftier than the classic — two egg preparations, double bacon — and every component is hot together. The mug of builder's tea arrives because the plate asked."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Scramble rubbery",
+      "rootCause": "High heat or held too long",
+      "immediateFix": "Medium, constant stir, off-heat pull"
+    },
+    {
+      "symptom": "Plate cold by the second egg batch",
+      "rootCause": "No parallel staging",
+      "immediateFix": "Tray and pan run together; eggs last, always"
+    },
+    {
+      "symptom": "Felt like a food-shop macro sheet, not breakfast",
+      "rootCause": "Beans skipped or tomato skipped",
+      "immediateFix": "The supports are what make it a fry-up; keep the plate's identity"
+    },
+    {
+      "symptom": "Sausages undercooked inside",
+      "rootCause": "High heat, plump links",
+      "immediateFix": "Medium-low and patient, clear juices at a nick"
+    }
+  ],
+  "chefTips": [
+    "the sequence matters more here than on the classic plate, because this one has two pan-stages running (meats, then eggs) plus the scramble's second pan — the cook is conducting three things at once, and the meats must be *done and holding* before the eggs begin, not finishing alongside the",
+    "two egg preparations on one plate is the high-protein fry-up's signature move, and it works because they contrast: basted whites and running yolks against spoonable curds, one sauced by the yolk, one salted and chived. If the plate feels excessive on a rest day, the scramble is the compone",
+    "The egg maths is the plate's backbone: 3 fried eggs (18 g protein) + a 3-egg soft scramble folded with the extra whites (24 g) + 6 rashers of back bacon (30 g) + 2 sausages (14 g) + black pudding (10 g) + beans (8 g) crosses 100 g of protein before the potato counts. For the mode",
+    "The scramble runs alongside, not instead: the extra eggs cook as the creamy chive scrambled eggs' firmer café version — medium heat, curds set soft-dry — and land as a second mound beside the fried eggs. Two egg preparations on one plate is not excess; it is the plate's architect"
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "butcherSpecKey": "cumberland-lincolnshire-sausages",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/higher-protein-full-english-breakfast/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/higher-protein-full-english-breakfast/hero-16x9.webp",
+    "card4x3": "/images/recipes/higher-protein-full-english-breakfast/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/higher-protein-full-english-breakfast/card-4x3.webp",
+    "square1x1": "/images/recipes/higher-protein-full-english-breakfast/square-1x1.webp",
+    "ogCard": "/images/og/higher-protein-full-english-breakfast.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Higher-Protein Full English Breakfast cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/higher-protein-full-english-breakfast/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

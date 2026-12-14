@@ -1,0 +1,325 @@
+{
+  "id": "015",
+  "slug": "bubble-and-squeak",
+  "status": "published",
+  "titleEn": "Bubble and Squeak",
+  "titleRegional": "Bubble and Squeak",
+  "pronunciationEn": "[BUB-ul und skweek]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Named in 18th-century London kitchens for the audible hiss and pop of cold roast cabbage and mash frying crisp in dripping (West Country & London).",
+  "spoSummary": "The great Monday-morning dish of the English kitchen: yesterday's potatoes and cabbage, pressed into a cake and fried in fat until a deep golden crust forms on both faces.  The name is onomatopoeia, claimed with total confidence by every old source — the cabbage \"bubbles\" and the pan \"squeaks\" as the cake fries.",
+  "headnote": "The great Monday-morning dish of the English kitchen: yesterday's potatoes and cabbage, pressed into a cake and fried in fat until a deep golden crust forms on both faces. The name is onomatopoeia, claimed with total confidence by every old source — the cabbage \"bubbles\" and the pan \"squeaks\" as the cake fries. It was born of absolute economy and survived into the era of plenty because it is, quietly, better than the sum of its parts: the potato binds, the cabbage chars sweet at the edges, and the crust — the whole point — is the best texture on any breakfast plate. This is the canonical master, the one every other bubble-and-squeak record on these sites derives from.",
+  "course": "potatoes-hash-and-bubble-and-squeak",
+  "legacyCategory": "potatoes-&-breads",
+  "region": "west-country-and-cornish",
+  "countyOrigin": "West Country & London",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "passiveMinutes": 0,
+    "totalMinutes": 40
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Reheat Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The base (yesterday's leftovers are ideal)",
+      "items": [
+        {
+          "metricQty": 500,
+          "metricUnit": "g",
+          "usQty": 17.6,
+          "usUnit": "oz",
+          "item": "cold cooked floury potatoes (Maris Piper or King Edward)",
+          "prepNote": "roughly mashed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 8.8,
+          "usUnit": "oz",
+          "item": "cold cooked cabbage",
+          "prepNote": "spring cabbage, savoy, or pointed, or 200 g cabbage plus 100 g cooked Brussels sprouts",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "unsalted butter",
+          "prepNote": "plus extra for frying",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "spring onions, finely sliced, or ½ a small onion, finely diced and softened in butter",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 40,
+          "metricUnit": "g",
+          "usQty": 1.4,
+          "usUnit": "oz",
+          "item": "mature Cheddar",
+          "prepNote": "grated (optional, and welcome)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "g",
+          "usQty": 0.11,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "freshly cracked black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "A grating of nutmeg (about 0.5 g) — the quiet classic note",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    },
+    {
+      "group": "For frying",
+      "items": [
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "of the bacon's rendered fat",
+          "prepNote": "goose fat, or a 50/50 mix of butter and neutral oil",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To serve",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Fried or poached eggs, brown breakfast sauce, or the rest of the fry-up",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Mix and season the cake",
+      "instruction": "In a large bowl, combine the cold mash, squeezed cabbage, spring onion, butter, cheese (if using), salt, pepper, and nutmeg. Mix with a fork or your hands until it just holds together when squeezed — it should feel like a damp, clumpy dough, not a smooth purée. Taste and adjust the salt now; it must be seasoned a shade bolder than seems right, because the crust will mute it.",
+      "sensoryCue": "a fistful squeezed in your palm holds as a ragged cake that only just keeps shape. If it crumbles dry, work in 1–2 tablespoons of butter; if it is sticky-wet, the cabbage needs another squeeze."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Shape and chill",
+      "instruction": "Press the mixture into a round 3–4 cm deep in the bowl (or divide into 8 individual cakes, 130 g each, about 2 cm thick). Chill 20 minutes to firm — this is what lets it lift and flip in one piece.",
+      "timerMinutes": 20,
+      "sensoryCue": "the surface is firm to the touch and a palette knife slides under the edge of a test cake without smearing."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Fry the first crust — low, flat, and untouched",
+      "instruction": "Heat the fat in a 24 cm heavy non-stick or well-seasoned cast-iron pan over medium-low until it just foams. Slide in the whole cake (or the individual cakes, spaced) and press it flat with a spatula to 2–3 cm. Then leave it entirely alone for 8 minutes. The underside needs to build a continuous deep-golden crust, and every premature poke tears it.",
+      "timerMinutes": 8,
+      "sensoryCue": "at 8 minutes the cake's edges show deep gold creeping up their sides, the pan emits a low, steady sizzle (the \"squeak\"), and you can slide a fish slice fully under the cake in one confident pass, feeling crisp resistance — not soft stodge — against the metal."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Flip it like a professional",
+      "instruction": "Place a flat plate or board upside-down over the pan, invert the whole thing in one confident move, then slide the cake back into the pan, uncooked face down. Add a fresh knob of butter (10 g) around the edge for the second side. Cook another 6–8 minutes.",
+      "timerMinutes": 8,
+      "sensoryCue": "the second face matches the first — an even, deep golden-brown crust across the whole surface — and the cake's sides have lost their raw, pale look. Check the centre is steaming hot throughout; as a thermometer check, hold the centre at 75 °C for 30 seconds."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "Rest one minute, then quarter and serve",
+      "instruction": "Slide the cake onto a board, let it sit a minute to set, then cut into wedges at the table or in the kitchen. The crust should crack audibly under the knife.",
+      "sensoryCue": "the eating test: the outside crunches, the inside is soft but not gluey, the cabbage shows caramelised dark edges, and the plate underneath carries a few golden crumbly bits — the bubble's signature debris."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Cake sticks and tears on the first flip",
+      "rootCause": "Pan not hot enough before it went in, or poked early",
+      "immediateFix": "Foam the fat properly first; hands off for the full 8 minutes"
+    },
+    {
+      "symptom": "No crust, just pale fried mash",
+      "rootCause": "Wet cabbage, warm potato, or heat too low to fry",
+      "immediateFix": "Squeeze the cabbage; chill everything; the fat should foam, not merely melt"
+    },
+    {
+      "symptom": "Gluey, dense middle",
+      "rootCause": "Overworked potato or over-mashed",
+      "immediateFix": "Fork-mash roughly; lumps are texture, not error"
+    },
+    {
+      "symptom": "Falls apart when cut",
+      "rootCause": "Too little binder or no chill",
+      "immediateFix": "Add the egg-free binder of 1 tbsp butter pressed through, and the full 20-minute chill"
+    }
+  ],
+  "chefTips": [
+    "medium-low is the whole game. High heat browns the outside in two minutes and leaves the middle cold and dense; the crust we want takes a slow eight. If the sizzle grows loud and angry, lift the pan off the burner for 30 seconds and drop the heat a notch. The bubble is fried, not seared.",
+    "the plate-flip is the café method and it is foolproof with 20 minutes' chilling behind you; the two-spatula flip is for the brave and the practised. If the cake cracks on the flip, press the pieces gently back together in the pan — the crust forgives, and a repaired bubble still eats perfe",
+    "The potato must be cold and dry. Warm, freshly boiled potato makes a gluey cake that steams instead of crusting. If you are cooking from scratch today, boil 700 g potatoes in salted water, drain, and steam-dry 5 minutes, then chill at least an hour — or spread them on a tray in t",
+    "Squeeze the cabbage. Whether last night's or freshly cooked (blanched 3 minutes, shocked cold), wring it in a clean tea towel until it stops dripping. Wet cabbage is the number-one cause of a bubble that never crisps."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": true,
+    "coreTempRule": "UK FSA Leftover Reheating Rule: Reheat bubble-and-squeak until steaming hot throughout, verifying the centre holds 75 °C (167 °F) for 30 seconds on a clean digital probe.",
+    "storageAndReheatRule": "Use cooked potato and cabbage mix within 2 days of originally cooking, stored at <=5 °C (41 °F). Reheat the cakes or disc only once to 75 °C (167 °F) for 30 seconds and never reheat them a second time."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Cold Dry Mash & Squeezed Cabbage",
+      "tempC": 4,
+      "tempF": 39,
+      "textureCue": "Leftover mash (<2 days old) folded with bone-dry chopped cabbage and butter.",
+      "imageAvif": "/images/process/bubble-and-squeak/stage-1.avif",
+      "imageWebp": "/images/process/bubble-and-squeak/stage-1.webp",
+      "alt": "Stage 1 cold dry mash and squeezed cabbage mix for bubble and squeak"
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Undisturbed 6-Min Cast-Iron Disc",
+      "tempC": 170,
+      "tempF": 338,
+      "textureCue": "Pressed flat in butter and oil; single confident plate-flip browns both faces.",
+      "imageAvif": "/images/process/bubble-and-squeak/stage-2.avif",
+      "imageWebp": "/images/process/bubble-and-squeak/stage-2.webp",
+      "alt": "Stage 2 crusting whole-pan bubble and squeak disc"
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Deep Gold Crust & 75 °C / 30s Core",
+      "tempC": 75,
+      "tempF": 167,
+      "textureCue": "Steaming hot throughout (75 C for 30s, reheated once only) with caramel rim.",
+      "imageAvif": "/images/process/bubble-and-squeak/stage-3.avif",
+      "imageWebp": "/images/process/bubble-and-squeak/stage-3.webp",
+      "alt": "Stage 3 finished golden bubble and squeak sliced crisp"
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use hot freshly boiled wet potatoes or un-squeezed cabbage, and never reheat bubble-and-squeak more than once."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/bubble-and-squeak/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/bubble-and-squeak/hero-16x9.webp",
+    "card4x3": "/images/recipes/bubble-and-squeak/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/bubble-and-squeak/card-4x3.webp",
+    "square1x1": "/images/recipes/bubble-and-squeak/square-1x1.webp",
+    "ogCard": "/images/og/bubble-and-squeak.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Bubble and Squeak cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/bubble-and-squeak/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

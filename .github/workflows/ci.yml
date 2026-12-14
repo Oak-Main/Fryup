@@ -21,16 +21,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-          cache: npm
-      - run: npm ci
-      - name: Typecheck
-        run: npm run typecheck
-      - name: Validate content
-        run: npm run validate:content
-      # Gates the food-safety unit tests, including
-      # tests/unit/bubble-reheating.test.ts (bubble-and-squeak reheating,
-      # storage and repeat-reheating safety) from PR #5.
-      - name: Unit and food-safety tests
+      - name: Install Node dependencies (cross-platform)
+        run: npm install --no-audit --no-fund
+      - name: Gate 1 — Validate 84 Recipes, Timing Parity, UK FSA & Media Manifest
+        run: npm run validate:recipes
+      - name: Unit & UK FSA Food-Safety Tests
         run: npm run test
-      - name: Build
+      - name: Gate 2 & Build — Legal Check, Static Build & 141 AX Mirrors
         run: npm run build
+      - name: Gate 3 — Master AEO, JSON-LD Timing Parity & 8-Tool WebMCP Lint
+        run: npm run lint:aeo

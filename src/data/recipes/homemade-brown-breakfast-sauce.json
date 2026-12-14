@@ -1,0 +1,278 @@
+{
+  "id": "048",
+  "slug": "homemade-brown-breakfast-sauce",
+  "status": "published",
+  "titleEn": "Homemade Brown Breakfast Sauce",
+  "titleRegional": "Brown Sauce",
+  "pronunciationEn": "[homemade brown breakfast sauce (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Developed in late-Victorian Nottinghamshire from tamarind, dates, and malt vinegar specifically to balance rich grilled breakfast meats (England (Traditional Caff & Farmhouse)).",
+  "spoSummary": "Homemade Brown Breakfast Sauce (Full English, England (Traditional Caff & Farmhouse)) cooks in 40 minutes (10 min prep, 30 min cook) using dual UK metric and US imperial precision with UK FSA thermal checks.",
+  "headnote": "The HP-style brown sauce — Britain's beloved breakfast condiment, the tangy-sweet, date-and-tamarind-perfumed sauce that runs the bacon butty, the full English, and the sausage sandwich alike — made from scratch with the honest ingredients the commercial bottle's label runs and the home kitchen can control. This master builds the sauce at its own scale: the dates and tamarind that carry the fruit's depth, the malt vinegar that runs the tang, and the spice cabinet's quiet blend that the nation's morning runs on. Grounded in the Full English breakfast canon (England (Traditional Caff & Farmhouse)), this formulation balances cast-iron heat control, clear dual UK metric and US imperial measurements, and practical expat pantry notes so home cooks anywhere deliver proper British caff texture without guesswork.",
+  "course": "beans-tomatoes-mushrooms-and-sauces",
+  "legacyCategory": "condiments-&-drinks",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "passiveMinutes": 0,
+    "totalMinutes": 40
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 300,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The sauce",
+      "items": [
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "dates",
+          "prepNote": "pitted and chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "tamarind paste (or 30 ml / 30 g lime juice plus",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "malt vinegar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.8,
+          "usUnit": "oz",
+          "item": "demerara or dark brown sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "molasses or treacle",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "tomato, finely diced",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "g",
+          "usQty": 0.53,
+          "usUnit": "oz",
+          "item": "onion",
+          "prepNote": "finely diced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "g",
+          "usQty": 0.11,
+          "usUnit": "oz",
+          "item": "garlic (about 1 clove)",
+          "prepNote": "minced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "ground allspice; 2 g ground ginger; 1 g ground",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "g",
+          "usQty": 0.11,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "ml",
+          "usQty": 0.42,
+          "usUnit": "cup",
+          "item": "water",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Stage 1",
+      "instruction": "The simmer — everything in one pot. All the ingredients in a small pot over medium-low heat, brought to a gentle simmer and held, stirring every few minutes, 25–30 minutes until the dates have collapsed to a soft paste and the sauce has thickened to a glossy, spoon-coating consistency. (no visible pieces remain — they've melted into the sauce's body), the onion and tomato have collapsed to invisible, and the sauce coats a spoon heavily and holds a drawn line — the brown sauce's texture is closer to a loose jam than a pourable liquid.",
+      "timerMinutes": 30,
+      "sensoryCue": "the dates have fully dissolved"
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Stage 2",
+      "instruction": "The blend and the strain. The sauce blended smooth (a stick blender in the pot, or a standing blender in batches), then pressed through a sieve to remove any remaining solids — the brown sauce runs completely smooth, no texture, no pulp. brown sauce that pours slowly from the spoon and leaves a clean line on the plate — the commercial bottle's texture, achieved.",
+      "sensoryCue": "a completely smooth, glossy, dark"
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Stage 3",
+      "instruction": "Bottle and refrigerate. The sauce poured into a clean bottle or jar and refrigerated — it keeps 2 weeks, thickening slightly as it chills. butty: the sauce runs tangy first, sweet second, and the tamarind's dark fruit arriving behind — the breakfast table's condiment, made honest.",
+      "sensoryCue": "the first taste on a buttered bacon"
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Sauce feels harsh and sharply vinegary",
+      "rootCause": "Freshly bottled sauce needs 48 hours of cold maturation for spices to marry.",
+      "immediateFix": "Chill in a sterilised jar for 2 days, or simmer 5 min longer with 1 chopped pitted date."
+    },
+    {
+      "symptom": "Gritty date-skin or tamarind texture",
+      "rootCause": "Purée was blended briefly without passing through a fine mesh sieve.",
+      "immediateFix": "Push warm blended sauce firmly through a fine nylon or steel sieve with a ladle back."
+    },
+    {
+      "symptom": "Too thin to cling to bacon and sausages",
+      "rootCause": "Reduction stopped before pectin from apples and dates thickened.",
+      "immediateFix": "Return to a gentle open simmer for 8–10 minutes until sauce coats a cold spoon cleanly."
+    }
+  ],
+  "chefTips": [
+    "the brown sauce's identity is the sweet-tangy-fruit-spice balance, and the dates and tamarind carry what the rest of the ingredient list supports: the dates' caramel sweetness, the tamarind's sour depth, the malt vinegar's sharp backbone, and the warm spices' quiet background. The commerci",
+    "The dates and tamarind are the sauce's flavour's",
+    "foundation — the commercial version runs both, and the",
+    "home version that skips either loses the depth the"
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "butcherSpecKey": "british-beans-and-brown-sauce",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Dates, Tamarind & Malt Vinegar",
+      "tempC": 100,
+      "tempF": 212,
+      "textureCue": "Chopped dates, apples, tamarind pulp, shallots, and warm spices steeped in vinegar.",
+      "imageAvif": "/images/process/homemade-brown-breakfast-sauce/stage-1.avif",
+      "imageWebp": "/images/process/homemade-brown-breakfast-sauce/stage-1.webp",
+      "alt": "Stage 1 dates, tamarind, and malt vinegar base for brown sauce"
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "45-Min Slow Reduction & Sieve",
+      "tempC": 94,
+      "tempF": 201,
+      "textureCue": "Simmered dark mahogany, blended velvety smooth, and pressed through a fine sieve.",
+      "imageAvif": "/images/process/homemade-brown-breakfast-sauce/stage-2.avif",
+      "imageWebp": "/images/process/homemade-brown-breakfast-sauce/stage-2.webp",
+      "alt": "Stage 2 reducing dark glossy British brown sauce"
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Sharp-Spiced Glossy Bottle Finish",
+      "tempC": 20,
+      "tempF": 68,
+      "textureCue": "Cools to rich spoon-coating sheen that cuts pork fat and black pudding cleanly.",
+      "imageAvif": "/images/process/homemade-brown-breakfast-sauce/stage-3.avif",
+      "imageWebp": "/images/process/homemade-brown-breakfast-sauce/stage-3.webp",
+      "alt": "Stage 3 finished homemade British brown breakfast sauce"
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/homemade-brown-breakfast-sauce/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/homemade-brown-breakfast-sauce/hero-16x9.webp",
+    "card4x3": "/images/recipes/homemade-brown-breakfast-sauce/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/homemade-brown-breakfast-sauce/card-4x3.webp",
+    "square1x1": "/images/recipes/homemade-brown-breakfast-sauce/square-1x1.webp",
+    "ogCard": "/images/og/homemade-brown-breakfast-sauce.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Homemade Brown Breakfast Sauce cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/homemade-brown-breakfast-sauce/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

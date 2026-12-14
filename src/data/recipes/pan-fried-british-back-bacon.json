@@ -1,0 +1,227 @@
+{
+  "id": "066",
+  "slug": "pan-fried-british-back-bacon",
+  "status": "published",
+  "titleEn": "Pan-Fried British Back Bacon",
+  "titleRegional": "Pan-Fried Back Bacon",
+  "pronunciationEn": "[pan-fried british back bacon (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full English home and caff breakfast cookery (England (Traditional Caff & Farmhouse)), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The full English's protein backbone: back bacon — the British cut, from the pork loin with a strip of belly attached, running meatier and leaner than American streaky — cooked slowly from a cold pan until the fat renders to crisp and the meat browns gently.  This master writes the bacon component at its own scale, the full English's T−20 doctrine inherited, and the technique is the cold-pan start that renders before it seizes.",
+  "headnote": "The full English's protein backbone: back bacon — the British cut, from the pork loin with a strip of belly attached, running meatier and leaner than American streaky — cooked slowly from a cold pan until the fat renders to crisp and the meat browns gently. This master writes the bacon component at its own scale, the full English's T−20 doctrine inherited, and the technique is the cold-pan start that renders before it seizes. Rooted in the Full English tradition (England (Traditional Caff & Farmhouse)), reliable execution comes down to unhurried cold-pan fat rendering, verifying UK Food Standards Agency 75 °C (167 °F) core pork safety for 30 seconds, and landing every element onto pre-warmed stoneware plates in both UK and North American kitchens.",
+  "course": "sausages-bacon-and-puddings",
+  "legacyCategory": "proteins",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [],
+  "timings": {
+    "prepMinutes": 2,
+    "cookMinutes": 12,
+    "passiveMinutes": 0,
+    "totalMinutes": 14
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The bacon",
+      "items": [
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "rashers back bacon (about 150 g total, each rasher",
+          "prepNote": "6 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "A nonstick or well-seasoned pan, ungreased — the bacon",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fine sea salt (only if the bacon runs under-cured)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "fresh parsley",
+          "prepNote": "chopped (optional garnish for the",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Stage 1",
+      "instruction": "The cold-pan start. The rashers laid in a single layer in a cold frying pan — the pan placed over medium-low heat and the bacon left undisturbed for the first 4 minutes. begun to turn translucent and the pan's floor carries a visible film of rendered fat — the rendering has begun, and the bacon's own medium is building. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "timerMinutes": 4,
+      "sensoryCue": "the fat at the rashers' edges has"
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Stage 2",
+      "instruction": "The gentle turn and the finish. The rashers turned at the 4-minute mark; the heat maintained at medium-low; and the bacon cooked 6–8 minutes more, turned once more at the 8-minute mark, until the fat runs golden-crisp and the meat has browned evenly. golden (they snap at a bend), the meaty portions are browned and still yielding (not dried or curling), and the pan holds a pool of clear rendered fat — the bacon's full render, the technique's proof.",
+      "timerMinutes": 8,
+      "sensoryCue": "the fat strips are crisp and deep"
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Stage 3",
+      "instruction": "Drain briefly on kitchen paper and serve hot — on the full English, in a butty, or beside the scrambled eggs. crisp and the meat's yielding depth — the back bacon's two-texture identity, complete.",
+      "sensoryCue": "the first bite runs the fat's salted"
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "White salty foam pooling under rashers",
+      "rootCause": "Supermarket wet-brined bacon contains injected water and phosphates.",
+      "immediateFix": "Buy dry-cured back bacon; if stuck with wet-cured, blot dry and pour off first foam."
+    },
+    {
+      "symptom": "Dry tough loin eye with rubbery white fat",
+      "rootCause": "High heat cooked lean pork fast before the fat strip rendered.",
+      "immediateFix": "Start in a cold skillet over medium-low heat and stand fat edges briefly against the iron."
+    },
+    {
+      "symptom": "Bacon curling violently off the pan",
+      "rootCause": "Outer rind tension tightened rapidly as heat climbed.",
+      "immediateFix": "Snip the outer fat rim in two small nicks with kitchen scissors before laying rashers flat."
+    }
+  ],
+  "chefTips": [
+    "the cold-pan doctrine is the British café's quiet inheritance from generations of bacon cooking: the cold start's low, slow approach renders the fat completely before the meat's proteins tighten, which produces the full English's ideal bacon — crisp-edged fat and yielding meat in the same ",
+    "The bacon from the refrigerator straight into the cold",
+    "pan — no preheating, no added oil. The bacon's own fat",
+    "is the cooking medium, and the cold start gives it time"
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "butcherSpecKey": "dry-cured-back-bacon",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Cold Cast Iron & Dry-Cured Rashers",
+      "tempC": 22,
+      "tempF": 72,
+      "textureCue": "Dry-cured 3–4 mm back rashers laid flat in an unheated skillet with zero water.",
+      "imageAvif": "/images/process/pan-fried-british-back-bacon/stage-1.avif",
+      "imageWebp": "/images/process/pan-fried-british-back-bacon/stage-1.webp",
+      "alt": "Stage 1 dry-cured British back bacon placed into cold cast iron"
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Slow Fat-Rim Render (Zero Foam)",
+      "tempC": 155,
+      "tempF": 311,
+      "textureCue": "White belly fat melts clear amber before the lean loin eye browns or tightens.",
+      "imageAvif": "/images/process/pan-fried-british-back-bacon/stage-2.avif",
+      "imageWebp": "/images/process/pan-fried-british-back-bacon/stage-2.webp",
+      "alt": "Stage 2 back bacon fat rendering golden in cast-iron pan"
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Crisp Amber Fat & Tender Loin Eye",
+      "tempC": 170,
+      "tempF": 338,
+      "textureCue": "Fat rim snaps audibly crisp while loin stays juicy mahogany; dripping reserved.",
+      "imageAvif": "/images/process/pan-fried-british-back-bacon/stage-3.avif",
+      "imageWebp": "/images/process/pan-fried-british-back-bacon/stage-3.webp",
+      "alt": "Stage 3 finished pan-fried British back bacon with crisp fat edge"
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/pan-fried-british-back-bacon/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/pan-fried-british-back-bacon/hero-16x9.webp",
+    "card4x3": "/images/recipes/pan-fried-british-back-bacon/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/pan-fried-british-back-bacon/card-4x3.webp",
+    "square1x1": "/images/recipes/pan-fried-british-back-bacon/square-1x1.webp",
+    "ogCard": "/images/og/pan-fried-british-back-bacon.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Pan-Fried British Back Bacon cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/pan-fried-british-back-bacon/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

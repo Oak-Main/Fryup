@@ -1,0 +1,311 @@
+{
+  "id": "071",
+  "slug": "sausage-and-bean-breakfast-pasties",
+  "status": "published",
+  "titleEn": "Sausage-and-Bean Breakfast Pasties",
+  "titleRegional": "Breakfast Pasties",
+  "pronunciationEn": "[BREK-fust PAS-teez]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in West Country & Cornish home and caff breakfast cookery (Cornwall & Devon), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The full English sealed in pastry to go: a proper shortcrust pasty crimped around sausage, bacon, beans, and a whole quail egg or a cube of set egg custard, baked until the crust is golden and the filling steams at the first break.  The pasty is Cornwall's gift to the portable lunch applied to the portable breakfast — the components cooked ahead, wrapped raw-side in pastry, and finished together in the oven so the filling arrives juicy and the crust arrives flaky.",
+  "headnote": "The full English sealed in pastry to go: a proper shortcrust pasty crimped around sausage, bacon, beans, and a whole quail egg or a cube of set egg custard, baked until the crust is golden and the filling steams at the first break. The pasty is Cornwall's gift to the portable lunch applied to the portable breakfast — the components cooked ahead, wrapped raw-side in pastry, and finished together in the oven so the filling arrives juicy and the crust arrives flaky. Rooted in the West Country & Cornish tradition (Cornwall & Devon), reliable execution comes down to unhurried cold-pan fat rendering, verifying UK Food Standards Agency 75 °C (167 °F) core pork safety for 30 seconds, and landing every element onto pre-warmed stoneware plates in both UK and North American kitchens.",
+  "course": "griddle-breads-farls-and-scones",
+  "legacyCategory": "modern-fry-ups",
+  "region": "west-country-and-cornish",
+  "countyOrigin": "Cornwall & Devon",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Traditional British"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 40,
+    "cookMinutes": 30,
+    "passiveMinutes": 30,
+    "totalMinutes": 100
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Oven / Fan Setting",
+      "celsius": 200,
+      "fanCelsius": 180,
+      "fahrenheit": 400,
+      "note": "Gas Mark 6 · preheat heavy baking trays thoroughly."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 6,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The pastry",
+      "items": [
+        {
+          "metricQty": 300,
+          "metricUnit": "g",
+          "usQty": 10.6,
+          "usUnit": "oz",
+          "item": "plain flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 120,
+          "metricUnit": "g",
+          "usQty": 4.2,
+          "usUnit": "oz",
+          "item": "cold butter",
+          "prepNote": "cubed, plus 30 g lard or extra butter (lard makes the authentic crisp; all-butter is the gentler option)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "(5 g) fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "About 100 ml ice-cold water",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    },
+    {
+      "group": "The filling (cook and cool first)",
+      "items": [
+        {
+          "metricQty": 240,
+          "metricUnit": "g",
+          "usQty": 8.5,
+          "usUnit": "oz",
+          "item": "pork sausages, skins removed, crumbled and browned",
+          "prepNote": "3 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "rashers back bacon, chopped and cooked",
+          "prepNote": "3 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "baked beans",
+          "prepNote": "drained of their loose sauce (a thick bean holds; a wet one floods) and lightly crushed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "small onion, finely diced and sweated soft",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "mature Cheddar",
+          "prepNote": "grated",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "salt, 1 g pepper, 1 g chopped thyme",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 90,
+          "metricUnit": "g",
+          "usQty": 3.2,
+          "usUnit": "oz",
+          "item": "quail eggs, or 3 hen eggs beaten with a pinch of salt and set in a warm pan as a thin omelette, cut into 6",
+          "prepNote": "6 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "For assembly and bake",
+      "items": [
+        {
+          "metricQty": 55,
+          "metricUnit": "g",
+          "usQty": 1.9,
+          "usUnit": "oz",
+          "item": "large egg, beaten, for glazing",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Flour, for rolling",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Make and rest the pastry",
+      "instruction": "Rub the butter and lard into the flour and salt to breadcrumbs, add just enough ice water to bring it together into a firm dough, wrap, and chill 30 minutes. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "timerMinutes": 30,
+      "sensoryCue": "a firm, pliable dough that rolls without cracking at the edges — test a small ball; it should flatten to a thin disc without splitting."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Cook and cool the filling",
+      "instruction": "Brown the crumbled sausagemeat 6 minutes, add the bacon for 3, and the onion alongside until soft. Off the heat, fold in the drained, lightly crushed beans, the Cheddar, salt, pepper, and thyme. Spread on a plate and cool 20 minutes. The sausagemeat is done at 71 °C (160 °F).",
+      "timerMinutes": 6,
+      "sensoryCue": "the filling is cohesive — it mounds on a spoon — with no free liquid pooling on the plate. Wet beans get another minute over heat to thicken; loose filling is the pasty's one fatal flaw."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Roll and fill",
+      "instruction": "Divide the dough into 6 and roll each piece to a 16 cm circle, 3 mm thick. Divide the filling down the centres, leaving a 2.5 cm border all round. Make a small well in each filling and crack in a quail egg (or lay the omelette cube).",
+      "sensoryCue": "each circle is even-thickness with a clear border, the filling in a compact central log, and the quail egg sitting in its well — visible, intact, waiting."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Fold, crimp, glaze",
+      "instruction": "Fold each circle over into a half-moon (or the D-shape, the Cornish way), press the edges together, and crimp: fold and roll the edge over itself in sequence, working along the seal — or press firm with a fork, the honest alternative. Glaze all over with the beaten egg, and cut one small steam vent in each.",
+      "sensoryCue": "each pasty is sealed along its whole edge with no cracks or gaps, the crimp (or fork-press) continuous, the glaze unbroken, and the vent — a 5 mm slit — the only opening. Lift each pasty and check its underside: no thin spots, no filling showing."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "Bake — 25–30 minutes at 200 °C",
+      "instruction": "Egg-glazed, vented, and baked on a floured tray 25–30 minutes until deep gold and blistered, the vents steaming gently by the end.",
+      "timerMinutes": 30,
+      "sensoryCue": "deep golden crust with darker blisters at the crimp, no split seams, and a pasty that feels firm-but-springy when pressed at its belly. Rest 10 minutes before eating — the steam inside is scalding and the rest finishes the egg."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Seams split in the oven",
+      "rootCause": "Wet filling, warm filling at crimp, or no vent",
+      "immediateFix": "Drain and cool the filling; the steam vent"
+    },
+    {
+      "symptom": "Soggy underside",
+      "rootCause": "Thin base or cool tray",
+      "immediateFix": "3 mm even rolling; the tray preheated or a hot baking stone"
+    },
+    {
+      "symptom": "Filling dry",
+      "rootCause": "Lean sausagemeat or over-drained beans",
+      "immediateFix": "Keep the beans' crush moist; a 70/30 sausage"
+    },
+    {
+      "symptom": "Crimp cracked on rolling",
+      "rootCause": "Pastry too dry or under-rested",
+      "immediateFix": "The full 30-minute rest; a sprinkle more water next batch"
+    }
+  ],
+  "chefTips": [
+    "the crimp is the pasty's engineering, not its decoration: a rolled crimp doubles the edge's thickness exactly where the filling's steam pushes hardest, and the vent lets that steam escape as designed rather than through the seam. The pasty's interior steams in its own chamber — which is wh",
+    "the bean-draining is the filling's one quiet trick and it deserves a sentence of explanation: tinned beans carry a loose sauce that is mostly sweetened water, and inside a sealed pastry chamber that water turns to steam with nowhere to go — the crust soaks from within and the crimp gives w",
+    "Cook and cool the filling completely — 20 minutes at least. Warm filling softens the pastry's fat as you crimp, and the seal fails in the oven's first ten minutes.",
+    "The pastry's rest is structural: 30 minutes chilled after mixing relaxes the gluten so the crust rolls without springing back and crimps without cracking."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "butcherSpecKey": "cumberland-lincolnshire-sausages",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/sausage-and-bean-breakfast-pasties/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/sausage-and-bean-breakfast-pasties/hero-16x9.webp",
+    "card4x3": "/images/recipes/sausage-and-bean-breakfast-pasties/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/sausage-and-bean-breakfast-pasties/card-4x3.webp",
+    "square1x1": "/images/recipes/sausage-and-bean-breakfast-pasties/square-1x1.webp",
+    "ogCard": "/images/og/sausage-and-bean-breakfast-pasties.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Sausage-and-Bean Breakfast Pasties cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/sausage-and-bean-breakfast-pasties/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

@@ -1,0 +1,217 @@
+{
+  "id": "020",
+  "slug": "cafe-style-fried-onions",
+  "status": "published",
+  "titleEn": "Café-Style Fried Onions",
+  "titleRegional": "Fried Onions",
+  "pronunciationEn": "[café-style fried onions (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full English home and caff breakfast cookery (England (Traditional Caff & Farmhouse)), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The café griddle's quiet profit centre: onions sliced thin and fried low until they collapse into sweet, jammy, mahogany tangles — the component that upgrades a sausage sandwich, tops a bap, folds into a toastie, or sits beside the eggs as the plate's sweet note.  Every good caff keeps a tub of them going from breakfast through lunch, and the home version takes fifteen unhurried minutes and one pan that never needs washing between batches.",
+  "headnote": "The café griddle's quiet profit centre: onions sliced thin and fried low until they collapse into sweet, jammy, mahogany tangles — the component that upgrades a sausage sandwich, tops a bap, folds into a toastie, or sits beside the eggs as the plate's sweet note. Every good caff keeps a tub of them going from breakfast through lunch, and the home version takes fifteen unhurried minutes and one pan that never needs washing between batches. The technique is the low-and-long fry: onions are 90% water and the sugars only develop after the water leaves, so high heat burns the outside while the inside stays raw and sharp. Medium-low, a pinch of salt to help the weep, and fifteen minutes of occasional stirring — the same patience clock as the slow-roasted tomato, run on the hob.",
+  "course": "beans-tomatoes-mushrooms-and-sauces",
+  "legacyCategory": "eggs-&-vegetables",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 5,
+    "cookMinutes": 15,
+    "passiveMinutes": 0,
+    "totalMinutes": 20
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The onions",
+      "items": [
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14.1,
+          "usUnit": "oz",
+          "item": "large onions, sliced 3–4 mm — thin enough to jam, thick enough to hold a strand's shape",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 20,
+          "metricUnit": "g",
+          "usQty": 0.71,
+          "usUnit": "oz",
+          "item": "butter plus 10 ml / 10 g neutral oil (the oil buffer for the long cook)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 0.5,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "sugar (a pinch",
+          "prepNote": "it tips the caramelisation, it doesn't sweeten)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Optional finish",
+      "items": [
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 0.3,
+          "usUnit": "tbsp",
+          "item": "balsamic or sherry vinegar",
+          "prepNote": "in the last minute",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "sprig",
+          "usQty": 1,
+          "usUnit": "sprig",
+          "item": "thyme, stem in, lifted at the end",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Sweat to translucent, 5 minutes",
+      "instruction": "Melt the butter and oil in the pan over medium-low heat, add the onions with the salt, and cook 5 minutes, stirring once or twice, until the strands turn glossy and translucent and the pan carries a layer of wept onion water.",
+      "timerMinutes": 5,
+      "sensoryCue": "the onions are soft, glassy, and pale — no colour yet — and the pan sounds a gentle hiss, not a sizzle. This is the water-leaving stage; colour comes after it."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "The long fry to mahogany, 8–10 minutes",
+      "instruction": "Keep the heat at medium-low and stir every 2 minutes, scraping the fond up each time. The onions progress from translucent to pale gold to deep amber-brown, shrinking steadily; at around minute 12 total, they hit the jammy tangle stage.",
+      "timerMinutes": 2,
+      "sensoryCue": "the strands are uniformly deep mahogany, soft enough to crush against the pan's side with a spoon, and the pan is nearly dry — a dark, sticky fond that the next stir lifts into the onions. This is café colour: brown, not blonde, and absolutely not black. If the fond darkens faster than the onions cook, drop the heat and add a tablespoon of water to lift it."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "The finish, 1 minute",
+      "instruction": "Pepper over, the vinegar if using (it sharpens the sweetness and lifts the whole pan), thyme lifted out. Taste: sweet, soft, faintly sharp, deeply browned.",
+      "sensoryCue": "a forkful is jammy-tender with no raw snap, sweet enough to sit beside sausage and egg, and the tangle holds together as a component rather than a sauce."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Onions burnt at the edges, raw inside",
+      "rootCause": "Heat too high",
+      "immediateFix": "Medium-low; colour is a 15-minute event, not a 5-minute one"
+    },
+    {
+      "symptom": "Pale, limp, watery onions",
+      "rootCause": "Lid on, or salt skipped",
+      "immediateFix": "Uncovered always; the salt starts the weep that ends the steam"
+    },
+    {
+      "symptom": "Mush instead of strands",
+      "rootCause": "Sliced as rings, or too thin",
+      "immediateFix": "Pole-to-pole slices at 3–4 mm"
+    },
+    {
+      "symptom": "Bitter, acrid taste",
+      "rootCause": "Fond left to burn between stirs",
+      "immediateFix": "Stir every 2 minutes; water splash to reset"
+    }
+  ],
+  "chefTips": [
+    "the stir-every-2-minutes rhythm is the whole control system: each stir lifts the fond (the caramelising sugars stuck to the pan) back onto the onions before it burns, which is why fried onions that are stirred often taste deeper than onions stirred once — you are eating the pan's work, red",
+    "Slice uniform, pole to pole — root-to-tip strands hold together through the long fry where ring-cuts disintegrate to mush. 3–4 mm is the band: thinner burns, thicker stays raw at the core.",
+    "No crowding, no rushing: two large onions fill a 24 cm pan exactly, and the pan stays uncovered — the water must leave as steam, and a lid traps it.",
+    "Start them before anything else in the fry-up; they are the longest-cooking component on the plate and the most patient."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/cafe-style-fried-onions/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/cafe-style-fried-onions/hero-16x9.webp",
+    "card4x3": "/images/recipes/cafe-style-fried-onions/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/cafe-style-fried-onions/card-4x3.webp",
+    "square1x1": "/images/recipes/cafe-style-fried-onions/square-1x1.webp",
+    "ogCard": "/images/og/cafe-style-fried-onions.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Café-Style Fried Onions cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/cafe-style-fried-onions/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

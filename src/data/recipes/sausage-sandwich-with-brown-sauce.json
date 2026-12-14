@@ -1,0 +1,221 @@
+{
+  "id": "072",
+  "slug": "sausage-sandwich-with-brown-sauce",
+  "status": "published",
+  "titleEn": "Sausage Sandwich with Brown Sauce",
+  "titleRegional": "Sausage Sandwich",
+  "pronunciationEn": "[sausage sandwich with brown sauce (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Ulster Fry home and caff breakfast cookery (Northern Ireland & Yorkshire), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "Sausage Sandwich with Brown Sauce (Ulster Fry, Northern Ireland & Yorkshire) cooks in 20 minutes (5 min prep, 15 min cook) using dual UK metric and US imperial precision with UK FSA thermal checks.",
+  "headnote": "The sausage sandwich — the \"sausage sarnie\" — is the bacon butty's heartier sibling: sausages cooked slowly to a deep brown, laid hot into soft bread with a bold stripe of brown sauce, and eaten with both hands and total commitment. It is the mid-morning standard of every British market, building site and seaside promenade, and its small number of components make each one decisive: the sausage quality, the bread's softness, the sauce's generosity, and — the professional touch — the split sausages kissed back into the pan to catch crust in their opened middles.",
+  "course": "griddle-breads-farls-and-scones",
+  "legacyCategory": "potatoes-&-breads",
+  "region": "ulster-fry",
+  "countyOrigin": "Northern Ireland & Yorkshire",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Traditional British"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 5,
+    "cookMinutes": 15,
+    "passiveMinutes": 0,
+    "totalMinutes": 20
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The filling",
+      "items": [
+        {
+          "metricQty": 320,
+          "metricUnit": "g",
+          "usQty": 11.3,
+          "usUnit": "oz",
+          "item": "pork sausages — a coarse butcher's sausage; Cumberland or Lincolnshire ideal",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "ml",
+          "usQty": 0.7,
+          "usUnit": "tbsp",
+          "item": "neutral oil",
+          "prepNote": "if the sausages are lean",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "(5 g) butter",
+          "prepNote": "for the bread (optional)",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The bread and sauce",
+      "items": [
+        {
+          "metricQty": 240,
+          "metricUnit": "g",
+          "usQty": 8.5,
+          "usUnit": "oz",
+          "item": "slices soft white bread, or 2 soft baps/rolls",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 20,
+          "metricUnit": "ml",
+          "usQty": 4,
+          "usUnit": "tsp",
+          "item": "(20 g) brown breakfast sauce",
+          "prepNote": "the homemade version earns its keep here",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "salt and a grind of black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Cook the sausages slow and turned, 12–15 minutes",
+      "instruction": "Cook the sausages in a pan over medium-low heat, turning every 3–4 minutes, until deeply browned on all sides and cooked through — clear juices at a nick. The sausages are done at 71 °C (160 °F) in the centre. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "timerMinutes": 4,
+      "sensoryCue": "evenly browned, skins taut, no burst seams — the slow turn is the sarnie's quality gate: a burst sausage has lost its juices to the pan, and dry sausage makes a dry sandwich."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Split and re-crust — the professional touch, 2 minutes",
+      "instruction": "Split each sausage lengthwise with a knife, almost but not quite through, and open it flat like a book. Return the split sides cut-face down to the hot pan for 90 seconds, until the opened faces take a golden crust.",
+      "sensoryCue": "the cut faces are browned and slightly crusted, the sausage flattened into a broad slab that will cover the bread edge to edge — the sarnie's second quality gate: full coverage in every bite."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Assemble at once",
+      "instruction": "Lay two slabs of split sausage, crusted-face up, across each of two slices of bread. Stripe the brown sauce boldly over the hot sausage — a proper zigzag, 2 teaspoons per sandwich — and season with pepper. Crown with the second slice, press gently to compact, and halve on the diagonal.",
+      "sensoryCue": "the cut halves hold together, the sausage slab visible edge to edge at the cut, the sauce dark between the layers — and the first bite gives hot sausage, soft bread, and the sauce's sweet-sour fruit all at once."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Sandwich dry",
+      "rootCause": "Lean sausages, no re-crust, or stingy sauce",
+      "immediateFix": "Good sausages, the 90-second re-crust, and sauce applied with intent"
+    },
+    {
+      "symptom": "Sausage rolls out when bitten",
+      "rootCause": "Whole cylinders, unsplit",
+      "immediateFix": "The split-and-flatten — coverage is biteability"
+    },
+    {
+      "symptom": "Bread disintegrated",
+      "rootCause": "Wet pan sausage or eaten too slow",
+      "immediateFix": "Sausages well-rested 1 minute; the sarnie is eaten immediately, standing if necessary"
+    },
+    {
+      "symptom": "Skins tough and leathery",
+      "rootCause": "Overcooked at high heat",
+      "immediateFix": "Medium-low, turned; pricked once, not stabbed"
+    }
+  ],
+  "chefTips": [
+    "the split-and-re-crust does two jobs at once: it flattens the sausage to the bread's geometry (no rolling cylinders, no bites of bread-only), and the crusted cut face holds the sausage's juices against the sauce instead of bleeding into the bread. It is a 90-second step that separates the ",
+    "The bread must be soft, not toasted. The sausage sarnie's whole physics is hot sausage against pillowy bread, the steam softening everything into one cohesive parcel. Toasted bread is a different (lesser) sandwich.",
+    "Sausages out of the fridge 15 minutes ahead, pricked once each with a pin — one hole, to vent, not drain.",
+    "Have the sauce bottle open and the plates out — assembly happens in the 60 seconds after the sausages leave the pan."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "butcherSpecKey": "cumberland-lincolnshire-sausages",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/sausage-sandwich-with-brown-sauce/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/sausage-sandwich-with-brown-sauce/hero-16x9.webp",
+    "card4x3": "/images/recipes/sausage-sandwich-with-brown-sauce/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/sausage-sandwich-with-brown-sauce/card-4x3.webp",
+    "square1x1": "/images/recipes/sausage-sandwich-with-brown-sauce/square-1x1.webp",
+    "ogCard": "/images/og/sausage-sandwich-with-brown-sauce.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Sausage Sandwich with Brown Sauce cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/sausage-sandwich-with-brown-sauce/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

@@ -1,0 +1,326 @@
+{
+  "id": "057",
+  "slug": "lincolnshire-sausage-fry-up",
+  "status": "published",
+  "titleEn": "Lincolnshire Sausage Fry-Up",
+  "titleRegional": "Lincolnshire Sausages",
+  "pronunciationEn": "[LINK-un-shuh SOS-ij]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Eastern English coarse pork link defined since the 19th century by generous rubbed garden sage and traditional biscuit rusk (England (Traditional Caff & Farmhouse)).",
+  "spoSummary": "Lincolnshire Sausage Fry-Up (Full English, England (Traditional Caff & Farmhouse)) cooks in 35 minutes (10 min prep, 25 min cook) using dual UK metric and US imperial precision with UK FSA thermal checks.",
+  "headnote": "The full English built around the sage sausage: plump Lincolnshires cooked slow to a deep brown, eggs basted in their rendered sage-scented fat, fried bread drinking the pan, and the plate's seasoning deliberately restrained — the sausage brings the herbs, and everything else stays quiet around it. Where the Cumberland coil fry-up centres pepper, this one centres sage: the whole plate smells faintly of a herb garden next to a butcher's shop, which is the county's breakfast in one sentence. The method is the café fry-up's sequence with one adjustment: Lincolnshires are plumper than standard bangers and want 2–3 extra minutes at a lower heat to cook through without splitting. Slow heat, patient turns, and the plate assembles itself around the pan's perfume.",
+  "course": "sausages-bacon-and-puddings",
+  "legacyCategory": "proteins",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Traditional British"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "passiveMinutes": 0,
+    "totalMinutes": 35
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The plate",
+      "items": [
+        {
+          "metricQty": 360,
+          "metricUnit": "g",
+          "usQty": 12.7,
+          "usUnit": "oz",
+          "item": "Lincolnshire sausages, at room temperature, pricked once each",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 220,
+          "metricUnit": "g",
+          "usQty": 7.8,
+          "usUnit": "oz",
+          "item": "large eggs",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "rashers back bacon",
+          "prepNote": "3 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 140,
+          "metricUnit": "g",
+          "usQty": 4.9,
+          "usUnit": "oz",
+          "item": "thick slices white bread, for fried bread",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "chestnut mushrooms",
+          "prepNote": "halved",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "baked beans",
+          "prepNote": "warmed with 5 g butter",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "large tomato, halved",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Fat and seasoning",
+      "items": [
+        {
+          "metricQty": 10,
+          "metricUnit": "ml",
+          "usQty": 0.7,
+          "usUnit": "tbsp",
+          "item": "neutral oil",
+          "prepNote": "to start",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 0.35,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fine sea salt (light",
+          "prepNote": "the sausage seasons)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Sausages slow, 14–16 minutes",
+      "instruction": "Film the pan with the oil over medium-low heat and lay in the sausages. Turn every 3–4 minutes, cooking to an even deep brown on all sides. The sausages are done at 71 °C (160 °F) in the centre. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "timerMinutes": 4,
+      "sensoryCue": "deeply browned, skins taut, juices running clear at a nick — and the nick reveals the coarse, sage-flecked interior that is the sausage's whole point. The pan holds a slick of herb-scented rendered fat."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Fried bread, then bacon and mushrooms, 8 minutes",
+      "instruction": "Lay the bread into the sausage fat, press flat, fry 90 seconds a side, and hold warm. Add the bacon (if using) for 4 minutes, pressing flat at contact, and the mushrooms for the last 5, browning them in the accumulating sage fat. The tomato halves go cut-face down for the final 2 minutes.",
+      "timerMinutes": 4,
+      "sensoryCue": "bread golden and grease-drunk; bacon flat and amber; mushrooms browned and glossy; tomato blistered and slumping. Every component has taken on the sage's perfume — the plate is seasoned by the pan, not the salt cellar."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Eggs basted in the sage fat, 3 minutes",
+      "instruction": "Clear the pan's centre, add the butter, and crack in the eggs when it foams — basting the herb-scented fat over the whites until set, 2–3 minutes, yolks running.",
+      "timerMinutes": 3,
+      "sensoryCue": "lace-edged whites, liquid yolks, and the eggs tasting faintly of sage — the plate's signature bite, exactly as the Cumberland's eggs taste of pepper."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "The plate, quiet around the sausage",
+      "instruction": "Beans contained to one side (warmed with the butter while the eggs ran), sausages centred, bacon and mushroom flanking, tomato at six, fried bread propped, eggs at the crown. Pepper over the eggs; salt held back.",
+      "sensoryCue": "the complete plate at arm's length — and the smell test is the real one: sage rising off the whole arrangement, the county's breakfast identified from the doorway."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Sausages split and leaked",
+      "rootCause": "Heat too high for the plump coarse grind",
+      "immediateFix": "Medium-low, 14–16 minutes, patient turns"
+    },
+    {
+      "symptom": "Grey, boiled-looking skins",
+      "rootCause": "Pan crowded or sausages wet",
+      "immediateFix": "Room temperature, dry surface, space in the pan"
+    },
+    {
+      "symptom": "Plate over-salted",
+      "rootCause": "Salted components over the sage fat",
+      "immediateFix": "Salt the eggs only; taste everything else first"
+    },
+    {
+      "symptom": "Eggs tasted of nothing",
+      "rootCause": "Fat poured off, fresh oil used",
+      "immediateFix": "The sage fat is the point — leave the slick in for the eggs"
+    }
+  ],
+  "chefTips": [
+    "this is the sage fat economy, and it is why the plate is salted lightly: the sausage's rendered fat is already a seasoning — herb, salt, and smoke — and everything fried in it arrives pre-dressed. The home cook's instinct to salt each component as it lands is right for neutral fats and wro",
+    "Plump sausages, gentle heat: Lincolnshires' coarse, open texture renders slower than a fine-ground banger. Medium-low from the start, 14–16 minutes total, and they arrive juicy with unsplit skins.",
+    "Everything out of the fridge 15 minutes ahead, plates warming at 100 °C — the café method's standing orders.",
+    "The sequence is the café fry-up's: sausages first, fried bread in their fat, bacon and mushrooms next, eggs basted last."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "butcherSpecKey": "cumberland-lincolnshire-sausages",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Sage Links in Cold Heavy Iron",
+      "tempC": 150,
+      "tempF": 302,
+      "textureCue": "Rubbed-sage pork sausages settle uncrowded in a cool skillet with tiny butter film.",
+      "imageAvif": "/images/process/lincolnshire-sausage-fry-up/stage-1.avif",
+      "imageWebp": "/images/process/lincolnshire-sausage-fry-up/stage-1.webp",
+      "alt": "Stage 1 Lincolnshire sage sausages starting in cold pan"
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Gentle Fat Render & Skin Snap",
+      "tempC": 165,
+      "tempF": 329,
+      "textureCue": "Steady medium-low roll develops mahogany crust while herbs perfume pan fat.",
+      "imageAvif": "/images/process/lincolnshire-sausage-fry-up/stage-2.avif",
+      "imageWebp": "/images/process/lincolnshire-sausage-fry-up/stage-2.webp",
+      "alt": "Stage 2 Lincolnshire sausages browning cleanly over medium-low heat"
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "75 °C FSA Core & 3-Min Rest",
+      "tempC": 75,
+      "tempF": 167,
+      "textureCue": "Probe verifies 75 C for 30s; short rest keeps coarse sage pork juicy at the cut.",
+      "imageAvif": "/images/process/lincolnshire-sausage-fry-up/stage-3.avif",
+      "imageWebp": "/images/process/lincolnshire-sausage-fry-up/stage-3.webp",
+      "alt": "Stage 3 finished Lincolnshire sausage fry-up plate"
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/lincolnshire-sausage-fry-up/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/lincolnshire-sausage-fry-up/hero-16x9.webp",
+    "card4x3": "/images/recipes/lincolnshire-sausage-fry-up/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/lincolnshire-sausage-fry-up/card-4x3.webp",
+    "square1x1": "/images/recipes/lincolnshire-sausage-fry-up/square-1x1.webp",
+    "ogCard": "/images/og/lincolnshire-sausage-fry-up.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Lincolnshire Sausage Fry-Up cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/lincolnshire-sausage-fry-up/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

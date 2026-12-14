@@ -1,0 +1,209 @@
+{
+  "id": "063",
+  "slug": "oven-baked-british-back-bacon",
+  "status": "published",
+  "titleEn": "Oven-Baked British Back Bacon",
+  "titleRegional": "Oven Back Bacon",
+  "pronunciationEn": "[oven-baked british back bacon (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full English home and caff breakfast cookery (England (Traditional Caff & Farmhouse)), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The batch method: a whole tray of back bacon rashers baked in a hot oven, flat and simultaneous, no turning, no curling, and no spitting pan to watch.  For two rashers the pan wins; for six or more the oven is the professional's answer — the same flat, evenly rendered result the café griddle produces, produced passively while everything else on the plate cooks.",
+  "headnote": "The batch method: a whole tray of back bacon rashers baked in a hot oven, flat and simultaneous, no turning, no curling, and no spitting pan to watch. For two rashers the pan wins; for six or more the oven is the professional's answer — the same flat, evenly rendered result the café griddle produces, produced passively while everything else on the plate cooks. The technique is the rack-or-tray decision and the timing: 200 °C for 15–18 minutes gives glassy fat and a rosy eye; a rack above the tray drains the fat away for the leaner plate, the bare tray lets the rashers baste in it for the classic one.",
+  "course": "sausages-bacon-and-puddings",
+  "legacyCategory": "proteins",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [],
+  "timings": {
+    "prepMinutes": 2,
+    "cookMinutes": 18,
+    "passiveMinutes": 0,
+    "totalMinutes": 20
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Oven / Fan Setting",
+      "celsius": 200,
+      "fanCelsius": 180,
+      "fahrenheit": 400,
+      "note": "Gas Mark 6 · preheat heavy baking trays thoroughly."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The bacon",
+      "items": [
+        {
+          "metricQty": 600,
+          "metricUnit": "g",
+          "usQty": 21.2,
+          "usUnit": "oz",
+          "item": "rashers smoked or unsmoked back bacon, at room temperature — thick-cut, about 50 g a rasher",
+          "prepNote": "12 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Optional lean-draining set-up",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "wire rack over a foil-lined baking tray",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To finish",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "freshly cracked black pepper (about 20 grinds)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "The rendered fat — expect 40–60 g — saved, strained through a fine sieve into a jar",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Lay and season",
+      "instruction": "Rashers onto the hot tray (or rack over it), barely apart, in one layer. Pepper over each — no salt needed; the cure has it. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "sensoryCue": "every rasher lies flat and unoverlapped, and the tray went into a fully preheated oven with a faint sizzle audible in the first minute. No sizzle means the oven is not ready."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Bake 15–18 minutes, without turning",
+      "instruction": "Bake until the fat has rendered glassy-amber at the edges and the meaty eye is just-set and rosy. Peek at 15; stretched-cured bacon may want the full 18.",
+      "sensoryCue": "the fat is translucent amber and crisp at its thinnest, the eye is plump and rosy-pink (not grey — grey means overdone), and each rasher has shrunk by roughly a quarter. The tray (unracked) holds a shallow film of rendered fat that the rashers' undersides have fried in — the pan-fried result, achieved horizontally."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Drain 1 minute and serve",
+      "instruction": "Lift the rashers to kitchen paper for 60 seconds — just long enough for the surface fat to stop glistening wet — then plate or hold. Pour the tray's fat through a strainer into a jar.",
+      "sensoryCue": "the eating test: the fat's edge shatters, the eye chews juicy and rosy, and the rasher has the café griddle's flat, even character. The saved fat, jarred and refrigerated, is next weekend's fried bread and eggs cooking medium — the fat economy's long-term storage."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Pale, flabby rashers",
+      "rootCause": "Cold oven start, overlapped, or under-timed",
+      "immediateFix": "Full preheat, one layer, the full 15–18 minutes"
+    },
+    {
+      "symptom": "Grey, dried eye",
+      "rootCause": "Over-baked or thin-stretched rashers",
+      "immediateFix": "Check at 15; thick-cut for the oven method"
+    },
+    {
+      "symptom": "Burnt fat edges",
+      "rootCause": "Oven runs hot or cure sugar-heavy",
+      "immediateFix": "Drop 10 °C; fan ovens watch the back row"
+    },
+    {
+      "symptom": "Uneven browning",
+      "rootCause": "Tray warped or hot spots",
+      "immediateFix": "Rotate the tray once at 10 minutes"
+    }
+  ],
+  "chefTips": [
+    "the oven renders bacon more gently than the pan because the heat surrounds rather than strikes: the eye stays rosier at the same doneness of fat, which is why the baked rasher is the better choice for a crowd and the pan's for a quick two. The one variable that ruins it is the tray's cold ",
+    "Cold tray, lined, into a COLD oven — or a hot one? The hot one. Preheat fully to 200 °C (fan 180 °C): a cold start renders slowly and steams; the hot start seizes the meat's surface flat and renders the fat in waves. Ten minutes of preheat, no more needed.",
+    "Space the rashers barely apart — they can touch at the edges (they shrink) but not overlap. Overlapped rashers steam where they touch and leave pale, flabby patches.",
+    "Rack for lean (fat drips below, drier chew), bare tray for classic (the rasher bastes in its own fat, glossier finish). The tray's fond and fat are the fried-egg stage's inheritance either way."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "butcherSpecKey": "dry-cured-back-bacon",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/oven-baked-british-back-bacon/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/oven-baked-british-back-bacon/hero-16x9.webp",
+    "card4x3": "/images/recipes/oven-baked-british-back-bacon/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/oven-baked-british-back-bacon/card-4x3.webp",
+    "square1x1": "/images/recipes/oven-baked-british-back-bacon/square-1x1.webp",
+    "ogCard": "/images/og/oven-baked-british-back-bacon.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Oven-Baked British Back Bacon cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/oven-baked-british-back-bacon/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

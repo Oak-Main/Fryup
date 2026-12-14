@@ -1,0 +1,279 @@
+{
+  "id": "034",
+  "slug": "full-english-breakfast-burrito",
+  "status": "published",
+  "titleEn": "Full English Breakfast Burrito",
+  "titleRegional": "Breakfast Burrito",
+  "pronunciationEn": "[full english breakfast burrito (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Modern British Caff home and caff breakfast cookery (London Street Markets), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "Full English Breakfast Burrito (Modern British Caff, London Street Markets) cooks in 30 minutes (10 min prep, 20 min cook) using dual UK metric and US imperial precision with UK FSA thermal checks.",
+  "headnote": "The full English crossed with the breakfast burrito: every component of the classic plate — sausage, bacon, black pudding, beans, egg, mushroom, tomato — wrapped in a tortilla and toasted until the package seals itself into a crisp, one-handed cylinder. The British-American hybrid that market stalls and festival breakfast vans worked out years ago, and the home version is better: the beans go in reduced-thick so they don't soak the wrap, the eggs are scrambled dry-ish instead of fried, and the whole thing finishes in a hot dry pan until the tortilla's surface crackles. This is the architecture of the full English applied to a different chassis — the components remain the components, the assembly is the new part.",
+  "course": "griddle-breads-farls-and-scones",
+  "legacyCategory": "modern-fry-ups",
+  "region": "vegetarian-vegan-and-modern-caff",
+  "countyOrigin": "London Street Markets",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Traditional British"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "passiveMinutes": 0,
+    "totalMinutes": 30
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The filling (one batch fills 2 wraps)",
+      "items": [
+        {
+          "metricQty": 160,
+          "metricUnit": "g",
+          "usQty": 5.6,
+          "usUnit": "oz",
+          "item": "pork sausages, skins removed, meat rolled into 4 mini-balls",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "rashers smoked bacon, chopped into bite pieces",
+          "prepNote": "3 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "black pudding",
+          "prepNote": "crumbled into large chunks",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 220,
+          "metricUnit": "g",
+          "usQty": 7.8,
+          "usUnit": "oz",
+          "item": "large eggs, beaten with 2 g salt",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "baked beans",
+          "prepNote": "simmered 5 minutes to thicken",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "chestnut mushrooms",
+          "prepNote": "sliced",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 120,
+          "metricUnit": "g",
+          "usQty": 4.2,
+          "usUnit": "oz",
+          "item": "tomato, deseeded and diced, juices discarded",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "mature Cheddar",
+          "prepNote": "grated",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The wraps",
+      "items": [
+        {
+          "metricQty": 60,
+          "metricUnit": "g",
+          "usQty": 2.1,
+          "usUnit": "oz",
+          "item": "large flour tortillas",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 0.35,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "for the final toasting",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Brown breakfast sauce, 2 tsp (10 ml) per burrito",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Cook the meats in sequence in one pan",
+      "instruction": "— the fat economy in miniature. Brown the sausage balls 6–7 minutes over medium heat, then add the bacon pieces for 4 minutes, then the black pudding chunks for a final 3 minutes, each cooking in what rendered before. Lift to a plate. The sausagemeat is done at 71 °C (160 °F). Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "timerMinutes": 7,
+      "sensoryCue": "all three meats browned and cooked, the pan carrying a slick of layered fat."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "The eggs in the same pan, then the filling's assembly",
+      "instruction": "Pour the beaten eggs into the pan's fat over medium-low, scramble softly 2 minutes until barely set and still glossy, and tip onto the meat plate to stop the cooking. Wipe the pan, add a film of the butter, and quickly sauté the mushrooms 3 minutes until browned.",
+      "timerMinutes": 2,
+      "sensoryCue": "the eggs are soft-set curds (they'll finish in the wrap); the mushrooms are browned, not grey."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Build and roll",
+      "instruction": "Warm each tortilla 15 seconds in a dry pan (or 10 seconds in the microwave) until flexible. Down the centre of each, layer: half the beans in a compact line, then eggs, meats, mushrooms, diced tomato, cheese, and a stripe of brown sauce. Fold in the two sides, then roll tightly from the bottom, tucking as you go — a firm cylinder, seam-side down.",
+      "sensoryCue": "the wrap is a tight, even cylinder with the filling 2 cm from every edge, the seam underneath, nothing leaking. It should feel like a solid tube, not a soft parcel."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Toast to seal — 3 minutes",
+      "instruction": "Melt the remaining butter in the wiped pan over medium heat and toast each burrito seam-side down 1–2 minutes until the seam seals and the underside is crisp and blistered gold, then roll to toast every face, about 1 minute more. Rest 1 minute, then halve on the diagonal.",
+      "timerMinutes": 2,
+      "sensoryCue": "the outside is crisp and mottled gold, holding its shape at the halves, and the first cut shows the full English in cross-section — egg, sausage, bacon, black pudding, beans, the works — every layer holding its place."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Burrito burst in the pan",
+      "rootCause": "Overfilled or rolled loose",
+      "immediateFix": "Compact central stripe, tight roll, 2 cm clearance"
+    },
+    {
+      "symptom": "Soggy, tearing wrap",
+      "rootCause": "Wet beans or scalding filling",
+      "immediateFix": "Reduce the beans; rest the filling 5 minutes"
+    },
+    {
+      "symptom": "Falling apart when halved",
+      "rootCause": "Not toasted to seal",
+      "immediateFix": "The seam-side 2-minute toast is the glue"
+    },
+    {
+      "symptom": "Filling cold in the middle",
+      "rootCause": "Components cooked too far ahead",
+      "immediateFix": "Assembly within 5 minutes of cooking; the final toast re-heats through"
+    }
+  ],
+  "chefTips": [
+    "the compact-line layout is what makes the burrito sliceable and eatable: filling in a tight central stripe, edge-to-edge clearance of 2 cm, rolled tight enough that you could stand it on its end. A spread-out filling rolls into a loose, tearing wrap — the classic home failure.",
+    "Everything must be cooked and cooled slightly before wrapping. A scalding filling steams the tortilla mid-roll and bursts it in the pan. Five minutes' rest of the components is the difference.",
+    "Thicken the beans deliberately — simmer them 5 minutes until they mound on a spoon. Wet beans are the number-one burrito failure; their juice wicks straight through the wrap.",
+    "The eggs are scrambled, not fried, and pulled just before they look done — they finish cooking in the wrap's final toasting."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "butcherSpecKey": "cumberland-lincolnshire-sausages",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/full-english-breakfast-burrito/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/full-english-breakfast-burrito/hero-16x9.webp",
+    "card4x3": "/images/recipes/full-english-breakfast-burrito/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/full-english-breakfast-burrito/card-4x3.webp",
+    "square1x1": "/images/recipes/full-english-breakfast-burrito/square-1x1.webp",
+    "ogCard": "/images/og/full-english-breakfast-burrito.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Full English Breakfast Burrito cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/full-english-breakfast-burrito/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

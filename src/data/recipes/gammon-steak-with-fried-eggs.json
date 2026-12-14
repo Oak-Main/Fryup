@@ -1,0 +1,263 @@
+{
+  "id": "041",
+  "slug": "gammon-steak-with-fried-eggs",
+  "status": "published",
+  "titleEn": "Gammon Steak with Fried Eggs",
+  "titleRegional": "Gammon & Eggs",
+  "pronunciationEn": "[GAM-un stayk]",
+  "speechLang": "en-GB",
+  "etymologyNote": "From Norman-French gambon (cured hind pork leg), sliced thick and pan-seared with fried eggs across British farmhouse mornings (Somerset & West Country).",
+  "spoSummary": "The café's king-size plate: a thick, cured gammon steak seared to a mahogany crust, crowned with fried eggs whose yolks run into the meat's scoring, and — the classic trinity completed — grilled tomato or pineapple alongside.  Gammon is the breakfast meat that behaves like a steak: dense, salty-sweet from the cure, and almost impossible to ruin, which makes it the most confident plate on any fry-up menu.",
+  "headnote": "The café's king-size plate: a thick, cured gammon steak seared to a mahogany crust, crowned with fried eggs whose yolks run into the meat's scoring, and — the classic trinity completed — grilled tomato or pineapple alongside. Gammon is the breakfast meat that behaves like a steak: dense, salty-sweet from the cure, and almost impossible to ruin, which makes it the most confident plate on any fry-up menu. The technique is simpler than its reputation: a hot pan, a short sear each side, and the small professional touches — scoring the fat rind so it crisps instead of buckling, and resting the steak while the eggs fry in the rendered ham fat.",
+  "course": "sausages-bacon-and-puddings",
+  "legacyCategory": "proteins",
+  "region": "west-country-and-cornish",
+  "countyOrigin": "Somerset & West Country",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Mustard",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 5,
+    "cookMinutes": 15,
+    "passiveMinutes": 0,
+    "totalMinutes": 20
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Fresh Boil Brew Temp",
+      "celsius": 99,
+      "fahrenheit": 210,
+      "note": "Rest kettle 20 seconds off click; never re-boil stale water."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The gammon",
+      "items": [
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 8.8,
+          "usUnit": "oz",
+          "item": "gammon steaks, about 1.5–2 cm thick",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 0.3,
+          "usUnit": "tbsp",
+          "item": "neutral oil (gammon renders plenty of its own)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Optional glaze: 15 g honey and 5 g wholegrain mustard, mixed",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    },
+    {
+      "group": "The eggs and plate",
+      "items": [
+        {
+          "metricQty": 220,
+          "metricUnit": "g",
+          "usQty": 7.8,
+          "usUnit": "oz",
+          "item": "large eggs",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "g",
+          "usQty": 0.53,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "only if the gammon's fat runs short",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "pineapple rings or 2 large tomato halves, for the grill",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To serve",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Fried bread or chips (about 200 g), peas (100 g), or the full English's supporting cast",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Brown breakfast sauce; tomato ketchup for the chips",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Sear the gammon, 4 minutes a side",
+      "instruction": "Heat the oil in a heavy pan over medium-high until shimmering. Lay in the steaks and sear undisturbed 4 minutes — the underside will go deep mahogany and the fat's crosshatch will begin to crisp and render. Turn and sear 3–4 minutes more.",
+      "timerMinutes": 4,
+      "sensoryCue": "both faces are deeply browned with dark caramelised edges, the scored fat is golden and crisping at its cuts, and an instant-read probe into the thickest point reads 65–68 °C — cured meat is fully safe at lower temperatures than fresh pork, and this range keeps it juicy. Past 75 °C it tightens and dries; pull at the probe's first reading in range."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "The optional glaze, 60 seconds",
+      "instruction": "If glazing, brush the honey-mustard over the top face of each steak and flip once more for 30 seconds a side — the sugars catch quickly and turn the crust lacquered and glossy.",
+      "sensoryCue": "the glaze has darkened to a shine without blackening — honey burns in seconds, so this is a brush-flip-flip-and-out move, never a simmer."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Rest the steak; eggs in the ham fat",
+      "instruction": "Move the steaks to warm plates to rest — 3 minutes, during which the meat's juices redistribute and the eggs cook. Tilt the pan and check the rendered fat: you want 2–3 mm. Crack in the eggs and fry-baste 2–3 minutes to the butter-basted master's spec — set whites, lace edges, liquid yolks — adding the butter only if the ham's fat runs short.",
+      "timerMinutes": 3,
+      "sensoryCue": "the eggs fry in sweet-smoky gammon fat, whites fully set with gold fringes, yolks running. The rested steak, pressed gently, shows no flood of juice — it has kept its moisture inside."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "The classic landing",
+      "instruction": "Steak on the plate, eggs crowning it, grilled pineapple ring or tomato half alongside, pepper over the eggs. Fried bread or chips and peas to complete the café plate, sauces at the ready.",
+      "sensoryCue": "the eating test: the first cut through the steak meets a juicy, springy cure-sweet interior under that mahogany crust; the yolk breaks and runs into the scoring; the pineapple's sharp-sweet bite resets between forkfuls. The plate is enormous and entirely coherent."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Steak curled and buckled",
+      "rootCause": "Rind unscored, or pan too cool",
+      "immediateFix": "The crosshatch score; a properly shimmering pan"
+    },
+    {
+      "symptom": "Grey, steaming steak",
+      "rootCause": "Wet surface or crowded pan",
+      "immediateFix": "Pat dry; one steak at a time if the pan is small"
+    },
+    {
+      "symptom": "Tough, dry meat",
+      "rootCause": "Overcooked past 75 °C",
+      "immediateFix": "The probe at 65–68 °C; cured meat forgives low, not high"
+    },
+    {
+      "symptom": "Glaze burnt black",
+      "rootCause": "Simmered rather than flashed",
+      "immediateFix": "Brush-and-flip only, 30 seconds a side, pan off between"
+    }
+  ],
+  "chefTips": [
+    "the 65–68 °C target confuses cooks who have internalised fresh pork's 71 °C-plus rule, and the distinction matters: gammon is cured, and curing is a preserve-and-tenderise process that changes both the safety floor and the texture curve. Fresh pork at 65 °C is dangerously underdone; cured ",
+    "gammon fat is the sweetest of all the breakfast fats — the cure's sugars render into it — and eggs cooked in it taste of honey-smoke without any honey at all. This is the fat economy at its most generous: the steak seasons the eggs, the eggs sauce the steak, and the brown sauce on the side",
+    "Score the fat rind in a crosshatch — cuts about 5 mm apart through the fat to the flesh line. Untreated rind buckles and curls, lifting the steak off the pan; scored rind crisps flat and bastes the meat as it melts.",
+    "Room temperature and dry: 15 minutes out of the fridge, patted dry on both faces. Wet gammon steams grey; dry gammon sears mahogany."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/gammon-steak-with-fried-eggs/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/gammon-steak-with-fried-eggs/hero-16x9.webp",
+    "card4x3": "/images/recipes/gammon-steak-with-fried-eggs/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/gammon-steak-with-fried-eggs/card-4x3.webp",
+    "square1x1": "/images/recipes/gammon-steak-with-fried-eggs/square-1x1.webp",
+    "ogCard": "/images/og/gammon-steak-with-fried-eggs.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Gammon Steak with Fried Eggs cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/gammon-steak-with-fried-eggs/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

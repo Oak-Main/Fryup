@@ -1,0 +1,310 @@
+{
+  "id": "050",
+  "slug": "homemade-cumberland-sausage-ring",
+  "status": "published",
+  "titleEn": "Homemade Cumberland Sausage Ring",
+  "titleRegional": "Cumberland Ring",
+  "pronunciationEn": "[KUM-buh-lund SOS-ij fry-up]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Protected Cumbrian coarse-cut pork sausage seasoned with black pepper and nutmeg since 16th-century Whitehaven spice-port trade (England (Traditional Caff & Farmhouse)).",
+  "spoSummary": "The coil made at home: the county's famous peppered sausage, seasoned generously, packed into natural casing, and coiled into the single unbroken spiral the traditional Cumberland is sold as.  This is the Lincolnshire master's sibling record — the same coarse-chop technique, the same overnight rest — with Cumberland's different soul: no herbs at all, a heavy black-pepper hand, and the rusk cut back so the pepper and pork carry the ring alone.",
+  "headnote": "The coil made at home: the county's famous peppered sausage, seasoned generously, packed into natural casing, and coiled into the single unbroken spiral the traditional Cumberland is sold as. This is the Lincolnshire master's sibling record — the same coarse-chop technique, the same overnight rest — with Cumberland's different soul: no herbs at all, a heavy black-pepper hand, and the rusk cut back so the pepper and pork carry the ring alone. The ring format is the recipe's finale and its trickiest five minutes: the casing is stuffed as one long rope and then coiled on the tray, the end tucked beneath. It cooks as a spiral in the pan (the Cumberland fry-up master's method) and cuts into wedges at the table — the breakfast sausage as a centrepiece rather than a link.",
+  "course": "sausages-bacon-and-puddings",
+  "legacyCategory": "proteins",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Traditional British"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 30,
+    "cookMinutes": 25,
+    "passiveMinutes": 60,
+    "totalMinutes": 115
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 1,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The meat",
+      "items": [
+        {
+          "metricQty": 700,
+          "metricUnit": "g",
+          "usQty": 24.7,
+          "usUnit": "oz",
+          "item": "pork shoulder",
+          "prepNote": "cut into 2 cm chunks, partially frozen",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "pork belly or fatty pork",
+          "prepNote": "cut into 2 cm chunks, partially frozen",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The seasoning — Cumberland's plain-bold signature",
+      "items": [
+        {
+          "metricQty": 8,
+          "metricUnit": "g",
+          "usQty": 0.28,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "coarsely cracked black pepper (cracked",
+          "prepNote": "not ground, the visible, biting flecks are the county's trademark)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "ground white pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "ground mace",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 0.5,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "ground nutmeg",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "No herbs. None. This is the recipe's line in the sand.",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    },
+    {
+      "group": "The binder",
+      "items": [
+        {
+          "metricQty": 40,
+          "metricUnit": "g",
+          "usQty": 1.4,
+          "usUnit": "oz",
+          "item": "rusk or fine dry breadcrumbs (less than the Lincolnshire",
+          "prepNote": "a drier, meatier mix)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 70,
+          "metricUnit": "ml",
+          "usQty": 0.3,
+          "usUnit": "cup",
+          "item": "cold water",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The casing",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "length natural hog casing (about 1.5 metres), soaked and flushed",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "A pinch of flour, for the tray",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Chop coarse",
+      "instruction": "Pulse the chilled pork in two batches to distinct 3–4 mm flecks — coarse gravel, never paste — and combine in the chilled bowl. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "sensoryCue": "visible meat grain, matte and separate. The Cumberland is the coarsest of the county sausages; when in doubt, pulse less."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Season, bind, test-fry",
+      "instruction": "Scatter the salt, both peppers, mace, and nutmeg over the meat; toss. Sprinkle the rusk, add the water gradually while working by hand 1–2 minutes to sticky cohesion. Fry the test patty 3 minutes and taste.",
+      "timerMinutes": 2,
+      "sensoryCue": "the patty reads pepper-forward — a genuine, building warmth — with the pork's sweetness under it and no herb in sight. The pepper should be the first and the last thing you notice; if it whispers, add a gram. The test-fry is the recipe's only opportunity to correct it."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Stuff as one rope",
+      "instruction": "Fit the casing onto the nozzle and feed the mixture through steadily, guiding with two fingers, filling the casing evenly — plump with a little give, never taut — into a single long rope. Do not twist links; the rope is the product.",
+      "sensoryCue": "an even, plump rope with consistent diameter along its length, no bulges or air pockets (prick any air bubbles with a pin and press gently). The casing should feel like a full sausage at every point, with the same finger-pressure give throughout."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Coil the ring",
+      "instruction": "On the floured tray, coil the rope into a flat spiral, starting from the outside and working in, tucking both ends beneath the coil. The spiral should sit compact and self-supporting — about 18–20 cm across — with each ring just touching, not compressed.",
+      "sensoryCue": "a neat, flat spiral that holds its shape on the tray, ends hidden beneath, no ring pinched thin. The coil's geometry is the presentation; a slack, wandering rope is a link sausage that lost its nerve."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "Overnight rest, uncovered, in the fridge",
+      "instruction": "— 12–24 hours for the seasoning to marry and the casing to dry. Then cook whole, as the Cumberland fry-up directs: medium-low, 8 minutes a side, two spatulas for the turn, probed to 71 °C at the thickest ring.",
+      "timerMinutes": 8,
+      "sensoryCue": "the cooked ring is deeply browned on both faces, holds its spiral at the lift, and cuts into clean wedges showing the coarse, pepper-flecked interior. The ends, once tucked, have sealed themselves into the coil."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "The rope smeared into paste",
+      "rootCause": "Warm meat or over-pulsing",
+      "immediateFix": "The 45-minute freeze; fewer pulses — rescue is a 15-minute re-chill"
+    },
+    {
+      "symptom": "Ring burst its casing in the pan",
+      "rootCause": "Overstuffed taut or heat too high",
+      "immediateFix": "Fill with give; medium-low and the fry-up master's patience"
+    },
+    {
+      "symptom": "The coil fell apart on the turn",
+      "rootCause": "Ends untucked or rings not touching",
+      "immediateFix": "Both ends beneath; a compact spiral that supports itself"
+    },
+    {
+      "symptom": "Pepper lost in cooking",
+      "rootCause": "Ground pepper used, or shy measure",
+      "immediateFix": "Cracked flakes and the full 5 g — the test-fry is the check"
+    }
+  ],
+  "chefTips": [
+    "Cumberland's seasoning sheet is a lesson in subtraction: where the Lincolnshire builds identity with sage and the Toulouse with garlic and wine, the Cumberland strips back until only pepper and pork remain, and then doubles the pepper. The lesson transfers: a recipe's character can come fr",
+    "the ring's fat content is doing quiet structural work that links only imitate: the coil cooks as one connected piece, and the inner rings shield each other from the pan's direct heat, which is why the centre of a cooked ring is reliably juicier than any individual link from the same batch.",
+    "Crack the pepper properly: whole peppercorns crushed under a pan or pulse-cracked in a spice grinder to coarse flakes. Pre-ground pepper disappears into the meat; cracked pepper stays as the flecks you see and feel in a true Cumberland.",
+    "The 45-minute partial freeze on the meat, the cold bowl, the cold hands — the Lincolnshire master's whole cold doctrine, restated. Cumberland's drier mix smears even more readily than its sibling's."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "butcherSpecKey": "cumberland-lincolnshire-sausages",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/homemade-cumberland-sausage-ring/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/homemade-cumberland-sausage-ring/hero-16x9.webp",
+    "card4x3": "/images/recipes/homemade-cumberland-sausage-ring/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/homemade-cumberland-sausage-ring/card-4x3.webp",
+    "square1x1": "/images/recipes/homemade-cumberland-sausage-ring/square-1x1.webp",
+    "ogCard": "/images/og/homemade-cumberland-sausage-ring.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Homemade Cumberland Sausage Ring cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/homemade-cumberland-sausage-ring/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

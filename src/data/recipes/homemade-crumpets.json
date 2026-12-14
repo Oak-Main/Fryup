@@ -1,0 +1,239 @@
+{
+  "id": "049",
+  "slug": "homemade-crumpets",
+  "status": "published",
+  "titleEn": "Homemade Crumpets",
+  "titleRegional": "Homemade Crumpets",
+  "pronunciationEn": "[HOHM-mayd KRUM-pits]",
+  "speechLang": "en-GB",
+  "etymologyNote": "From 17th-century English crompid cake (curled griddle cake), evolved in Victorian bakeries into ring-cooked yeast butter wells (British & Irish Griddle Houses).",
+  "spoSummary": "Homemade Crumpets (Ulster Fry, British & Irish Griddle Houses) cooks in 155 minutes (75 min prep, 20 min cook, 60 min rest) using dual UK metric and US imperial precision with UK FSA thermal checks.",
+  "headnote": "The crumpet — Britain's griddle cake with holes, the breakfast plate's spongiest, most butter-absorbent member — is a yeasted batter cooked in rings on a griddle until the top sets to a field of tiny craters that drink butter and honey with a thirst no toast can match. The store-bought version runs a distant second to the fresh, and the homemade crumpet's technique is a thin batter (yeast-thinned, not dough-thick) and the ring's patience: the crumpet cooks on one side only, its top setting in the batter's own steam, and the holes — the crumpet's entire identity — form as the batter's moisture escapes through the setting surface.",
+  "course": "griddle-breads-farls-and-scones",
+  "legacyCategory": "potatoes-&-breads",
+  "region": "ulster-fry",
+  "countyOrigin": "British & Irish Griddle Houses",
+  "difficulty": "Moderate",
+  "dietaryTags": [
+    "Vegetarian"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Milk"
+  ],
+  "timings": {
+    "prepMinutes": 75,
+    "cookMinutes": 20,
+    "passiveMinutes": 60,
+    "totalMinutes": 155
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 10,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The batter",
+      "items": [
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 8.8,
+          "usUnit": "oz",
+          "item": "strong white bread flour",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "ml",
+          "usQty": 0.85,
+          "usUnit": "cup",
+          "item": "warm milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "ml",
+          "usQty": 0.42,
+          "usUnit": "cup",
+          "item": "warm water",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 7,
+          "metricUnit": "g",
+          "usQty": 0.25,
+          "usUnit": "oz",
+          "item": "instant yeast",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "g",
+          "usQty": 0.11,
+          "usUnit": "oz",
+          "item": "baking powder (added after the rise)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Stage 1",
+      "instruction": "The batter and its rise. The flour, milk, water, yeast, sugar, and salt whisked to a smooth, thin batter (the consistency of thick pancake batter — it should ribbon off the whisk); covered and risen in a warm place 1 hour until bubbly and slightly foamy on top. a third) and the surface carries a beer-like foam of yeast bubbles — the rise is the crumpet's architecture, and the baking powder is stirred in now (deflating the batter slightly, which is correct).",
+      "sensoryCue": "the batter has visibly risen (by about"
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Stage 2",
+      "instruction": "The griddle cook — one side only. The buttered rings on the medium-low griddle; a ladle of batter poured into each ring to about 1 cm depth; and the crumpets cooked 6–8 minutes undisturbed, until the top surface has set from wet batter to a dry, hole-pocked surface and the edges have pulled slightly from the rings. glossy wet batter to a matte, crater-pocked landscape — the holes, the crumpet's entire reason for existence, have formed as the batter's moisture escaped through the setting surface. The bottom face is deep golden.",
+      "timerMinutes": 8,
+      "sensoryCue": "the top surface has transformed from"
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Stage 3",
+      "instruction": "The release and the service. The ring lifted (the crumpet slides free), the crumpet transferred to a cooling rack for 2 minutes (it finishes setting), and served toasted — the fresh crumpet is good, but the toasted crumpet is the tradition: 2–3 minutes under the grill or in the toaster, until the holes' edges crisp and the interior steams. at the hole edges, the interior is soft and steaming, and the butter applied generously disappears into the holes' landscape in seconds — the crumpet's signature absorption, the reason it exists.",
+      "timerMinutes": 2,
+      "sensoryCue": "the toasted crumpet's surface is crisp"
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Dense flat tops with zero signature holes",
+      "rootCause": "Batter was too thick to let CO2 bubbles break through the surface.",
+      "immediateFix": "Whisk in 1–2 tbsp warm water until batter pours like heavy pouring cream before next batch."
+    },
+    {
+      "symptom": "Batter leaking underneath griddle rings",
+      "rootCause": "Griddle was too cool on contact or rings sat slightly warped.",
+      "immediateFix": "Preheat heavy cast iron to 165 °C and press oiled stainless rings flat for 30s after pouring."
+    },
+    {
+      "symptom": "Scorched dark bottoms with raw gummy tops",
+      "rootCause": "Hob heat ran above 180 °C before bubbles finished setting.",
+      "immediateFix": "Drop heat to low-medium so crumpets cook steadily for 6–7 minutes until matte on top."
+    }
+  ],
+  "chefTips": [
+    "the one-side cook is the crumpet's defining difference from a pikelet or a drop scone: a crumpet is never flipped — the top sets in its own steam rather than on the griddle, which is why the top carries the holes and the bottom carries the crust. The ring's patience (6–8 minutes at medium-",
+    "The rings: 8–9 cm metal rings, well-buttered — crumpet",
+    "rings or egg rings, both work. The batter is too thin to",
+    "hold a free-form shape on the griddle."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "butcherSpecKey": "tattie-scones-and-ulster-farls",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Foaming Yeast & Bicarb Batter",
+      "tempC": 28,
+      "tempF": 82,
+      "textureCue": "Active yeast proofed 45 min, then warmed bicarb whisked in to spark micro-bubbles.",
+      "imageAvif": "/images/process/homemade-crumpets/stage-1.avif",
+      "imageWebp": "/images/process/homemade-crumpets/stage-1.webp",
+      "alt": "Stage 1 aerated yeast and bicarbonate crumpet batter"
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "165 °C Oiled Rings & Bubble Burst",
+      "tempC": 165,
+      "tempF": 329,
+      "textureCue": "Cooked strictly one-sided in 9 cm steel rings until tunnels burst matte across top.",
+      "imageAvif": "/images/process/homemade-crumpets/stage-2.avif",
+      "imageWebp": "/images/process/homemade-crumpets/stage-2.webp",
+      "alt": "Stage 2 crumpet holes bursting open inside griddle rings"
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Cratered Top & Quick Grill Toast",
+      "tempC": 210,
+      "tempF": 410,
+      "textureCue": "Rings slip free cleanly; pale cratered top toasted lightly to hold melted butter.",
+      "imageAvif": "/images/process/homemade-crumpets/stage-3.avif",
+      "imageWebp": "/images/process/homemade-crumpets/stage-3.webp",
+      "alt": "Stage 3 finished homemade crumpets flooded with melted butter"
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/homemade-crumpets/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/homemade-crumpets/hero-16x9.webp",
+    "card4x3": "/images/recipes/homemade-crumpets/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/homemade-crumpets/card-4x3.webp",
+    "square1x1": "/images/recipes/homemade-crumpets/square-1x1.webp",
+    "ogCard": "/images/og/homemade-crumpets.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Homemade Crumpets cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/homemade-crumpets/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

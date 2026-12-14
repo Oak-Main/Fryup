@@ -1,0 +1,281 @@
+{
+  "id": "047",
+  "slug": "homemade-british-style-baked-beans",
+  "status": "published",
+  "titleEn": "Homemade British-Style Baked Beans",
+  "titleRegional": "Homemade Baked Beans",
+  "pronunciationEn": "[homemade british-style baked beans (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Adopted into everyday British caff culture in the early 1900s as savoury tomato-sauced haricot beans paired with buttered toast (England (Traditional Caff & Farmhouse)).",
+  "spoSummary": "The honest upgrade to the Heinz can: navy beans simmered in a tomato-molasses sauce that runs closer to the British standard than the American Boston baked bean — sweeter, saucier, and less smoky — and seasoned with the quiet depth that the café's beans carry.  This master is the from-scratch version the full English master already named as its beans component, written at the bean pot's own scale.",
+  "headnote": "The honest upgrade to the Heinz can: navy beans simmered in a tomato-molasses sauce that runs closer to the British standard than the American Boston baked bean — sweeter, saucier, and less smoky — and seasoned with the quiet depth that the café's beans carry. This master is the from-scratch version the full English master already named as its beans component, written at the bean pot's own scale. Grounded in the Full English breakfast canon (England (Traditional Caff & Farmhouse)), this formulation balances cast-iron heat control, clear dual UK metric and US imperial measurements, and practical expat pantry notes so home cooks anywhere deliver proper British caff texture without guesswork.",
+  "course": "beans-tomatoes-mushrooms-and-sauces",
+  "legacyCategory": "eggs-&-vegetables",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Mustard",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 45,
+    "passiveMinutes": 0,
+    "totalMinutes": 55
+  },
+  "temperatures": [
+    {
+      "label": "Oven / Fan Setting",
+      "celsius": 200,
+      "fanCelsius": 180,
+      "fahrenheit": 400,
+      "note": "Gas Mark 6 · preheat heavy baking trays thoroughly."
+    }
+  ],
+  "yield": {
+    "baseServings": 600,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The beans",
+      "items": [
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14.1,
+          "usUnit": "oz",
+          "item": "dried navy beans (or cannellini)",
+          "prepNote": "soaked overnight",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1000,
+          "metricUnit": "ml",
+          "usQty": 4.2,
+          "usUnit": "cups",
+          "item": "water",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "onion, finely diced",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "tomato paste",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14.1,
+          "usUnit": "oz",
+          "item": "canned crushed tomatoes",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 60,
+          "metricUnit": "g",
+          "usQty": 2.1,
+          "usUnit": "oz",
+          "item": "molasses or treacle",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 40,
+          "metricUnit": "g",
+          "usQty": 1.4,
+          "usUnit": "oz",
+          "item": "brown sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "cider vinegar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "English mustard powder",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "fine sea salt; 2 g black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "bay leaf",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Stage 1",
+      "instruction": "The long simmer. The drained beans, water, onion, bay, and a pinch of salt in a pot at the murmur — 45 minutes to 1 hour until the beans are fully tender. core — the olla master's law, inherited without amendment.",
+      "timerMinutes": 45,
+      "sensoryCue": "a bean crushes creamy with no chalky"
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Stage 2",
+      "instruction": "The sauce's build. The tomato paste, crushed tomatoes, molasses, sugar, vinegar, mustard, salt, and pepper stirred into the tender beans; the pot returned to the murmur, uncovered, 20–30 minutes until the sauce has thickened to a glossy, spoon-coating consistency. the beans hold as one dark, glossy mass — the British bean runs saucier and sweeter than the American, and the molasses' depth is the flavour's backbone.",
+      "timerMinutes": 30,
+      "sensoryCue": "the sauce coats a spoon heavily and"
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Stage 3",
+      "instruction": "Serve hot with the full English, on toast, or as the component the café table expects. with the molasses' depth and the mustard's bite — the breakfast bean, made honest.",
+      "sensoryCue": "the first spoonful runs sweet-savory"
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Sauce tastes cloyingly sweet like US BBQ beans",
+      "rootCause": "Too much molasses or dark brown sugar added to the tomato base.",
+      "immediateFix": "Balance with 1 tsp cider vinegar, cracked black pepper, and a pinch of fine sea salt."
+    },
+    {
+      "symptom": "Split burst haricot bean skins",
+      "rootCause": "Pot boiled hard instead of bare simmering.",
+      "immediateFix": "Hold strictly at a lazy bubble (92 °C) and stir gently from the bottom with a wooden spoon."
+    },
+    {
+      "symptom": "Thin watery tomato sauce running across plate",
+      "rootCause": "Pot remained covered during the final 10 minutes.",
+      "immediateFix": "Simmer uncovered 5–8 min and swirl in 10 g cold butter off heat for glossy body."
+    }
+  ],
+  "chefTips": [
+    "the British-vs-Boston distinction: the American baked bean runs pork-fat and brown-sugar forward with a smoky depth; the British version runs tomato-sauce forward with a molasses sweetness and a mustard-sharp background that the Heinz can carries as its signature. This recipe leans British",
+    "The overnight soak is the bean canon's law — navy beans",
+    "from dry take the full simmer; canned beans (the honest",
+    "shortcut) cut the cooking to 30 minutes and the depth by"
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "butcherSpecKey": "british-beans-and-brown-sauce",
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Tender Haricot & Savoury Tomato",
+      "tempC": 100,
+      "tempF": 212,
+      "textureCue": "Small haricot beans paired with passata, cider vinegar, and smoked paprika (not molasses).",
+      "imageAvif": "/images/process/homemade-british-style-baked-beans/stage-1.avif",
+      "imageWebp": "/images/process/homemade-british-style-baked-beans/stage-1.webp",
+      "alt": "Stage 1 haricot beans and savoury tomato base prep"
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Uncovered Glossy Sauce Reduction",
+      "tempC": 92,
+      "tempF": 198,
+      "textureCue": "Bare simmer thickens sauce to coat the back of a spoon without splitting skins.",
+      "imageAvif": "/images/process/homemade-british-style-baked-beans/stage-2.avif",
+      "imageWebp": "/images/process/homemade-british-style-baked-beans/stage-2.webp",
+      "alt": "Stage 2 gentle reduction of homemade British baked beans"
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Velvet Savoury Glaze & Butter Fold",
+      "tempC": 88,
+      "tempF": 190,
+      "textureCue": "Stands proud beside sausages and toast with bright tangy tomato-pepper finish.",
+      "imageAvif": "/images/process/homemade-british-style-baked-beans/stage-3.avif",
+      "imageWebp": "/images/process/homemade-british-style-baked-beans/stage-3.webp",
+      "alt": "Stage 3 finished glossy homemade British baked beans"
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/homemade-british-style-baked-beans/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/homemade-british-style-baked-beans/hero-16x9.webp",
+    "card4x3": "/images/recipes/homemade-british-style-baked-beans/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/homemade-british-style-baked-beans/card-4x3.webp",
+    "square1x1": "/images/recipes/homemade-british-style-baked-beans/square-1x1.webp",
+    "ogCard": "/images/og/homemade-british-style-baked-beans.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Homemade British-Style Baked Beans cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/homemade-british-style-baked-beans/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

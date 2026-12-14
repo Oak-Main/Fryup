@@ -1,0 +1,244 @@
+{
+  "id": "039",
+  "slug": "full-english-breakfast-toastie",
+  "status": "published",
+  "titleEn": "Full English Breakfast Toastie",
+  "titleRegional": "Full English Toastie",
+  "pronunciationEn": "[full english breakfast toastie (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Modern British Caff home and caff breakfast cookery (Modern British Caffs), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The full English sealed in bread and pressed until the crust crackles: sausage, bacon, egg, and brown sauce inside two buttered slices, toasted in a sandwich iron until the outside is crisp and the inside is a steamy, cohesive parcel.  It is the café counter's greatest contribution to the handheld breakfast — the toastie's geometry solving the fry-up's oldest problem, which is that a plate of components does not travel and a sandwich of components falls apart.",
+  "headnote": "The full English sealed in bread and pressed until the crust crackles: sausage, bacon, egg, and brown sauce inside two buttered slices, toasted in a sandwich iron until the outside is crisp and the inside is a steamy, cohesive parcel. It is the café counter's greatest contribution to the handheld breakfast — the toastie's geometry solving the fry-up's oldest problem, which is that a plate of components does not travel and a sandwich of components falls apart. The iron's press solves it by fusion: everything bonds to the bread, the bread bonds to itself, and the parcel eats in clean triangular halves. The technique is moisture management.",
+  "course": "griddle-breads-farls-and-scones",
+  "legacyCategory": "potatoes-&-breads",
+  "region": "vegetarian-vegan-and-modern-caff",
+  "countyOrigin": "Modern British Caffs",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Traditional British"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 12,
+    "passiveMinutes": 0,
+    "totalMinutes": 22
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 1,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The fillings",
+      "items": [
+        {
+          "metricQty": 80,
+          "metricUnit": "g",
+          "usQty": 2.8,
+          "usUnit": "oz",
+          "item": "pork sausage, skin removed, pressed into a flat patty",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.8,
+          "usUnit": "oz",
+          "item": "rasher back bacon",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 55,
+          "metricUnit": "g",
+          "usQty": 1.9,
+          "usUnit": "oz",
+          "item": "large egg",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "for the egg",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "(10 g) brown breakfast sauce",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The bread and butter",
+      "items": [
+        {
+          "metricQty": 140,
+          "metricUnit": "g",
+          "usQty": 4.9,
+          "usUnit": "oz",
+          "item": "thick slices white bread — thick enough to survive the press; supermarket \"toastie loaf\" exists for a reason",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "g",
+          "usQty": 0.53,
+          "usUnit": "oz",
+          "item": "salted butter",
+          "prepNote": "softened, half inside, half outside",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Cook the patty and bacon, 8 minutes",
+      "instruction": "Press the sausage meat into a flat patty the slice's size and cook over medium heat 4 minutes a side to browned and cooked through. Add the bacon for the final 3 minutes to glassy-fat, folding or trimming it to fit. The sausagemeat is done at 71 °C (160 °F). Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "timerMinutes": 4,
+      "sensoryCue": "patty dark-crusted and flat; bacon glassy and sized to the bread. Both cool for 2 minutes — scalding fillings steam the bread before the iron gets its turn."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "The firm scramble, 2 minutes",
+      "instruction": "Beat the egg with a pinch of salt and scramble it in the buttered pan over medium heat to small, fully-set curds — dry enough to sit on bread without weeping.",
+      "sensoryCue": "the curds hold together in a soft but dry mass; no gloss of liquid egg on the plate. Tip onto a saucer to stop the cooking."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Build the inside",
+      "instruction": "Butter one side of each slice (the outsides). Sauce the inner face of the bottom slice, then layer: patty, bacon, scramble, a second thin stripe of sauce, top slice butter-side out.",
+      "sensoryCue": "fillings flush to the edges with no overhang, the dry egg sitting between the meats (wet against wet's enemies), sauce on both interfaces. Press the sandwich lightly; it should hold as a unit before the iron."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Press low and slow, 4–5 minutes",
+      "instruction": "Toastie iron over medium heat (or a sandwich press at medium), the sandwich buttered sides down. Press gently and toast 2–3 minutes a side — or 4–5 minutes total in a closed press — until the crust is deep gold and crackling and the fillings are heated through.",
+      "timerMinutes": 3,
+      "sensoryCue": "the crust is uniformly golden with the butter's freckles, and pressing the sandwich's centre with the spatula meets springy resistance — heated through, not just toasted outside. If the crust browns before the middle warms, the heat is too high; lower and cover."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "Rest 1 minute, halve on the diagonal, eat hot",
+      "instruction": "The minute's rest sets the molten interfaces; the diagonal cut gives two triangles with maximum filling-cross-section.",
+      "sensoryCue": "the cut edges show the full stack — crust, patty, bacon, egg, sauce, crust — bonded edge to edge, no slide, no gap. The first bite crackles at the crust and steams at the centre. This is the toastie finished."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Soggy, tearing bread",
+      "rootCause": "Wet fillings or unbuttered crust",
+      "immediateFix": "Dry fillings only; butter the bread's outside"
+    },
+    {
+      "symptom": "Burnt crust, cold centre",
+      "rootCause": "Heat too high for a filled parcel",
+      "immediateFix": "Medium and covered; the steam warms, the butter crisps"
+    },
+    {
+      "symptom": "Fillings slid out at the cut",
+      "rootCause": "Overfilled or sauce only at one interface",
+      "immediateFix": "Flush edges, sauce both layers, the 1-minute rest"
+    },
+    {
+      "symptom": "Egg rubbery",
+      "rootCause": "Scrambled past dry to tough",
+      "immediateFix": "Pull at the soft-dry curd; the iron's heat finishes nothing"
+    }
+  ],
+  "chefTips": [
+    "the toastie's temperature window is the inverse of the fry-up pan's: here you want the bread to finish after the fillings warm, because the fillings are already cooked. Medium heat and a covered pan (or a proper press) lets the steam inside do the warming while the butter outside does the ",
+    "No beans, no tomatoes, no mushrooms in a pressed toastie. Wet fillings steam the bread from inside and the parcel tears. This is the dry-fillings toastie: meat, egg, sauce. The wet components get their own formats (the wrap carries them; the plate always will).",
+    "The egg is scrambled firm-dry or folded flat — never a runny fried egg, whose yolk is the toastie's one uncontrollable flood.",
+    "Butter the outside of the bread, not the iron — the bread's butter crisps the crust evenly and the iron stays clean."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "butcherSpecKey": "cumberland-lincolnshire-sausages",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/full-english-breakfast-toastie/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/full-english-breakfast-toastie/hero-16x9.webp",
+    "card4x3": "/images/recipes/full-english-breakfast-toastie/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/full-english-breakfast-toastie/card-4x3.webp",
+    "square1x1": "/images/recipes/full-english-breakfast-toastie/square-1x1.webp",
+    "ogCard": "/images/og/full-english-breakfast-toastie.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Full English Breakfast Toastie cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/full-english-breakfast-toastie/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

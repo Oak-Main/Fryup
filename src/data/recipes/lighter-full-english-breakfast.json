@@ -1,0 +1,315 @@
+{
+  "id": "056",
+  "slug": "lighter-full-english-breakfast",
+  "status": "published",
+  "titleEn": "Lighter Full English Breakfast",
+  "titleRegional": "Lighter Fry-Up",
+  "pronunciationEn": "[lighter full english breakfast (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Modern British Caff home and caff breakfast cookery (Modern British Kitchens), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The full English with the fat dial turned down and the flavour dial left where it was: the oven does the cooking instead of the shallow fry, the bacon grills instead of bathes, the eggs poach instead of baste, and the plate loses roughly half its fat while keeping every component, every texture, and every one of the smells that make the dish what it is.  This is the weekday version — the one that lets a Thursday eat like a Sunday without the nap that follows.",
+  "headnote": "The full English with the fat dial turned down and the flavour dial left where it was: the oven does the cooking instead of the shallow fry, the bacon grills instead of bathes, the eggs poach instead of baste, and the plate loses roughly half its fat while keeping every component, every texture, and every one of the smells that make the dish what it is. This is the weekday version — the one that lets a Thursday eat like a Sunday without the nap that follows. The method is the oven-tray architecture run lean: a single tray of meats, mushrooms, and tomatoes roasted at high heat, dry-grilled bacon, poached eggs, and beans warmed straight.",
+  "course": "complete-regional-plates-and-brews",
+  "legacyCategory": "full-plates",
+  "region": "vegetarian-vegan-and-modern-caff",
+  "countyOrigin": "Modern British Kitchens",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "passiveMinutes": 0,
+    "totalMinutes": 35
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The tray",
+      "items": [
+        {
+          "metricQty": 320,
+          "metricUnit": "g",
+          "usQty": 11.3,
+          "usUnit": "oz",
+          "item": "pork sausages — a good-quality, higher-meat-content banger",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "rashers back bacon, trimmed of visible rind",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "thick slices black pudding",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "chestnut mushrooms",
+          "prepNote": "halved",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 8.8,
+          "usUnit": "oz",
+          "item": "medium vine tomatoes, halved",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "quick stovetop breakfast beans",
+          "prepNote": "warmed",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The eggs",
+      "items": [
+        {
+          "metricQty": 220,
+          "metricUnit": "g",
+          "usQty": 7.8,
+          "usUnit": "oz",
+          "item": "large eggs, as fresh as possible — poaching forgives nothing",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Seasoning and fat",
+      "items": [
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "olive oil (one drizzle for the whole tray)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "(2 g) brown sugar",
+          "prepNote": "for the tomatoes",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "chives",
+          "prepNote": "snipped",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "The tray — sausages first, 12 minutes",
+      "instruction": "Prick the sausages once, lay them on the tray with space between, and roast 12 minutes, turning once at 6. Their own fat renders and bastes the tray base. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "timerMinutes": 12,
+      "sensoryCue": "browned all over with taut skins and clear juices; the tray base holds a thin gloss of rendered fat, not a pool. Higher-meat sausages render less — expect a leaner tray than the classic version, and browner, drier skins that crisp rather than glisten."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Bacon on a grill rack, parallel, 8 minutes",
+      "instruction": "While the sausages roast, grill the bacon on a rack over a tray (the rack lets the fat drip away rather than baste) — 4 minutes a side to flat, glassy-edged, and just-set.",
+      "timerMinutes": 4,
+      "sensoryCue": "the rashers lie flat with crisp, glassy fat edges and the eye still rosy; the drip tray below holds the fat that would have been in the pan. The rind, trimmed before cooking, never curls."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Black pudding, mushrooms, tomatoes join the tray — 8 minutes",
+      "instruction": "At the sausages' 12-minute mark, add the black pudding slices and mushrooms to the tray (the sausage fat is enough for them), and the tomato halves cut-face up with their sugar and salt. Roast the final 8 minutes. The sausages are done at 71 °C (160 °F) in the centre.",
+      "timerMinutes": 8,
+      "sensoryCue": "pudding dark-crusted and holding; mushrooms browned and glossed in the sausage fat; tomatoes slumped jammy with reduced juices. The whole tray is done within one minute of each other — the oven's synchrony doing the pan's work without its fat."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "The poached eggs — the last 3 minutes",
+      "instruction": "Slide the eggs into the bare-simmering water and poach 3 minutes to set whites and liquid yolks; drain on a towel, trim.",
+      "timerMinutes": 3,
+      "sensoryCue": "whites fully set around wobbling yolks, drained dry enough to sit on their plate without weeping. The poached egg is the lighter plate's egg: all of the run, none of the frying fat."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "Assemble the lean plate",
+      "instruction": "Eggs at the crown, sausages and bacon flanking, pudding, mushrooms, and tomato filling, beans contained, chives over the eggs.",
+      "sensoryCue": "every component present, every texture accounted for — crust (pudding, sausage skins), silk (eggs, tomatoes), chew (bacon), and the plate at arm's length reading unmistakably as a fry-up, roughly a third lighter on its feet."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Sausages pale and soft",
+      "rootCause": "Low-meat bangers that steam in their own water",
+      "immediateFix": "90%+ meat sausages; the tray hot before they land"
+    },
+    {
+      "symptom": "Bacon leathery",
+      "rootCause": "Over-grilled or rind left on",
+      "immediateFix": "4 minutes a side; trim the rind"
+    },
+    {
+      "symptom": "Plate tasted \"diet\"",
+      "rootCause": "Egg fried dry or tomato skipped",
+      "immediateFix": "The poached yolk is the sauce; the jammy tomato is the lift — keep both"
+    },
+    {
+      "symptom": "Poached eggs scattered",
+      "rootCause": "Water too fierce or eggs too fresh-cold",
+      "immediateFix": "Bare simmer, cup-to-water, 3 minutes — the poached master's law"
+    }
+  ],
+  "chefTips": [
+    "the oven is doing the fat's job here, and it is worth understanding how: a pan fries in added fat that becomes part of the food; a hot tray browns in the food's own rendering, which stays on the tray base instead of soaking back in. The 12-minute sausage on the tray is crisp-dry where the ",
+    "the poached egg is doing more than saving calories — it is saving texture. A dry-fried egg on a lean plate tastes lean; a poached egg with its liquid yolk acts as the plate's sauce, exactly as the basted yolk does on the classic version, and the yolk's richness is the fat the plate never m",
+    "Quality is the lever: at lower fat, ingredient quality is proportionally louder. A 97% meat sausage, proper smoked bacon, and a ripe tomato each matter more here than in the full-fat version, where fat papered over differences.",
+    "One tray, one oven at 210 °C (fan 190 °C), no pre-frying. The tray's dry heat browns without added fat; the only oil on the plate is a single drizzle for the vegetables."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "butcherSpecKey": "cumberland-lincolnshire-sausages",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/lighter-full-english-breakfast/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/lighter-full-english-breakfast/hero-16x9.webp",
+    "card4x3": "/images/recipes/lighter-full-english-breakfast/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/lighter-full-english-breakfast/card-4x3.webp",
+    "square1x1": "/images/recipes/lighter-full-english-breakfast/square-1x1.webp",
+    "ogCard": "/images/og/lighter-full-english-breakfast.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Lighter Full English Breakfast cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/lighter-full-english-breakfast/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

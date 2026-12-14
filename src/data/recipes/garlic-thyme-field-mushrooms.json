@@ -1,0 +1,247 @@
+{
+  "id": "042",
+  "slug": "garlic-thyme-field-mushrooms",
+  "status": "published",
+  "titleEn": "Garlic-Thyme Field Mushrooms",
+  "titleRegional": "Garlic Mushrooms",
+  "pronunciationEn": "[garlic-thyme field mushrooms (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full Welsh home and caff breakfast cookery (Carmarthenshire & Cotswolds), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The weekend version of the breakfast mushroom: large flat field or portobello caps cooked cut-face down in butter that has been visited by garlic and thyme, basted until their gills flood with juices and the whole pan smells like a farmhouse kitchen.  Where the buttered button mushrooms are the weekday quick-fry, the field mushroom is a knife-and-fork component — a cap that holds a pool of garlicky butter and delivers it to the plate in one spoonable piece.",
+  "headnote": "The weekend version of the breakfast mushroom: large flat field or portobello caps cooked cut-face down in butter that has been visited by garlic and thyme, basted until their gills flood with juices and the whole pan smells like a farmhouse kitchen. Where the buttered button mushrooms are the weekday quick-fry, the field mushroom is a knife-and-fork component — a cap that holds a pool of garlicky butter and delivers it to the plate in one spoonable piece. The technique is basting a big cap, not frying a small one: the butter goes in aromatised (garlic and thyme steeped in it off-heat, so the garlic turns golden and sweet rather than bitter), the cap cooks cut-face down in it, and the spoon delivers it over the top repeatedly.",
+  "course": "beans-tomatoes-mushrooms-and-sauces",
+  "legacyCategory": "eggs-&-vegetables",
+  "region": "full-welsh",
+  "countyOrigin": "Carmarthenshire & Cotswolds",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Milk"
+  ],
+  "timings": {
+    "prepMinutes": 5,
+    "cookMinutes": 10,
+    "passiveMinutes": 0,
+    "totalMinutes": 15
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The mushrooms",
+      "items": [
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14.1,
+          "usUnit": "oz",
+          "item": "large flat field mushrooms or 2 portobello caps, stems trimmed flush, wiped clean",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "unsalted butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "ml",
+          "usQty": 0.7,
+          "usUnit": "tbsp",
+          "item": "olive oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The aromatics",
+      "items": [
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "garlic cloves, thinly sliced (slices, not crushed — they steep without burning)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.2,
+          "usUnit": "oz",
+          "item": "sprigs fresh thyme",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To finish",
+      "items": [
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "parsley or chives",
+          "prepNote": "chopped (optional)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "A squeeze of lemon (5 ml), optional",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Aromatise the butter, off to a golden start",
+      "instruction": "Melt the butter with the oil in a wide pan over medium heat, add the garlic slices and thyme sprigs, and cook 60–90 seconds until the garlic's edges turn pale gold — fragrant, not browned.",
+      "sensoryCue": "the butter foams gently, smells of thyme and sweet garlic, and the slices are golden at their thinnest edges with their centres still pale. Burnt-garlic smell means the heat was high — restart the butter; it is a two-minute ingredient."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "The caps, cut-face down, 5 minutes",
+      "instruction": "Lay the caps cut-face down in the aromatised butter and season their tops. Cook undisturbed 4–5 minutes — the cut faces brown while the caps' juices begin to weep into the pan and mingle with the butter.",
+      "timerMinutes": 5,
+      "sensoryCue": "the cut faces are chestnut-brown in patches, the caps have flattened and softened, and the pan holds a darkening, foaming liquor of butter and mushroom juice. A cap lifted shows a browned, not pale, face."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Turn and baste, 4 minutes",
+      "instruction": "Turn the caps gill-side down and cook 4 minutes more, spooning the garlic-thyme butter over their tops continuously — every 20 seconds, a spoonful. The liquor reduces and concentrates around them.",
+      "timerMinutes": 4,
+      "sensoryCue": "the caps are collapsed and glossy, their liquor reduced to a few dark, syrupy spoonfuls in the pan, and a knife tip into the thickest part of a cap meets no resistance. The gills hold a pool of the butter-juice — the dish's sauce, sitting where the plate wants it."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Finish and land",
+      "instruction": "Off the heat, scatter the herbs, add the lemon if using, and tilt each cap onto the plate gill-cup up, spooning the pan's liquor into the cup and over the top.",
+      "sensoryCue": "each cap arrives as a small, glossy vessel of garlicky butter-juice, browned outside, tender within — and the first forkful cuts through like a steak, releasing the liquor into the yolk or the toast beside it. This is the breakfast mushroom promoted to a plate's headliner."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Garlic burnt and bitter",
+      "rootCause": "Crushed garlic, or heat too high",
+      "immediateFix": "Sliced garlic, medium heat, golden-not-brown"
+    },
+    {
+      "symptom": "Caps watery and pale",
+      "rootCause": "Washed mushrooms or a cool pan",
+      "immediateFix": "Wipe only; the butter foams before the caps land"
+    },
+    {
+      "symptom": "No liquor in the pan",
+      "rootCause": "Heat too high, evaporated too fast, or mushrooms old and dry",
+      "immediateFix": "Medium heat; add a spoonful of water if the pan dries before the caps are tender"
+    },
+    {
+      "symptom": "Caps raw at the thick rim",
+      "rootCause": "Under-cooked",
+      "immediateFix": "The knife-tip test; 2 more minutes basting"
+    }
+  ],
+  "chefTips": [
+    "the basting rhythm is the dish's whole craft: the butter must keep moving over the cap's top face, because a big cap cooks from its liquor upward — the pan browns the face, the baste cooks the top. Every 20 seconds is not fussiness; it is the pace at which the butter films and the cap drin",
+    "Wipe, never wash — the standing rule. A damp cloth takes off the soil; a rinse starts the water clock that ends the crust.",
+    "Slice the garlic — thin slices steep in the butter and turn sweet-golden over the cook's ten minutes; crushed garlic hits the hot butter and burns bitter in ninety seconds. The slice is the safety.",
+    "Trim the stems flush so the caps sit flat, cut-face down, in the pan."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/garlic-thyme-field-mushrooms/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/garlic-thyme-field-mushrooms/hero-16x9.webp",
+    "card4x3": "/images/recipes/garlic-thyme-field-mushrooms/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/garlic-thyme-field-mushrooms/card-4x3.webp",
+    "square1x1": "/images/recipes/garlic-thyme-field-mushrooms/square-1x1.webp",
+    "ogCard": "/images/og/garlic-thyme-field-mushrooms.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Garlic-Thyme Field Mushrooms cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/garlic-thyme-field-mushrooms/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

@@ -1,0 +1,312 @@
+{
+  "id": "012",
+  "slug": "bubble-and-squeak-cakes",
+  "status": "published",
+  "titleEn": "Bubble-and-Squeak Cakes",
+  "titleRegional": "Bubble & Squeak Cakes",
+  "pronunciationEn": "[BUB-ul und skweek]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Named in 18th-century London kitchens for the audible hiss and pop of cold roast cabbage and mash frying crisp in dripping (Devon & Southern England).",
+  "spoSummary": "The bubble and squeak master's individual form: the leftover mash-and-cabbage mix shaped into palm-sized cakes, each one crusted on both faces and served as a self-contained unit — the component that turns a fry-up plate modular.  Where the whole-pan bubble is a wedge cut from a shared disc, the cake is its own object: crusted edges on every side, a higher crust-to-middle ratio, and the Cheddar option folded in where the big cake would never dare.",
+  "headnote": "The bubble and squeak master's individual form: the leftover mash-and-cabbage mix shaped into palm-sized cakes, each one crusted on both faces and served as a self-contained unit — the component that turns a fry-up plate modular. Where the whole-pan bubble is a wedge cut from a shared disc, the cake is its own object: crusted edges on every side, a higher crust-to-middle ratio, and the Cheddar option folded in where the big cake would never dare. The small format has its own technique, distinct enough from the master to earn this record: the cakes are shaped smaller and pressed firmer (fragility scales inversely with size), the fry runs hotter and shorter (more edge, less middle to heat through), and the cakes freeze raw in stacks — the make-ahead breakfast component the site's freezers have been waiting for.",
+  "course": "potatoes-hash-and-bubble-and-squeak",
+  "legacyCategory": "potatoes-&-breads",
+  "region": "west-country-and-cornish",
+  "countyOrigin": "Devon & Southern England",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 15,
+    "passiveMinutes": 20,
+    "totalMinutes": 50
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Reheat Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 8,
+    "unitLabel": "cakes",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The cakes",
+      "items": [
+        {
+          "metricQty": 500,
+          "metricUnit": "g",
+          "usQty": 17.6,
+          "usUnit": "oz",
+          "item": "cold cooked floury potatoes",
+          "prepNote": "roughly mashed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "cold cooked cabbage or Brussels sprouts",
+          "prepNote": "squeezed very dry, finely chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "softened",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 50,
+          "metricUnit": "g",
+          "usQty": 1.8,
+          "usUnit": "oz",
+          "item": "mature Cheddar",
+          "prepNote": "grated (the small-format luxury the big cake can't carry)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "spring onions, finely sliced",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "g",
+          "usQty": 0.11,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 0.5,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "grated nutmeg",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "For frying",
+      "items": [
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "butter plus 15 ml neutral oil (the oil buffer",
+          "prepNote": "small cakes fry hotter than the big disc)",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To serve",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Brown breakfast sauce, poached or fried eggs, or the breakfast muffin build — see Variations",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Mix and shape",
+      "instruction": "Combine everything through the nutmeg until the mix holds when squeezed. Divide into 8 (about 110 g each) and shape into rounds 7–8 cm across and 2 cm thick, pressing each firmly between cupped palms. Chill 20 minutes.",
+      "timerMinutes": 20,
+      "sensoryCue": "each cake holds a clean, crisp edge and lifts off the board intact; the surface is matte and compact. Any cake that cracks at the rim gets re-pressed — a cracked rim is a crumbled cake in the pan."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Fry hot-ish and short — 3 minutes a side",
+      "instruction": "Heat the butter and oil in a large pan over medium heat until foaming. Fry the cakes in one uncrowded layer (two batches if needed), 3 minutes undisturbed to a deep gold crust, then flip each with a single confident turn and give 2–3 minutes more. Hold finished cakes in a low oven (about 120 °C) while the second batch runs.",
+      "timerMinutes": 3,
+      "sensoryCue": "both faces deep golden with darker lacy edges where the cheese caught, the sides showing no raw ring, and each cake steaming hot throughout, with its centre held at 75 °C for 30 seconds on a clean food thermometer. The small format browns faster than the master's disc — medium, not medium-low, and watch the second side."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Serve hot, sauced, or stacked",
+      "instruction": "The cakes land beside the eggs as the potato component, or become the plate themselves: two cakes, a poached egg, sauce over — the brunch presentation.",
+      "sensoryCue": "the eating test: an audible crust under the fork, then the soft Cheddar-flecked middle, the cabbage sweet at the caramelised rim — the master's flavour at a higher crust pitch."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Cakes crumbled at the flip",
+      "rootCause": "Under-pressed, under-chilled, or coarse cabbage",
+      "immediateFix": "Firm press, 20-minute chill, finely chopped cabbage"
+    },
+    {
+      "symptom": "Cheese burnt before the crust set",
+      "rootCause": "Heat too high for the cheese's sugars",
+      "immediateFix": "Medium, and the second side shorter than the first"
+    },
+    {
+      "symptom": "Pale, soft cakes",
+      "rootCause": "Pan crowded or fat too shallow",
+      "immediateFix": "One layer, a proper foaming film of butter and oil"
+    },
+    {
+      "symptom": "Raw ring at the sides",
+      "rootCause": "Cakes too thick",
+      "immediateFix": "2 cm maximum — these are crust vehicles, not blocks"
+    }
+  ],
+  "chefTips": [
+    "the Cheddar is the small format's signature and the big cake's impossibility: at 50 g across 8 cakes, each cake carries a lacy, caught-cheese edge that a whole-pan bubble would burn before its middle cooked. Small format, higher heat, shorter time — the cheese is the reason this recipe's d",
+    "on freezing raw and cooking from frozen: the cakes' compact shape is what makes it work where the master's whole disc freezes poorly — cook a 2 cm cake from frozen over medium-low until steaming hot throughout, checking its centre holds 75 °C for 30 seconds with a clean food thermometer; c",
+    "The master's laws, restated: cold dry potato, squeezed-dry cabbage, and a firm press at shaping. At small scale the press matters double — a 100 g cake has proportionally more edge to hold than a 500 g disc, and edges are where loose cakes shed.",
+    "Chop the cabbage finer than the master's — coarse cabbage shreds tear a small cake's structure apart at the edge. Finely chopped, it integrates and the cakes keep clean rims."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": true,
+    "coreTempRule": "UK FSA Leftover Reheating Rule: Reheat bubble-and-squeak until steaming hot throughout, verifying the centre holds 75 °C (167 °F) for 30 seconds on a clean digital probe.",
+    "storageAndReheatRule": "Use cooked potato and cabbage mix within 2 days of originally cooking, stored at <=5 °C (41 °F). Reheat the cakes or disc only once to 75 °C (167 °F) for 30 seconds and never reheat them a second time."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "2 cm Firm Patties & 20-Min Chill",
+      "tempC": 4,
+      "tempF": 39,
+      "textureCue": "Finely chopped cabbage + Cheddar pressed firm into 2 cm rounds and chilled 20m.",
+      "imageAvif": "/images/process/bubble-and-squeak-cakes/stage-1.avif",
+      "imageWebp": "/images/process/bubble-and-squeak-cakes/stage-1.webp",
+      "alt": "Stage 1 firm-pressed chilled 2 cm bubble and squeak cakes"
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Hot-Ish 3-Min Undisturbed Sear",
+      "tempC": 175,
+      "tempF": 347,
+      "textureCue": "Medium heat butter-oil film creates lacy caught-cheese rims on both faces.",
+      "imageAvif": "/images/process/bubble-and-squeak-cakes/stage-2.avif",
+      "imageWebp": "/images/process/bubble-and-squeak-cakes/stage-2.webp",
+      "alt": "Stage 2 searing crisp bubble and squeak cakes in skillet"
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "75 °C / 30s Core & Audible Crust",
+      "tempC": 75,
+      "tempF": 167,
+      "textureCue": "Steaming hot 75 C centre for 30s (reheated once only); crisp crust, soft middle.",
+      "imageAvif": "/images/process/bubble-and-squeak-cakes/stage-3.avif",
+      "imageWebp": "/images/process/bubble-and-squeak-cakes/stage-3.webp",
+      "alt": "Stage 3 finished golden bubble and squeak cakes"
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use hot freshly boiled wet potatoes or un-squeezed cabbage, and never reheat bubble-and-squeak more than once."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/bubble-and-squeak-cakes/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/bubble-and-squeak-cakes/hero-16x9.webp",
+    "card4x3": "/images/recipes/bubble-and-squeak-cakes/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/bubble-and-squeak-cakes/card-4x3.webp",
+    "square1x1": "/images/recipes/bubble-and-squeak-cakes/square-1x1.webp",
+    "ogCard": "/images/og/bubble-and-squeak-cakes.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Bubble-and-Squeak Cakes cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/bubble-and-squeak-cakes/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

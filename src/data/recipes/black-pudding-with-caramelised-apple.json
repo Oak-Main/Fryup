@@ -1,0 +1,264 @@
+{
+  "id": "009",
+  "slug": "black-pudding-with-caramelised-apple",
+  "status": "published",
+  "titleEn": "Black Pudding with Caramelised Apple",
+  "titleRegional": "Black Pudding & Apple",
+  "pronunciationEn": "[blak PUD-ing]",
+  "speechLang": "en-GB",
+  "etymologyNote": "From Old English blod-puding, Lancashire and Hebridean blood-and-grain sausage served thick-sliced across British and Irish morning plates (Scottish Borders & Lancashire).",
+  "spoSummary": "The pairing that proves black pudding's range: crisp, iron-rich, pepper-dark pudding against apple wedges caramelised in butter and brown sugar until their edges burnish and their centres soften to sweet-tart giving.  It is a classic gastropub starter masquerading as a breakfast component — and on the fry-up plate it lands where the tomato usually sits, doing the acid-reset job with more sweetness and considerably more swagger.",
+  "headnote": "The pairing that proves black pudding's range: crisp, iron-rich, pepper-dark pudding against apple wedges caramelised in butter and brown sugar until their edges burnish and their centres soften to sweet-tart giving. It is a classic gastropub starter masquerading as a breakfast component — and on the fry-up plate it lands where the tomato usually sits, doing the acid-reset job with more sweetness and considerably more swagger. The technique is two pans' work in one: the pudding sears dry in its own fat, then the apple goes into the same pan with butter and sugar, catching the pudding's savoury fond as its caramel base. The apple's acid and the pudding's salt trade blows in every forkful.",
+  "course": "sausages-bacon-and-puddings",
+  "legacyCategory": "proteins",
+  "region": "full-scottish",
+  "countyOrigin": "Scottish Borders & Lancashire",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Traditional British"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 5,
+    "cookMinutes": 12,
+    "passiveMinutes": 0,
+    "totalMinutes": 17
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The black pudding",
+      "items": [
+        {
+          "metricQty": 300,
+          "metricUnit": "g",
+          "usQty": 10.6,
+          "usUnit": "oz",
+          "item": "black pudding",
+          "prepNote": "cut into 2 cm-thick slices on the angle",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 0.3,
+          "usUnit": "tbsp",
+          "item": "neutral oil",
+          "prepNote": "only if the pudding is lean",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The caramelised apple",
+      "items": [
+        {
+          "metricQty": 300,
+          "metricUnit": "g",
+          "usQty": 10.6,
+          "usUnit": "oz",
+          "item": "eating apples — Braeburn or similar, firm and sharp",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 20,
+          "metricUnit": "g",
+          "usQty": 0.71,
+          "usUnit": "oz",
+          "item": "unsalted butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "g",
+          "usQty": 0.53,
+          "usUnit": "oz",
+          "item": "soft light brown sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "freshly cracked black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 0.3,
+          "usUnit": "tbsp",
+          "item": "cider vinegar or lemon juice (the sharpness that keeps the caramel honest)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To serve",
+      "items": [
+        {
+          "metricQty": 140,
+          "metricUnit": "g",
+          "usQty": 4.9,
+          "usUnit": "oz",
+          "item": "thick slices toast or fried bread",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "thyme leaves or chives",
+          "prepNote": "to finish (optional)",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Sear the pudding, 5 minutes",
+      "instruction": "Heat a dry pan over medium and lay in the pudding slices. Cook 2–3 minutes a side until dark-crusted and warmed through. Lift to a warm plate, leaving every trace of the rendered fat and dark fond in the pan. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "timerMinutes": 3,
+      "sensoryCue": "deep crust both faces, slices firm, the pan holding a dark, glossy film of savoury fond — the apple's flavour base, not to be cleaned away."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Caramelise the apple in the fond, 6 minutes",
+      "instruction": "Add the butter to the pan over medium heat; when foaming, lay in the apple wedges in one layer and cook 3 minutes undisturbed to catch colour. Turn the wedges, scatter over the sugar and pepper, and cook 3 minutes more, spooning the bubbling caramel over them, until the edges are burnished and the flesh gives to a knife tip but the wedge holds. Splash in the vinegar in the final 30 seconds and swirl — it lifts the caramel into a glossy glaze.",
+      "timerMinutes": 3,
+      "sensoryCue": "the wedges are golden-brown at their flat faces and edges, translucent just at their rims, and the pan holds a dark caramel glaze that coats the spoon — sweet, sharp, and carrying the pudding's smoky fond underneath. If the sugar darkens past mahogany, add the vinegar immediately and lower the heat; burnt caramel cannot be walked back."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Plate hot, stacked and sauced",
+      "instruction": "The pudding slices and apple wedges alternated on the toast, the pan's caramel glaze spooned over everything, thyme or chives scattered.",
+      "sensoryCue": "the eating test: crisp-crusted pudding, then soft-sharp apple, then the buttery caramel running onto the toast — sweet, salt, smoke, and acid in one bite, none of them winning."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Apple collapsed to compote",
+      "rootCause": "Soft apples or thin slices, or overcooked",
+      "immediateFix": "Firm varieties, thick wedges, 6 minutes total"
+    },
+    {
+      "symptom": "Sugar burnt and bitter",
+      "rootCause": "Heat too high, or sugar added before the apple caught colour",
+      "immediateFix": "Apple first, sugar second, medium heat throughout"
+    },
+    {
+      "symptom": "Caramel seized to a hard mass",
+      "rootCause": "Pan too hot when sugar hit dry spots",
+      "immediateFix": "Lower heat, a spoon of water, swirl to re-melt"
+    },
+    {
+      "symptom": "Pudding tasted flat against the apple",
+      "rootCause": "Under-seared, or no fond for the caramel",
+      "immediateFix": "The full 2–3 minute crust per side; the fond is the dish's savoury spine"
+    }
+  ],
+  "chefTips": [
+    "the vinegar finish is the difference between gastropub and dessert: a 30-second sharp splash keeps the caramel from reading sweet and makes the plate work as a breakfast component. Lemon does it too, but cider vinegar's fruitier edge is the better match for the pudding's smoke.",
+    "Firm, sharp apples only — dessert-soft varieties collapse into compote in the pan. Braeburn, Granny Smith, or any apple that resists a thumbnail.",
+    "Cut the apple into thick wedges — eighths, cored, skin on (the skin holds the wedge's shape as it softens). Thin slices turn to sauce; wedges stay wedges.",
+    "The sequence is strict: pudding first (dry pan), apple second (butter and sugar in the pudding's fond). Reversing it burns sugar onto a clean pan and wastes the fond."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "butcherSpecKey": "bury-black-and-white-pudding",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/black-pudding-with-caramelised-apple/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/black-pudding-with-caramelised-apple/hero-16x9.webp",
+    "card4x3": "/images/recipes/black-pudding-with-caramelised-apple/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/black-pudding-with-caramelised-apple/card-4x3.webp",
+    "square1x1": "/images/recipes/black-pudding-with-caramelised-apple/square-1x1.webp",
+    "ogCard": "/images/og/black-pudding-with-caramelised-apple.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Black Pudding with Caramelised Apple cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/black-pudding-with-caramelised-apple/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

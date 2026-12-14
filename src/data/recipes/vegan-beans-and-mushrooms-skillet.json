@@ -1,0 +1,334 @@
+{
+  "id": "081",
+  "slug": "vegan-beans-and-mushrooms-skillet",
+  "status": "published",
+  "titleEn": "Vegan Beans and Mushrooms Skillet",
+  "titleRegional": "Vegan Bean Skillet",
+  "pronunciationEn": "[vegan beans and mushrooms skillet (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Modern British Caff home and caff breakfast cookery (Brighton & Modern British Caffs), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The vegan plate's honest centre: mushrooms browned hard until they earn the word \"meaty,\" beans simmered thick with smoked paprika and mushroom ketchup, the two folded together in one skillet and finished with toasted sourdough — the full English's savoury core rebuilt entirely from the plant kingdom's umami bench.  This is the vegan master's midweek reduction: not the whole plate, but its beating heart, cooked in one pan in half an hour.",
+  "headnote": "The vegan plate's honest centre: mushrooms browned hard until they earn the word \"meaty,\" beans simmered thick with smoked paprika and mushroom ketchup, the two folded together in one skillet and finished with toasted sourdough — the full English's savoury core rebuilt entirely from the plant kingdom's umami bench. This is the vegan master's midweek reduction: not the whole plate, but its beating heart, cooked in one pan in half an hour. The technique is the mushroom's double duty: half browned in chunks for texture, half cooked right down with the beans so they dissolve into the sauce — body and flavour from the same 400 g. No meat-substitutes, no pretending; this plate stands on mushrooms because mushrooms, properly browned, need no stand-ins.",
+  "course": "beans-tomatoes-mushrooms-and-sauces",
+  "legacyCategory": "eggs-&-vegetables",
+  "region": "vegetarian-vegan-and-modern-caff",
+  "countyOrigin": "Brighton & Modern British Caffs",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegan",
+    "Dairy-Free",
+    "Egg-Free",
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "passiveMinutes": 0,
+    "totalMinutes": 30
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The mushrooms",
+      "items": [
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14.1,
+          "usUnit": "oz",
+          "item": "chestnut mushrooms: 250 g quartered, 150 g finely diced",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The beans and sauce",
+      "items": [
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14.1,
+          "usUnit": "oz",
+          "item": "tinned cannellini or haricot beans",
+          "prepNote": "drained (or 200 g baked beans, plain)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "passata or 1 tin chopped tomatoes",
+          "prepNote": "blended smooth",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "small onion, finely diced",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "garlic cloves, sliced",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "ml",
+          "usQty": 0.7,
+          "usUnit": "tbsp",
+          "item": "olive oil",
+          "prepNote": "plus 10 g vegan butter",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "ml",
+          "usQty": 0.63,
+          "usUnit": "cup",
+          "item": "vegetable stock or water",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The flavour spine",
+      "items": [
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "smoked paprika (the smoke that replaces the bacon's)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "ground fennel (optional",
+          "prepNote": "the sausage's memory)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 0.3,
+          "usUnit": "tbsp",
+          "item": "soy sauce or 10 ml mushroom ketchup (the savoury depth)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 0.3,
+          "usUnit": "tbsp",
+          "item": "cider vinegar",
+          "prepNote": "to finish",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To serve",
+      "items": [
+        {
+          "metricQty": 140,
+          "metricUnit": "g",
+          "usQty": 4.9,
+          "usUnit": "oz",
+          "item": "thick slices sourdough, toasted",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 0.35,
+          "usUnit": "oz",
+          "item": "chopped parsley",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Vegan butter, for the toast",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Brown the quartered mushrooms hard, 6 minutes",
+      "instruction": "Heat the oil in a skillet over medium-high heat and add the quartered mushrooms in one layer, undisturbed 3 minutes, then toss and brown 3 minutes more, until chestnut-dark at their faces.",
+      "timerMinutes": 3,
+      "sensoryCue": "deep brown faces, glossy bodies, the pan dry of liquid — the \"meaty\" stage that half the dish's reputation rests on. Lift to a bowl."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Build the sauce — onion, garlic, spice, diced mushroom",
+      "instruction": "Drop the heat to medium, add the vegan butter and the onion, and cook 5 minutes to translucent. The garlic and spices (paprika, fennel) for 60 seconds, then the diced mushrooms — cook 4 minutes until they collapse and weep their liquid into the pan.",
+      "timerMinutes": 5,
+      "sensoryCue": "the diced mushrooms have visibly shrunk and gone slick, their liquid joining the onion's sweetness in the pan's base — the sauce's body forming before any tomato arrives."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "The beans and the simmer, 8–10 minutes",
+      "instruction": "Add the passata, beans, stock, soy or mushroom ketchup, salt, and pepper. Simmer uncovered 8–10 minutes, stirring occasionally, until the sauce thickens to coat the spoon and the diced mushrooms have half-dissolved into it.",
+      "timerMinutes": 10,
+      "sensoryCue": "the trail test at the pan's base — a spatula dragged through holds 3 seconds — and the sauce tastes smoky-savoury-deep: the paprika's smoke, the soy's salt, the mushrooms' body, one indivisible savoury note. Adjust with the vinegar's splash."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "The return and finish",
+      "instruction": "Fold the browned mushroom quarters back through the skillet to warm — 2 minutes, no hard boil — and taste the final adjustment: salt, vinegar, a pinch more paprika if the smoke faded.",
+      "timerMinutes": 2,
+      "sensoryCue": "the finished skillet holds glossy mushrooms in a thick, dark sauce — chunk and body reunited, parsley over."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "Serve on the toast",
+      "instruction": "Sourdough toasted and vegan-buttered, the skillet spooned over in generous quantity, parsley and pepper, the pan to the table for seconds.",
+      "sensoryCue": "the eating test: toast crisp under its cargo, mushroom quarters with browned bite, sauce thick and smoky-savoury — the full English's core, fully vegetable, fully itself."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Grey, watery mushrooms",
+      "rootCause": "Crowded pan or washed mushrooms",
+      "immediateFix": "One layer, wipe never soak, the undisturbed 3 minutes"
+    },
+    {
+      "symptom": "Sauce thin",
+      "rootCause": "Lid on or under-simmered",
+      "immediateFix": "Uncovered, the full 8–10 minutes to the trail test"
+    },
+    {
+      "symptom": "Tastes flat, \"worthily vegan\"",
+      "rootCause": "No smoke, no savoury depth",
+      "immediateFix": "The paprika and the soy/mushroom ketchup are the plate's salt-pork; dose with intent"
+    },
+    {
+      "symptom": "Mushrooms rubbery",
+      "rootCause": "Over-stirred through the sauce stage",
+      "immediateFix": "The quarters return only to warm, 2 minutes"
+    }
+  ],
+  "chefTips": [
+    "this skillet's whole argument is the dissolved-mushroom body: the diced 150 g melts into the sauce over ten minutes and thickens it the way a bone or a rind would — body without any thickener at all. Combined with the mushroom ketchup (or soy), the sauce reaches the savoury depth that a me",
+    "The split is the recipe: quartered mushrooms for the pan's first stage (texture), diced for the sauce's body (they melt and thicken). One punnet, two jobs — do not chop it all one way.",
+    "Dry-then-fat again: the quartered mushrooms start in a hot dry-adjacent pan (just the oil) to brown before any liquid joins them. Wet mushrooms at the start poach grey, and grey is the flavour this recipe cannot afford.",
+    "Toast toasts last; everything else builds in the one skillet."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "butcherSpecKey": "british-beans-and-brown-sauce",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/vegan-beans-and-mushrooms-skillet/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/vegan-beans-and-mushrooms-skillet/hero-16x9.webp",
+    "card4x3": "/images/recipes/vegan-beans-and-mushrooms-skillet/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/vegan-beans-and-mushrooms-skillet/card-4x3.webp",
+    "square1x1": "/images/recipes/vegan-beans-and-mushrooms-skillet/square-1x1.webp",
+    "ogCard": "/images/og/vegan-beans-and-mushrooms-skillet.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Vegan Beans and Mushrooms Skillet cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/vegan-beans-and-mushrooms-skillet/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

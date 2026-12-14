@@ -1,0 +1,466 @@
+{
+  "id": "082",
+  "slug": "vegan-full-english-breakfast",
+  "status": "published",
+  "titleEn": "Vegan Full English Breakfast",
+  "titleRegional": "Vegan Fry-Up",
+  "pronunciationEn": "[vegan full english breakfast (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Modern British Caff home and caff breakfast cookery (Modern British Caffs), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The full English rebuilt without animal products, and — this is the point — rebuilt around the same architecture rather than around apology.  Every slot on the classic plate has a plant-based counterpart earning its place on merit: mushrooms roasted until meaty, tomato jammed and blistered, beans simmered smoky, hash brown crisped in good oil, toast fried in the reserved mushroom butter, and a plate crowned with either the tofu scramble or the whole roasted portobello.",
+  "headnote": "The full English rebuilt without animal products, and — this is the point — rebuilt around the same architecture rather than around apology. Every slot on the classic plate has a plant-based counterpart earning its place on merit: mushrooms roasted until meaty, tomato jammed and blistered, beans simmered smoky, hash brown crisped in good oil, toast fried in the reserved mushroom butter, and a plate crowned with either the tofu scramble or the whole roasted portobello. Nothing stands in for anything; each component is simply the best vegetable version of itself. The vegan plate's one structural advantage is also its discipline: there is no bacon fat to carry the pan, so flavour must be built deliberately — smoked salt, mushroom ketchup, nutritional yeast, smoked paprika, the marmite-deep note of soy. The pantry does what the pork did.",
+  "course": "complete-regional-plates-and-brews",
+  "legacyCategory": "full-plates",
+  "region": "vegetarian-vegan-and-modern-caff",
+  "countyOrigin": "Modern British Caffs",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegan",
+    "Dairy-Free",
+    "Egg-Free",
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 20,
+    "cookMinutes": 35,
+    "passiveMinutes": 0,
+    "totalMinutes": 55
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The scramble",
+      "items": [
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14.1,
+          "usUnit": "oz",
+          "item": "firm tofu (not silken)",
+          "prepNote": "pressed 15 minutes and crumbled",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "kala namak (black salt)",
+          "prepNote": "the eggy sulphur note",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "ground turmeric",
+          "prepNote": "for colour",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "unsweetened soy or oat milk",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 0.35,
+          "usUnit": "oz",
+          "item": "nutritional yeast",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "olive oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The \"bacon\"",
+      "items": [
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "slices shiitake mushroom caps, sliced lengthwise 3 mm thick, stems reserved elsewhere",
+          "prepNote": "8 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "ml",
+          "usQty": 0.7,
+          "usUnit": "tbsp",
+          "item": "soy sauce (or tamari)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 0.3,
+          "usUnit": "tbsp",
+          "item": "liquid smoke",
+          "prepNote": "or 1 tsp smoked paprika plus a drop more oil",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 0.3,
+          "usUnit": "tbsp",
+          "item": "maple syrup",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "olive oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The components",
+      "items": [
+        {
+          "metricQty": 280,
+          "metricUnit": "g",
+          "usQty": 9.9,
+          "usUnit": "oz",
+          "item": "vegan sausages, pricked once",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "thick slices black pudding-style vegan pudding, or 200 g firm smoked tofu, sliced",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 8.8,
+          "usUnit": "oz",
+          "item": "medium vine tomatoes, halved",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 8.8,
+          "usUnit": "oz",
+          "item": "chestnut mushrooms",
+          "prepNote": "halved",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 180,
+          "metricUnit": "g",
+          "usQty": 6.3,
+          "usUnit": "oz",
+          "item": "frozen or homemade hash browns",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "slices good sourdough or thick white toast",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "baked beans (half a tin)",
+          "prepNote": "or the homemade British-style baked beans made vegan",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Seasoning and finish",
+      "items": [
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "olive oil",
+          "prepNote": "divided",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "g",
+          "usQty": 0.11,
+          "usUnit": "oz",
+          "item": "smoked salt (or fine salt plus extra smoked paprika)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 0.35,
+          "usUnit": "oz",
+          "item": "vegan butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Brown sauce (check vegan — most are), mushroom ketchup, to serve",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "The oven tray — 25 minutes at 200 °C",
+      "instruction": "On one large tray: the shiitake bacon slices in a single layer at one end; the mushrooms tossed in 15 ml oil with salt at the other; the tomato halves cut-face up with a pinch each of sugar-free seasoning, oil, and pepper; the hash browns wherever space allows. Roast 12 minutes, then turn the hash browns and mushroom pieces, and give the shiitake slices another 8–12 minutes more — they are ready when dark, flat, and crackling at the edges.",
+      "timerMinutes": 12,
+      "sensoryCue": "the shiitake \"bacon\" is deeply mahogany and snaps when bent, with chew at the centre — the pan-crisp of bacon approximated by roasted mushroom; the tomatoes have slumped and jammed; the mushrooms are browned and glossy; the hash browns are deep gold both faces."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "The sausages and vegan pudding — 12 minutes in the pan",
+      "instruction": "While the tray runs, film a frying pan with oil over medium heat and cook the vegan sausages 10–12 minutes, turning every 3 minutes, until browned all over. Add the vegan pudding (or smoked tofu) slices for the final 5 minutes, 2–3 minutes a side, until crusted.",
+      "timerMinutes": 12,
+      "sensoryCue": "the sausages are evenly browned with taut skins and heated through (most vegan sausages are pre-cooked — this stage is crust and cohesion); the pudding slices hold their shape with a dark, savoury crust."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Warm the beans",
+      "instruction": "in a small pan with 5 ml of mushroom ketchup stirred through — the mushroom's umami replaces the bacon's smoke in the bean pot. Simmer 5 minutes.",
+      "timerMinutes": 5,
+      "sensoryCue": "the beans are thickened slightly, darkened by the ketchup, and taste savoury-smoky rather than sweet-tomato."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "The scramble — 6 minutes, last of the pan",
+      "instruction": "Wipe the sausage pan (or use a second), heat the 15 ml oil over medium, and add the crumbled tofu. Cook 4 minutes undisturbed to catch light colour, then stir in the soy milk, nutritional yeast, turmeric, and half the salt. Cook 2–3 minutes more, stirring gently, until the tofu is hot and just clinging together — scrambled-egg damp, not wet.",
+      "timerMinutes": 4,
+      "sensoryCue": "off the heat and only then, stir in the kala namak — the black salt's sulphur note is volatile and fades with cooking, so it goes on at the end. Taste: it should read unmistakably \"eggy\" now."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "The toast, in the tray's glaze",
+      "instruction": "While the scramble finishes, brush or fry the sourdough in the vegan butter (or a spoon of the tray's tomato-mushroom roasting juices pooled in a corner — the vegan fat economy in miniature) until golden.",
+      "sensoryCue": "toast golden and crisped at the edges, carrying the tray's roasted perfume."
+    },
+    {
+      "stepNumber": 6,
+      "phaseTitle": "Landing",
+      "instruction": "Two plates: scramble at the crown, shiitake bacon and sausage flanking, pudding and hash brown at the sides, tomato and mushrooms filling, beans in a small bowl or poured over the toast's corner, sauce dishes alongside.",
+      "sensoryCue": "the plate reads as a full English at arm's length — full, browned, varied, sauced — and the first forkful of scramble tastes of the café, not the health food shop."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Scramble watery",
+      "rootCause": "Unpressed tofu or over-soy-milk",
+      "immediateFix": "Press the full 15 minutes; add milk 10 ml at a time"
+    },
+    {
+      "symptom": "Scramble tastes of nothing",
+      "rootCause": "Kala namak cooked in, or shy seasoning",
+      "immediateFix": "Off-heat kala namak, nutritional yeast to taste, salt up"
+    },
+    {
+      "symptom": "Shiitake bacon soggy",
+      "rootCause": "Overcrowded or under-roasted",
+      "immediateFix": "Single layer; the full 20–24 minutes; they crisp as they cool 1 minute"
+    },
+    {
+      "symptom": "Sausages split and crumbled",
+      "rootCause": "Heat too high",
+      "immediateFix": "Medium and patient turning"
+    }
+  ],
+  "chefTips": [
+    "vegan sausages reward gentler heat than pork — they lack pork fat's rendering self-basting and split when brutalised. Medium, turned often, and they arrive intact; high heat bursts them into the sad crumbly state that gave vegan sausages a bad name they no longer deserve.",
+    "kala namak timing is the scramble's one alchemical detail. Added during cooking, the egginess cooks away and you're left with salt; added off the heat, a quarter teaspoon turns tofu into something that smells like a café at 8 a.m. Grind it fine before adding — coarse black salt crunches un",
+    "Press the tofu while everything else preps — 15 minutes between two plates with a weight on top drains the water that would otherwise make a watery scramble.",
+    "Mix the shiitake \"bacon\" marinade (soy, liquid smoke, maple, oil) in a wide dish and lay the slices in it for 10 minutes — no longer, or they go salty. They will look under-seasoned raw; they intensify enormously in the oven."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Savoury seared plant protein, mushrooms, or legumes anchoring the hot breakfast plate.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Dry-Pan Mushrooms & Smoked Seasoning",
+      "tempC": 175,
+      "tempF": 347,
+      "textureCue": "Field mushrooms sear undisturbed while plant sausages and hash browns start crisp.",
+      "imageAvif": "/images/process/vegan-full-english-breakfast/stage-1.avif",
+      "imageWebp": "/images/process/vegan-full-english-breakfast/stage-1.webp",
+      "alt": "Stage 1 vegan Full English cast-iron staging"
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "Cut-Down Tomatoes & Glossy Beans",
+      "tempC": 170,
+      "tempF": 338,
+      "textureCue": "Plum tomatoes caramelise dry; turmeric-black-salt tofu or plant links sear crisp.",
+      "imageAvif": "/images/process/vegan-full-english-breakfast/stage-2.avif",
+      "imageWebp": "/images/process/vegan-full-english-breakfast/stage-2.webp",
+      "alt": "Stage 2 browning plant sausages, mushrooms, and tomatoes"
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Hot Balanced Plant Caff Plate",
+      "tempC": 75,
+      "tempF": 167,
+      "textureCue": "Plant sausages hit 75 C core beside crisp hash browns, beans, spinach, and toast.",
+      "imageAvif": "/images/process/vegan-full-english-breakfast/stage-3.avif",
+      "imageWebp": "/images/process/vegan-full-english-breakfast/stage-3.webp",
+      "alt": "Stage 3 finished complete Vegan Full English Breakfast"
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/vegan-full-english-breakfast/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/vegan-full-english-breakfast/hero-16x9.webp",
+    "card4x3": "/images/recipes/vegan-full-english-breakfast/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/vegan-full-english-breakfast/card-4x3.webp",
+    "square1x1": "/images/recipes/vegan-full-english-breakfast/square-1x1.webp",
+    "ogCard": "/images/og/vegan-full-english-breakfast.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Vegan Full English Breakfast cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/vegan-full-english-breakfast/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

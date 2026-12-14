@@ -1,0 +1,323 @@
+{
+  "id": "008",
+  "slug": "black-pudding-eggs-benedict",
+  "status": "published",
+  "titleEn": "Black Pudding Eggs Benedict",
+  "titleRegional": "Black Pudding Benedict",
+  "pronunciationEn": "[blak PUD-ing]",
+  "speechLang": "en-GB",
+  "etymologyNote": "From Old English blod-puding, Lancashire and Hebridean blood-and-grain sausage served thick-sliced across British and Irish morning plates (Edinburgh & London).",
+  "spoSummary": "Eggs Benedict walked into a greasy spoon and never left.  This is the full English's answer to the brunch classic: thick slices of black pudding seared into crisp slabs that replace the muffin entirely, poached eggs (the foolproof poached master's method) riding on top, and a hollandaise made the café way — in the blender, in ninety seconds, unspillable.",
+  "headnote": "Eggs Benedict walked into a greasy spoon and never left. This is the full English's answer to the brunch classic: thick slices of black pudding seared into crisp slabs that replace the muffin entirely, poached eggs (the foolproof poached master's method) riding on top, and a hollandaise made the café way — in the blender, in ninety seconds, unspillable. No English muffin, no ham: the black pudding is both bread-substitute and meat, and the plate is richer and darker for it. The blender hollandaise is the recipe's real gift. The whisked version has broken more Sunday mornings than any other sauce in the canon; the blender version is functionally unbreakable — the yolks whirl while hot butter streams in, and the emulsion forms itself.",
+  "course": "eggs-and-dairy",
+  "legacyCategory": "modern-fry-ups",
+  "region": "full-scottish",
+  "countyOrigin": "Edinburgh & London",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Traditional British"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 15,
+    "passiveMinutes": 0,
+    "totalMinutes": 30
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The black pudding bases",
+      "items": [
+        {
+          "metricQty": 300,
+          "metricUnit": "g",
+          "usQty": 10.6,
+          "usUnit": "oz",
+          "item": "thick slices good black pudding, 2 cm thick — thick enough to stand as a base, not a garnish",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The poached eggs",
+      "items": [
+        {
+          "metricQty": 220,
+          "metricUnit": "g",
+          "usQty": 7.8,
+          "usUnit": "oz",
+          "item": "large eggs, as fresh as you can get",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "litres water",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "white wine vinegar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The blender hollandaise",
+      "items": [
+        {
+          "metricQty": 55,
+          "metricUnit": "g",
+          "usQty": 1.9,
+          "usUnit": "oz",
+          "item": "large egg yolks",
+          "prepNote": "3 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 0.3,
+          "usUnit": "tbsp",
+          "item": "lemon juice (about ½ lemon)",
+          "prepNote": "plus more to taste",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 0.3,
+          "usUnit": "tbsp",
+          "item": "water",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 125,
+          "metricUnit": "g",
+          "usQty": 4.4,
+          "usUnit": "oz",
+          "item": "unsalted butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "cayenne pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To finish",
+      "items": [
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 0.35,
+          "usUnit": "oz",
+          "item": "chives",
+          "prepNote": "finely snipped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Freshly cracked black pepper",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Grilled tomato halves (optional, for relief)",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Sear the black pudding bases, 6–7 minutes",
+      "instruction": "Heat a dry non-stick pan over medium heat (good black pudding renders its own fat; add a drop of oil only if yours is lean). Lay in the slices and cook 3 minutes a side, pressing gently with the spatula once to keep them flat, until both faces are dark-crusted and the middles are warmed through. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "timerMinutes": 3,
+      "sensoryCue": "each slice is a firm, flat, dark slab that holds its shape under a gentle press — crisp enough to carry an egg, still slightly giving in the centre. If the middle is cold, 1 more minute a side at lower heat; if the edges are crumbling, the slices were cut thin — 2 cm is the floor."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Start the hollandaise while the pudding sears",
+      "instruction": "Put the yolks, lemon juice, water, salt, and cayenne in the blender jug. Melt the butter until fully liquid and just bubbling. When the pudding is turned to its second side, run the blender on high for 20 seconds to warm and whip the yolks, then — with the motor running — pour the hot butter in a thin, steady stream through the lid's hole over about 20 seconds. The sauce thickens visibly as the last of the butter goes in. Stop, taste, adjust lemon and salt.",
+      "sensoryCue": "the sauce is thick, glossy, and pale yellow — it coats the blender blade and falls in a slow ribbon. A spoonful held up shows no separated butter pool on top. If it looks thin, blend 10 more seconds; the emulsion tightens as it whips."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Poach the eggs, 3 minutes",
+      "instruction": "Slide the eggs from their cups into the barely-simmering water and poach 3 minutes for set whites and liquid yolks — 2½ minutes if your yolks are small, 3½ for very large. Lift with a slotted spoon, drain 3 seconds on a folded tea towel or kitchen paper, and trim any straggly white with the spoon's edge.",
+      "timerMinutes": 3,
+      "sensoryCue": "each egg's white is fully set around a yolk that domes and wobbles when nudged. The towel-drain matters — a wet egg slides off its pudding base and waters the hollandaise."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Land hot, in order",
+      "instruction": "Black pudding slab, egg on top, hollandaise spooned over generously — the sauce should run down the pudding's sides and pool slightly on the plate — then chives, black pepper, and the tomato alongside for relief.",
+      "sensoryCue": "the first cut through the egg lets the yolk run into the hollandaise, and the eating order is sauce-egg-pudding in one bite: dark, rich, sharp, hot. Everything at once and everything warm — the plate's whole test."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Hollandaise split or butter pooling",
+      "rootCause": "Butter poured too fast, or butter not hot enough",
+      "immediateFix": "1 tbsp hot water + 15 seconds' blending re-forms it; next time, thinner stream"
+    },
+    {
+      "symptom": "Hollandaise congealed by plating",
+      "rootCause": "Made too early",
+      "immediateFix": "It holds 20 minutes in the blender jug in a warm (not hot) water bath; re-whip 5 seconds before serving"
+    },
+    {
+      "symptom": "Eggs broke in the water",
+      "rootCause": "Too-fresh handled or violent simmer",
+      "immediateFix": "Bare simmer, cup-to-water slide, 3 minutes — the poached master's method"
+    },
+    {
+      "symptom": "Black pudding crumbled",
+      "rootCause": "Slices under 2 cm, or pressed too hard",
+      "immediateFix": "Thick slices, one gentle press only"
+    }
+  ],
+  "chefTips": [
+    "the blender hollandaise's safety margin is real but not infinite: butter poured too fast pools and the emulsion can break at the last second. The fix, if it happens, is known to every café cook — add a tablespoon of hot water (or one fresh yolk) and blend 15 seconds; it nearly always re-fo",
+    "the towel-drain is not fussiness; it is the difference between a benedict that holds and one that slides. The black pudding's seared crust is drier than a toasted muffin and grips a damp egg badly — a 3-second drain and a spoon-trimmed silhouette means the egg sits dead centre and stays th",
+    "Mise en place is the whole game — this plate has four moving parts (pudding, eggs, sauce, plates) and they all want to land in the same 90 seconds. Black pudding sliced, blender on the counter, poaching water heating, plates warming at 100 °C before anything starts.",
+    "The hollandaise's butter must be properly hot — fully melted and just bubbling, about 70 °C. The blender's whirl cools it fast; hot butter keeps the sauce warm and emulsified. Melt it in a small pan or the microwave (60–90 seconds) just before the eggs go in."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "butcherSpecKey": "bury-black-and-white-pudding",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/black-pudding-eggs-benedict/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/black-pudding-eggs-benedict/hero-16x9.webp",
+    "card4x3": "/images/recipes/black-pudding-eggs-benedict/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/black-pudding-eggs-benedict/card-4x3.webp",
+    "square1x1": "/images/recipes/black-pudding-eggs-benedict/square-1x1.webp",
+    "ogCard": "/images/og/black-pudding-eggs-benedict.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Black Pudding Eggs Benedict cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/black-pudding-eggs-benedict/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

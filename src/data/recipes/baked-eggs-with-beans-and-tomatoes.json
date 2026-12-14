@@ -1,0 +1,298 @@
+{
+  "id": "005",
+  "slug": "baked-eggs-with-beans-and-tomatoes",
+  "status": "published",
+  "titleEn": "Baked Eggs with Beans and Tomatoes",
+  "titleRegional": "Baked Eggs Skillet",
+  "pronunciationEn": "[baked eggs with beans and tomatoes (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Modern British Caff home and caff breakfast cookery (Modern British Kitchens), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The full English condensed into a single dish that bakes itself: beans and tomatoes simmered into a thick, savoury base, eggs cracked over, and the whole pan finished in the oven until the whites set and the yolks stay molten.  It is the café's beans-on-toast and the Mediterranean shakshuka meeting in the middle, and the result is the coziest 30-minute breakfast in the British canon — one pan, eaten with toasted, buttered bread straight from the board.",
+  "headnote": "The full English condensed into a single dish that bakes itself: beans and tomatoes simmered into a thick, savoury base, eggs cracked over, and the whole pan finished in the oven until the whites set and the yolks stay molten. It is the café's beans-on-toast and the Mediterranean shakshuka meeting in the middle, and the result is the coziest 30-minute breakfast in the British canon — one pan, eaten with toasted, buttered bread straight from the board. The technique worth learning is the base's reduction: the beans must thicken before the eggs go in, or their liquid floods the whites and leaves them ragged. Ten minutes of simmering turns the tin into a sauce — and the eggs poach in it rather than drowning.",
+  "course": "eggs-and-dairy",
+  "legacyCategory": "eggs-&-vegetables",
+  "region": "vegetarian-vegan-and-modern-caff",
+  "countyOrigin": "Modern British Kitchens",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Fish",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "passiveMinutes": 0,
+    "totalMinutes": 30
+  },
+  "temperatures": [
+    {
+      "label": "Oven / Fan Setting",
+      "celsius": 200,
+      "fanCelsius": 180,
+      "fahrenheit": 400,
+      "note": "Gas Mark 6 · preheat heavy baking trays thoroughly."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The base",
+      "items": [
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "olive oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "small onion, finely diced",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "garlic clove, sliced",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14.1,
+          "usUnit": "oz",
+          "item": "baked beans (1 tin)",
+          "prepNote": "or 300 g the homemade British-style baked beans",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "cherry tomatoes (about 16)",
+          "prepNote": "halved, or 1 tin plum tomatoes (400 g), drained and crushed",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tsp",
+          "item": "(10 g) tomato purée",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 0.3,
+          "usUnit": "tbsp",
+          "item": "mushroom ketchup or Worcestershire sauce",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "smoked paprika",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "A pinch of chilli flakes (0.5 g), optional",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    },
+    {
+      "group": "The eggs and finish",
+      "items": [
+        {
+          "metricQty": 220,
+          "metricUnit": "g",
+          "usQty": 7.8,
+          "usUnit": "oz",
+          "item": "large eggs",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "mature Cheddar or 40 g feta",
+          "prepNote": "crumbled (optional)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 0.35,
+          "usUnit": "oz",
+          "item": "fresh parsley or chives",
+          "prepNote": "chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "slices thick bread, toasted and buttered, or torn sourdough for dipping",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Build the base, 12–15 minutes",
+      "instruction": "Warm the oil in the pan over medium heat and soften the onion 6–7 minutes until translucent and beginning to colour at the edges. Add the garlic and paprika (and chilli if using) for 1 minute, then the tomato purée, beans, tomatoes, mushroom ketchup, and salt. Simmer 8–10 minutes, stirring occasionally, until the mixture is thick enough that a spoon dragged through leaves a trail that holds for 3 seconds.",
+      "timerMinutes": 7,
+      "sensoryCue": "the base mounds on a spoon, the tomatoes have collapsed into the beans, and the pan's edge shows a slow, thick bubble — not a watery slosh. This thickness is what the eggs need; a wet base makes ragged whites."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "The eggs and the bake, 8–10 minutes at 190 °C",
+      "instruction": "Take the pan off the heat. Make 4 wells in the base with the back of a spoon and crack an egg into each. Scatter the cheese between them if using. Bake 8–10 minutes, until the whites are just opaque and set and the yolks still dome and tremble.",
+      "timerMinutes": 10,
+      "sensoryCue": "the whites are set but custard-soft (they firm further in the first minute out), the yolks wobble when the pan is nudged. Pull them at the first full set — the carryover is real."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Finish and serve in the pan",
+      "instruction": "Scatter the herbs, bring the pan to the table on a board, and serve with the hot buttered toast for scooping and dipping.",
+      "sensoryCue": "the eating test: toast dragged through yolk, then base, in one dip — the dish's whole point."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Whites ragged and streaky into the base",
+      "rootCause": "Base too thin",
+      "immediateFix": "The full 8–10 minute reduction; the trail-holding spoon test is the gate"
+    },
+    {
+      "symptom": "Yolks hard by serving",
+      "rootCause": "Overbaked or rested too long",
+      "immediateFix": "Pull at first set — custard whites, trembling yolks; the pan finishes them"
+    },
+    {
+      "symptom": "Base tastes flat",
+      "rootCause": "Timid seasoning",
+      "immediateFix": "Mushroom ketchup and salt up; beans are sweet and need savoury depth"
+    },
+    {
+      "symptom": "Eggs spread across the whole pan",
+      "rootCause": "No wells made",
+      "immediateFix": "The spoon-wells cradle each egg and keep whites contained"
+    }
+  ],
+  "chefTips": [
+    "the yolk-window at this temperature is about 90 seconds wide, so check at 8 minutes by looking, not poking: opaque white with a visible liquid dome is done; translucent patches of white need 2 more minutes. The pan holds its heat for a good 5 minutes at the table, so erring just-early is t",
+    "Use a pan that can go from hob to oven — cast iron, stainless, or a flameproof ceramic dish, about 24 cm across. The base simmers on the hob; the eggs finish above it. If no such pan exists, simmer in a saucepan and pour into a buttered baking dish before the eggs.",
+    "Drain tinned plum tomatoes well — excess juice is the enemy of the thick base.",
+    "Warm the bread in a low oven (about 120 °C) while the dish bakes; it arrives crisp as the eggs land."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Egg Standard: British Lion Mark eggs are FSA-approved safe runny for all diners; non-Lion or unpasteurised US eggs should be cooked until whites and yolks are solid for vulnerable groups.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "butcherSpecKey": "british-beans-and-brown-sauce",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/baked-eggs-with-beans-and-tomatoes/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/baked-eggs-with-beans-and-tomatoes/hero-16x9.webp",
+    "card4x3": "/images/recipes/baked-eggs-with-beans-and-tomatoes/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/baked-eggs-with-beans-and-tomatoes/card-4x3.webp",
+    "square1x1": "/images/recipes/baked-eggs-with-beans-and-tomatoes/square-1x1.webp",
+    "ogCard": "/images/og/baked-eggs-with-beans-and-tomatoes.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Baked Eggs with Beans and Tomatoes cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/baked-eggs-with-beans-and-tomatoes/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

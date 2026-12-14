@@ -1,0 +1,369 @@
+{
+  "id": "013",
+  "slug": "bubble-and-squeak-eggs-benedict",
+  "status": "published",
+  "titleEn": "Bubble-and-Squeak Eggs Benedict",
+  "titleRegional": "Bubble Benedict",
+  "pronunciationEn": "[BUB-ul und skweek]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Named in 18th-century London kitchens for the audible hiss and pop of cold roast cabbage and mash frying crisp in dripping (Bristol & Bath).",
+  "spoSummary": "Two British institutions in one pan: the leftover mash-and-cabbage cake of Monday morning wearing the poached egg and hollandaise of Sunday brunch.  Mini bubble-and-squeak cakes are shaped, fried to a deep golden crust, and used exactly where the English muffin would sit — then the eggs Benedict architecture loads on top.",
+  "headnote": "Two British institutions in one pan: the leftover mash-and-cabbage cake of Monday morning wearing the poached egg and hollandaise of Sunday brunch. Mini bubble-and-squeak cakes are shaped, fried to a deep golden crust, and used exactly where the English muffin would sit — then the eggs Benedict architecture loads on top. It is the most satisfying kind of recipe: one that makes yesterday's leftovers feel like a decision rather than an economy. The hollandaise here is the blender version taught in full in the black pudding eggs benedict — same quantities, same unbreakable method, restated briefly below. The bubble cake is the new technique of this record: smaller than the whole-pan master, shaped to egg-size, and fried with more butter than the big cake needs because each small cake gets its own crust.",
+  "course": "eggs-and-dairy",
+  "legacyCategory": "modern-fry-ups",
+  "region": "west-country-and-cornish",
+  "countyOrigin": "Bristol & Bath",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Traditional British"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 20,
+    "passiveMinutes": 20,
+    "totalMinutes": 55
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Reheat Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The mini bubble cakes",
+      "items": [
+        {
+          "metricQty": 300,
+          "metricUnit": "g",
+          "usQty": 10.6,
+          "usUnit": "oz",
+          "item": "cold cooked mash (floury potatoes)",
+          "prepNote": "roughly textured",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "cold cooked cabbage or Brussels sprouts",
+          "prepNote": "squeezed very dry and roughly chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 20,
+          "metricUnit": "g",
+          "usQty": 0.71,
+          "usUnit": "oz",
+          "item": "unsalted butter",
+          "prepNote": "softened",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 20,
+          "metricUnit": "g",
+          "usQty": 0.71,
+          "usUnit": "oz",
+          "item": "mature Cheddar",
+          "prepNote": "grated (optional)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 20,
+          "metricUnit": "g",
+          "usQty": 0.71,
+          "usUnit": "oz",
+          "item": "butter plus 10 ml neutral oil",
+          "prepNote": "for frying",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The poached eggs",
+      "items": [
+        {
+          "metricQty": 220,
+          "metricUnit": "g",
+          "usQty": 7.8,
+          "usUnit": "oz",
+          "item": "large eggs, fresh",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 0.25,
+          "usUnit": "cup",
+          "item": "litres water with 30 ml white wine vinegar",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The blender hollandaise",
+      "items": [
+        {
+          "metricQty": 55,
+          "metricUnit": "g",
+          "usQty": 1.9,
+          "usUnit": "oz",
+          "item": "large egg yolks",
+          "prepNote": "3 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 0.3,
+          "usUnit": "tbsp",
+          "item": "lemon juice",
+          "prepNote": "plus more to taste",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 0.3,
+          "usUnit": "tbsp",
+          "item": "water",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 125,
+          "metricUnit": "g",
+          "usQty": 4.4,
+          "usUnit": "oz",
+          "item": "unsalted butter",
+          "prepNote": "melted and just bubbling",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "cayenne, 2 g salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To finish",
+      "items": [
+        {
+          "metricQty": 300,
+          "metricUnit": "g",
+          "usQty": 10.6,
+          "usUnit": "oz",
+          "item": "rashers back bacon, grilled or pan-crisped",
+          "prepNote": "6 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 0.35,
+          "usUnit": "oz",
+          "item": "chives",
+          "prepNote": "snipped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Black pepper",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Mix, shape, and chill the cakes",
+      "instruction": "Mash-mix the potato, cabbage, butter, cheese if using, salt, and pepper with a fork until it holds when squeezed. Shape 4 round cakes — about 110 g each, 8 cm across, 2 cm thick — pressing firmly with a ring or cupped hands to compact them. Chill 20 minutes.",
+      "timerMinutes": 20,
+      "sensoryCue": "each cake holds a clean edge and lifts off the board without slumping; the surface looks matte and dry. Sticky-shiny means the cabbage is still wet — squeeze again and reshape."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Fry the cakes to a deep crust, 5 minutes a side",
+      "instruction": "Heat the 20 g butter and oil in a non-stick pan over medium-low until foaming. Fry the cakes 4–5 minutes the first side, undisturbed, until deep golden, then flip gently and give the second side 4 minutes more. Hold on the warm plates.",
+      "timerMinutes": 5,
+      "sensoryCue": "both faces are crusty deep gold — darker than you'd dare for a bigger cake, because the small format wants maximum crust — and each cake is steaming hot throughout, with its centre held at 75 °C for 30 seconds on a clean food thermometer. Small cakes brown faster than the master's whole-pan version; medium-low, not medium."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Bacon, then eggs",
+      "instruction": "Crisp the bacon in the cakes' pan or under the grill — 4–5 minutes to glassy fat — and hold warm. Slide the eggs into the bare-simmering vinegar water and poach 3 minutes; drain on a towel and trim.",
+      "timerMinutes": 5,
+      "sensoryCue": "bacon glassy and flat; eggs set-whited, wobbling yolks, dry enough not to slide on their cake."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "The hollandaise, last, 60 seconds",
+      "instruction": "Yolks, lemon, water, salt, cayenne in the blender — whip 20 seconds — then the bubbling butter in a thin stream with the motor running. Thick, glossy, ribbon stage.",
+      "sensoryCue": "the sauce coats the blade and falls in a slow ribbon; taste and adjust lemon before it leaves the jug. It cannot wait — the eggs are on their cakes within a minute."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "Assemble — cake, bacon, egg, sauce",
+      "instruction": "A bubble cake, a rasher folded on top if using, the poached egg, and a generous spoon of hollandaise running down the sides. Chives and pepper over. Two plates, landed within the minute.",
+      "sensoryCue": "the cut test: yolk and hollandaise mingling down through the bacon into the cake's crust, and the first forkful is crust, smoke, yolk, and butter-sharp sauce all at once — the leftover plate wearing its Sunday best."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Cakes slumped or fell apart",
+      "rootCause": "Wet cabbage or warm mash",
+      "immediateFix": "Squeeze hard, chill 20 minutes — the master's two rules hold at every size"
+    },
+    {
+      "symptom": "Pale, soft crust",
+      "rootCause": "Butter not foaming, or heat too low",
+      "immediateFix": "Foam first; medium-low is gentle, not timid — the crust wants 5 real minutes"
+    },
+    {
+      "symptom": "Egg slid off the cake",
+      "rootCause": "Wet egg or cold cake",
+      "immediateFix": "Towel-drain the egg; the cake fresh from the pan grips"
+    },
+    {
+      "symptom": "Hollandaise thin",
+      "rootCause": "Butter too cool or poured too fast",
+      "immediateFix": "Blend 10 more seconds; the water-bath hold if plating stalls"
+    }
+  ],
+  "chefTips": [
+    "the mini format is more forgiving than the big cake — no dramatic plate-flip, just a confident single spatula turn — but it wants *more* butter per gram, because each small cake's crust is proportionally larger. The eating test: every bite should carry crust, not just the edges. That takes",
+    "spoon the hollandaise, never pour it. A poured sauce floods the plate and drowns the cake's crust — the one texture this dish exists to show off — while a spoonful placed on the egg's crown and coaxed over the sides with the spoon's back coats the yolk and runs deliberately. It is the same",
+    "The mash and cabbage must be cold and dry — the same non-negotiables as the bubble-and-squeak master. Fresh-cooked or warm mash makes gluey cakes that never crust. If starting from scratch, boil and chill the potatoes first, or use last night's roast potatoes crushed with the cab",
+    "Chill the shaped cakes 20 minutes before frying — small cakes are fragile, and the chill is what lets them flip clean."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": true,
+    "coreTempRule": "UK FSA Leftover Reheating Rule: Reheat bubble-and-squeak until steaming hot throughout, verifying the centre holds 75 °C (167 °F) for 30 seconds on a clean digital probe.",
+    "storageAndReheatRule": "Use cooked potato and cabbage mix within 2 days of originally cooking, stored at <=5 °C (41 °F). Reheat the cakes or disc only once to 75 °C (167 °F) for 30 seconds and never reheat them a second time."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use hot freshly boiled wet potatoes or un-squeezed cabbage, and never reheat bubble-and-squeak more than once."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/bubble-and-squeak-eggs-benedict/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/bubble-and-squeak-eggs-benedict/hero-16x9.webp",
+    "card4x3": "/images/recipes/bubble-and-squeak-eggs-benedict/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/bubble-and-squeak-eggs-benedict/card-4x3.webp",
+    "square1x1": "/images/recipes/bubble-and-squeak-eggs-benedict/square-1x1.webp",
+    "ogCard": "/images/og/bubble-and-squeak-eggs-benedict.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Bubble-and-Squeak Eggs Benedict cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/bubble-and-squeak-eggs-benedict/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

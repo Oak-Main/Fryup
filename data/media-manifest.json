@@ -1,0 +1,3799 @@
+{
+  "domain": "fryup.uk",
+  "generatedAt": "2026-12-14T15:31:41.654Z",
+  "recipes": {
+    "air-fryer-full-english-breakfast": {
+      "files": {
+        "heroAvif": "/images/recipes/air-fryer-full-english-breakfast/hero-16x9.avif",
+        "heroWebp": "/images/recipes/air-fryer-full-english-breakfast/hero-16x9.webp",
+        "cardAvif": "/images/recipes/air-fryer-full-english-breakfast/card-4x3.avif",
+        "cardWebp": "/images/recipes/air-fryer-full-english-breakfast/card-4x3.webp",
+        "squareWebp": "/images/recipes/air-fryer-full-english-breakfast/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 73324,
+        "heroWebp": 110836,
+        "cardAvif": 43012,
+        "cardWebp": 49538,
+        "squareWebp": 55420
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/air-fryer-full-english-breakfast/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Air-Fryer Full English Breakfast cooked in a home kitchen setting."
+    },
+    "air-fryer-hash-browns-from-scratch": {
+      "files": {
+        "heroAvif": "/images/recipes/air-fryer-hash-browns-from-scratch/hero-16x9.avif",
+        "heroWebp": "/images/recipes/air-fryer-hash-browns-from-scratch/hero-16x9.webp",
+        "cardAvif": "/images/recipes/air-fryer-hash-browns-from-scratch/card-4x3.avif",
+        "cardWebp": "/images/recipes/air-fryer-hash-browns-from-scratch/card-4x3.webp",
+        "squareWebp": "/images/recipes/air-fryer-hash-browns-from-scratch/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 65676,
+        "heroWebp": 90966,
+        "cardAvif": 37088,
+        "cardWebp": 52984,
+        "squareWebp": 49940
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/air-fryer-hash-browns-from-scratch/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Air-Fryer Hash Browns from Scratch cooked in a home kitchen setting."
+    },
+    "bacon-butty-with-brown-sauce": {
+      "files": {
+        "heroAvif": "/images/recipes/bacon-butty-with-brown-sauce/hero-16x9.avif",
+        "heroWebp": "/images/recipes/bacon-butty-with-brown-sauce/hero-16x9.webp",
+        "cardAvif": "/images/recipes/bacon-butty-with-brown-sauce/card-4x3.avif",
+        "cardWebp": "/images/recipes/bacon-butty-with-brown-sauce/card-4x3.webp",
+        "squareWebp": "/images/recipes/bacon-butty-with-brown-sauce/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 65676,
+        "heroWebp": 90966,
+        "cardAvif": 37088,
+        "cardWebp": 52984,
+        "squareWebp": 49940
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/bacon-butty-with-brown-sauce/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Bacon Butty with Brown Sauce cooked in a home kitchen setting."
+    },
+    "bacon-sausage-and-egg-breakfast-bap": {
+      "files": {
+        "heroAvif": "/images/recipes/bacon-sausage-and-egg-breakfast-bap/hero-16x9.avif",
+        "heroWebp": "/images/recipes/bacon-sausage-and-egg-breakfast-bap/hero-16x9.webp",
+        "cardAvif": "/images/recipes/bacon-sausage-and-egg-breakfast-bap/card-4x3.avif",
+        "cardWebp": "/images/recipes/bacon-sausage-and-egg-breakfast-bap/card-4x3.webp",
+        "squareWebp": "/images/recipes/bacon-sausage-and-egg-breakfast-bap/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 65676,
+        "heroWebp": 90966,
+        "cardAvif": 37088,
+        "cardWebp": 52984,
+        "squareWebp": 49940
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/bacon-sausage-and-egg-breakfast-bap/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Bacon, Sausage and Egg Breakfast Bap cooked in a home kitchen setting."
+    },
+    "baked-eggs-with-beans-and-tomatoes": {
+      "files": {
+        "heroAvif": "/images/recipes/baked-eggs-with-beans-and-tomatoes/hero-16x9.avif",
+        "heroWebp": "/images/recipes/baked-eggs-with-beans-and-tomatoes/hero-16x9.webp",
+        "cardAvif": "/images/recipes/baked-eggs-with-beans-and-tomatoes/card-4x3.avif",
+        "cardWebp": "/images/recipes/baked-eggs-with-beans-and-tomatoes/card-4x3.webp",
+        "squareWebp": "/images/recipes/baked-eggs-with-beans-and-tomatoes/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 64151,
+        "heroWebp": 89702,
+        "cardAvif": 36471,
+        "cardWebp": 52034,
+        "squareWebp": 49238
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/baked-eggs-with-beans-and-tomatoes/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Baked Eggs with Beans and Tomatoes cooked in a home kitchen setting."
+    },
+    "big-batch-full-english-for-six": {
+      "files": {
+        "heroAvif": "/images/recipes/big-batch-full-english-for-six/hero-16x9.avif",
+        "heroWebp": "/images/recipes/big-batch-full-english-for-six/hero-16x9.webp",
+        "cardAvif": "/images/recipes/big-batch-full-english-for-six/card-4x3.avif",
+        "cardWebp": "/images/recipes/big-batch-full-english-for-six/card-4x3.webp",
+        "squareWebp": "/images/recipes/big-batch-full-english-for-six/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/big-batch-full-english-for-six/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Big-Batch Full English for Six cooked in a home kitchen setting."
+    },
+    "black-pudding-and-fried-egg-stack": {
+      "files": {
+        "heroAvif": "/images/recipes/black-pudding-and-fried-egg-stack/hero-16x9.avif",
+        "heroWebp": "/images/recipes/black-pudding-and-fried-egg-stack/hero-16x9.webp",
+        "cardAvif": "/images/recipes/black-pudding-and-fried-egg-stack/card-4x3.avif",
+        "cardWebp": "/images/recipes/black-pudding-and-fried-egg-stack/card-4x3.webp",
+        "squareWebp": "/images/recipes/black-pudding-and-fried-egg-stack/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 67615,
+        "heroWebp": 95586,
+        "cardAvif": 37088,
+        "cardWebp": 52464,
+        "squareWebp": 49700
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/black-pudding-and-fried-egg-stack/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Black Pudding and Fried Egg Stack cooked in a home kitchen setting."
+    },
+    "black-pudding-eggs-benedict": {
+      "files": {
+        "heroAvif": "/images/recipes/black-pudding-eggs-benedict/hero-16x9.avif",
+        "heroWebp": "/images/recipes/black-pudding-eggs-benedict/hero-16x9.webp",
+        "cardAvif": "/images/recipes/black-pudding-eggs-benedict/card-4x3.avif",
+        "cardWebp": "/images/recipes/black-pudding-eggs-benedict/card-4x3.webp",
+        "squareWebp": "/images/recipes/black-pudding-eggs-benedict/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/black-pudding-eggs-benedict/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Black Pudding Eggs Benedict cooked in a home kitchen setting."
+    },
+    "black-pudding-with-caramelised-apple": {
+      "files": {
+        "heroAvif": "/images/recipes/black-pudding-with-caramelised-apple/hero-16x9.avif",
+        "heroWebp": "/images/recipes/black-pudding-with-caramelised-apple/hero-16x9.webp",
+        "cardAvif": "/images/recipes/black-pudding-with-caramelised-apple/card-4x3.avif",
+        "cardWebp": "/images/recipes/black-pudding-with-caramelised-apple/card-4x3.webp",
+        "squareWebp": "/images/recipes/black-pudding-with-caramelised-apple/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 67615,
+        "heroWebp": 95586,
+        "cardAvif": 37088,
+        "cardWebp": 52464,
+        "squareWebp": 49700
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/black-pudding-with-caramelised-apple/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Black Pudding with Caramelised Apple cooked in a home kitchen setting."
+    },
+    "breakfast-potato-rosti": {
+      "files": {
+        "heroAvif": "/images/recipes/breakfast-potato-rosti/hero-16x9.avif",
+        "heroWebp": "/images/recipes/breakfast-potato-rosti/hero-16x9.webp",
+        "cardAvif": "/images/recipes/breakfast-potato-rosti/card-4x3.avif",
+        "cardWebp": "/images/recipes/breakfast-potato-rosti/card-4x3.webp",
+        "squareWebp": "/images/recipes/breakfast-potato-rosti/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 65676,
+        "heroWebp": 90966,
+        "cardAvif": 37088,
+        "cardWebp": 52984,
+        "squareWebp": 49940
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/breakfast-potato-rosti/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Breakfast Potato Rösti cooked in a home kitchen setting."
+    },
+    "breakfast-scotch-eggs": {
+      "files": {
+        "heroAvif": "/images/recipes/breakfast-scotch-eggs/hero-16x9.avif",
+        "heroWebp": "/images/recipes/breakfast-scotch-eggs/hero-16x9.webp",
+        "cardAvif": "/images/recipes/breakfast-scotch-eggs/card-4x3.avif",
+        "cardWebp": "/images/recipes/breakfast-scotch-eggs/card-4x3.webp",
+        "squareWebp": "/images/recipes/breakfast-scotch-eggs/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/breakfast-scotch-eggs/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Breakfast Scotch Eggs cooked in a home kitchen setting."
+    },
+    "bubble-and-squeak-cakes": {
+      "files": {
+        "heroAvif": "/images/recipes/bubble-and-squeak-cakes/hero-16x9.avif",
+        "heroWebp": "/images/recipes/bubble-and-squeak-cakes/hero-16x9.webp",
+        "cardAvif": "/images/recipes/bubble-and-squeak-cakes/card-4x3.avif",
+        "cardWebp": "/images/recipes/bubble-and-squeak-cakes/card-4x3.webp",
+        "squareWebp": "/images/recipes/bubble-and-squeak-cakes/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 65676,
+        "heroWebp": 90966,
+        "cardAvif": 37088,
+        "cardWebp": 52984,
+        "squareWebp": 49940
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/bubble-and-squeak-cakes/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Bubble-and-Squeak Cakes cooked in a home kitchen setting."
+    },
+    "bubble-and-squeak-eggs-benedict": {
+      "files": {
+        "heroAvif": "/images/recipes/bubble-and-squeak-eggs-benedict/hero-16x9.avif",
+        "heroWebp": "/images/recipes/bubble-and-squeak-eggs-benedict/hero-16x9.webp",
+        "cardAvif": "/images/recipes/bubble-and-squeak-eggs-benedict/card-4x3.avif",
+        "cardWebp": "/images/recipes/bubble-and-squeak-eggs-benedict/card-4x3.webp",
+        "squareWebp": "/images/recipes/bubble-and-squeak-eggs-benedict/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/bubble-and-squeak-eggs-benedict/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Bubble-and-Squeak Eggs Benedict cooked in a home kitchen setting."
+    },
+    "bubble-and-squeak-with-fried-eggs": {
+      "files": {
+        "heroAvif": "/images/recipes/bubble-and-squeak-with-fried-eggs/hero-16x9.avif",
+        "heroWebp": "/images/recipes/bubble-and-squeak-with-fried-eggs/hero-16x9.webp",
+        "cardAvif": "/images/recipes/bubble-and-squeak-with-fried-eggs/card-4x3.avif",
+        "cardWebp": "/images/recipes/bubble-and-squeak-with-fried-eggs/card-4x3.webp",
+        "squareWebp": "/images/recipes/bubble-and-squeak-with-fried-eggs/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 65676,
+        "heroWebp": 90966,
+        "cardAvif": 37088,
+        "cardWebp": 52984,
+        "squareWebp": 49940
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/bubble-and-squeak-with-fried-eggs/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Bubble and Squeak with Fried Eggs cooked in a home kitchen setting."
+    },
+    "bubble-and-squeak": {
+      "files": {
+        "heroAvif": "/images/recipes/bubble-and-squeak/hero-16x9.avif",
+        "heroWebp": "/images/recipes/bubble-and-squeak/hero-16x9.webp",
+        "cardAvif": "/images/recipes/bubble-and-squeak/card-4x3.avif",
+        "cardWebp": "/images/recipes/bubble-and-squeak/card-4x3.webp",
+        "squareWebp": "/images/recipes/bubble-and-squeak/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 65676,
+        "heroWebp": 90966,
+        "cardAvif": 37088,
+        "cardWebp": 52984,
+        "squareWebp": 49940
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/bubble-and-squeak/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Bubble and Squeak cooked in a home kitchen setting."
+    },
+    "builders-breakfast": {
+      "files": {
+        "heroAvif": "/images/recipes/builders-breakfast/hero-16x9.avif",
+        "heroWebp": "/images/recipes/builders-breakfast/hero-16x9.webp",
+        "cardAvif": "/images/recipes/builders-breakfast/card-4x3.avif",
+        "cardWebp": "/images/recipes/builders-breakfast/card-4x3.webp",
+        "squareWebp": "/images/recipes/builders-breakfast/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/builders-breakfast/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Builder’s Breakfast cooked in a home kitchen setting."
+    },
+    "builders-tea": {
+      "files": {
+        "heroAvif": "/images/recipes/builders-tea/hero-16x9.avif",
+        "heroWebp": "/images/recipes/builders-tea/hero-16x9.webp",
+        "cardAvif": "/images/recipes/builders-tea/card-4x3.avif",
+        "cardWebp": "/images/recipes/builders-tea/card-4x3.webp",
+        "squareWebp": "/images/recipes/builders-tea/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/builders-tea/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Builder’s Tea cooked in a home kitchen setting."
+    },
+    "butter-basted-fried-eggs": {
+      "files": {
+        "heroAvif": "/images/recipes/butter-basted-fried-eggs/hero-16x9.avif",
+        "heroWebp": "/images/recipes/butter-basted-fried-eggs/hero-16x9.webp",
+        "cardAvif": "/images/recipes/butter-basted-fried-eggs/card-4x3.avif",
+        "cardWebp": "/images/recipes/butter-basted-fried-eggs/card-4x3.webp",
+        "squareWebp": "/images/recipes/butter-basted-fried-eggs/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 64151,
+        "heroWebp": 89702,
+        "cardAvif": 36471,
+        "cardWebp": 52034,
+        "squareWebp": 49238
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/butter-basted-fried-eggs/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Butter-Basted Fried Eggs cooked in a home kitchen setting."
+    },
+    "buttered-button-mushrooms": {
+      "files": {
+        "heroAvif": "/images/recipes/buttered-button-mushrooms/hero-16x9.avif",
+        "heroWebp": "/images/recipes/buttered-button-mushrooms/hero-16x9.webp",
+        "cardAvif": "/images/recipes/buttered-button-mushrooms/card-4x3.avif",
+        "cardWebp": "/images/recipes/buttered-button-mushrooms/card-4x3.webp",
+        "squareWebp": "/images/recipes/buttered-button-mushrooms/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 64151,
+        "heroWebp": 89702,
+        "cardAvif": 36471,
+        "cardWebp": 52034,
+        "squareWebp": 49238
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/buttered-button-mushrooms/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Buttered Button Mushrooms cooked in a home kitchen setting."
+    },
+    "cafe-style-fried-onions": {
+      "files": {
+        "heroAvif": "/images/recipes/cafe-style-fried-onions/hero-16x9.avif",
+        "heroWebp": "/images/recipes/cafe-style-fried-onions/hero-16x9.webp",
+        "cardAvif": "/images/recipes/cafe-style-fried-onions/card-4x3.avif",
+        "cardWebp": "/images/recipes/cafe-style-fried-onions/card-4x3.webp",
+        "squareWebp": "/images/recipes/cafe-style-fried-onions/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 64151,
+        "heroWebp": 89702,
+        "cardAvif": 36471,
+        "cardWebp": 52034,
+        "squareWebp": 49238
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/cafe-style-fried-onions/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Café-Style Fried Onions cooked in a home kitchen setting."
+    },
+    "camping-fry-up": {
+      "files": {
+        "heroAvif": "/images/recipes/camping-fry-up/hero-16x9.avif",
+        "heroWebp": "/images/recipes/camping-fry-up/hero-16x9.webp",
+        "cardAvif": "/images/recipes/camping-fry-up/card-4x3.avif",
+        "cardWebp": "/images/recipes/camping-fry-up/card-4x3.webp",
+        "squareWebp": "/images/recipes/camping-fry-up/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/camping-fry-up/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Camping Fry-Up cooked in a home kitchen setting."
+    },
+    "cheesy-beans-on-toast": {
+      "files": {
+        "heroAvif": "/images/recipes/cheesy-beans-on-toast/hero-16x9.avif",
+        "heroWebp": "/images/recipes/cheesy-beans-on-toast/hero-16x9.webp",
+        "cardAvif": "/images/recipes/cheesy-beans-on-toast/card-4x3.avif",
+        "cardWebp": "/images/recipes/cheesy-beans-on-toast/card-4x3.webp",
+        "squareWebp": "/images/recipes/cheesy-beans-on-toast/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 64151,
+        "heroWebp": 89702,
+        "cardAvif": 36471,
+        "cardWebp": 52034,
+        "squareWebp": 49238
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/cheesy-beans-on-toast/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Cheesy Beans on Toast cooked in a home kitchen setting."
+    },
+    "classic-beans-on-toast": {
+      "files": {
+        "heroAvif": "/images/recipes/classic-beans-on-toast/hero-16x9.avif",
+        "heroWebp": "/images/recipes/classic-beans-on-toast/hero-16x9.webp",
+        "cardAvif": "/images/recipes/classic-beans-on-toast/card-4x3.avif",
+        "cardWebp": "/images/recipes/classic-beans-on-toast/card-4x3.webp",
+        "squareWebp": "/images/recipes/classic-beans-on-toast/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 64151,
+        "heroWebp": 89702,
+        "cardAvif": 36471,
+        "cardWebp": 52034,
+        "squareWebp": 49238
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/classic-beans-on-toast/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Classic Beans on Toast cooked in a home kitchen setting."
+    },
+    "classic-full-english-breakfast": {
+      "files": {
+        "heroAvif": "/images/recipes/classic-full-english-breakfast/hero-16x9.avif",
+        "heroWebp": "/images/recipes/classic-full-english-breakfast/hero-16x9.webp",
+        "cardAvif": "/images/recipes/classic-full-english-breakfast/card-4x3.avif",
+        "cardWebp": "/images/recipes/classic-full-english-breakfast/card-4x3.webp",
+        "squareWebp": "/images/recipes/classic-full-english-breakfast/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 71271,
+        "heroWebp": 98150,
+        "cardAvif": 40770,
+        "cardWebp": 51494,
+        "squareWebp": 47638
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/classic-full-english-breakfast/",
+      "attributionRequired": false,
+      "alt": "A sizzling traditional Full English Breakfast served on a dark rustic plate with sausages, bacon, fried egg, black pudding, baked beans, tomatoes, mushrooms, and fried bread."
+    },
+    "cornish-hogs-pudding-breakfast": {
+      "files": {
+        "heroAvif": "/images/recipes/cornish-hogs-pudding-breakfast/hero-16x9.avif",
+        "heroWebp": "/images/recipes/cornish-hogs-pudding-breakfast/hero-16x9.webp",
+        "cardAvif": "/images/recipes/cornish-hogs-pudding-breakfast/card-4x3.avif",
+        "cardWebp": "/images/recipes/cornish-hogs-pudding-breakfast/card-4x3.webp",
+        "squareWebp": "/images/recipes/cornish-hogs-pudding-breakfast/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 67615,
+        "heroWebp": 95586,
+        "cardAvif": 37088,
+        "cardWebp": 52464,
+        "squareWebp": 49700
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/cornish-hogs-pudding-breakfast/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Cornish Hog’s Pudding Breakfast cooked in a home kitchen setting."
+    },
+    "creamy-chive-scrambled-eggs": {
+      "files": {
+        "heroAvif": "/images/recipes/creamy-chive-scrambled-eggs/hero-16x9.avif",
+        "heroWebp": "/images/recipes/creamy-chive-scrambled-eggs/hero-16x9.webp",
+        "cardAvif": "/images/recipes/creamy-chive-scrambled-eggs/card-4x3.avif",
+        "cardWebp": "/images/recipes/creamy-chive-scrambled-eggs/card-4x3.webp",
+        "squareWebp": "/images/recipes/creamy-chive-scrambled-eggs/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 64151,
+        "heroWebp": 89702,
+        "cardAvif": 36471,
+        "cardWebp": 52034,
+        "squareWebp": 49238
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/creamy-chive-scrambled-eggs/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Creamy Chive Scrambled Eggs cooked in a home kitchen setting."
+    },
+    "crispy-breakfast-potato-cubes": {
+      "files": {
+        "heroAvif": "/images/recipes/crispy-breakfast-potato-cubes/hero-16x9.avif",
+        "heroWebp": "/images/recipes/crispy-breakfast-potato-cubes/hero-16x9.webp",
+        "cardAvif": "/images/recipes/crispy-breakfast-potato-cubes/card-4x3.avif",
+        "cardWebp": "/images/recipes/crispy-breakfast-potato-cubes/card-4x3.webp",
+        "squareWebp": "/images/recipes/crispy-breakfast-potato-cubes/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 65676,
+        "heroWebp": 90966,
+        "cardAvif": 37088,
+        "cardWebp": 52984,
+        "squareWebp": 49940
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/crispy-breakfast-potato-cubes/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Crispy Breakfast Potato Cubes cooked in a home kitchen setting."
+    },
+    "crispy-edged-fried-eggs": {
+      "files": {
+        "heroAvif": "/images/recipes/crispy-edged-fried-eggs/hero-16x9.avif",
+        "heroWebp": "/images/recipes/crispy-edged-fried-eggs/hero-16x9.webp",
+        "cardAvif": "/images/recipes/crispy-edged-fried-eggs/card-4x3.avif",
+        "cardWebp": "/images/recipes/crispy-edged-fried-eggs/card-4x3.webp",
+        "squareWebp": "/images/recipes/crispy-edged-fried-eggs/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 64151,
+        "heroWebp": 89702,
+        "cardAvif": 36471,
+        "cardWebp": 52034,
+        "squareWebp": 49238
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/crispy-edged-fried-eggs/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Crispy-Edged Fried Eggs cooked in a home kitchen setting."
+    },
+    "cumberland-sausage-fry-up": {
+      "files": {
+        "heroAvif": "/images/recipes/cumberland-sausage-fry-up/hero-16x9.avif",
+        "heroWebp": "/images/recipes/cumberland-sausage-fry-up/hero-16x9.webp",
+        "cardAvif": "/images/recipes/cumberland-sausage-fry-up/card-4x3.avif",
+        "cardWebp": "/images/recipes/cumberland-sausage-fry-up/card-4x3.webp",
+        "squareWebp": "/images/recipes/cumberland-sausage-fry-up/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 67615,
+        "heroWebp": 95586,
+        "cardAvif": 37088,
+        "cardWebp": 52464,
+        "squareWebp": 49700
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/cumberland-sausage-fry-up/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Cumberland Sausage Fry-Up cooked in a home kitchen setting."
+    },
+    "devilled-kidneys-on-toast": {
+      "files": {
+        "heroAvif": "/images/recipes/devilled-kidneys-on-toast/hero-16x9.avif",
+        "heroWebp": "/images/recipes/devilled-kidneys-on-toast/hero-16x9.webp",
+        "cardAvif": "/images/recipes/devilled-kidneys-on-toast/card-4x3.avif",
+        "cardWebp": "/images/recipes/devilled-kidneys-on-toast/card-4x3.webp",
+        "squareWebp": "/images/recipes/devilled-kidneys-on-toast/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 67615,
+        "heroWebp": 95586,
+        "cardAvif": 37088,
+        "cardWebp": 52464,
+        "squareWebp": 49700
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/devilled-kidneys-on-toast/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Devilled Kidneys on Toast cooked in a home kitchen setting."
+    },
+    "foolproof-poached-eggs": {
+      "files": {
+        "heroAvif": "/images/recipes/foolproof-poached-eggs/hero-16x9.avif",
+        "heroWebp": "/images/recipes/foolproof-poached-eggs/hero-16x9.webp",
+        "cardAvif": "/images/recipes/foolproof-poached-eggs/card-4x3.avif",
+        "cardWebp": "/images/recipes/foolproof-poached-eggs/card-4x3.webp",
+        "squareWebp": "/images/recipes/foolproof-poached-eggs/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 64151,
+        "heroWebp": 89702,
+        "cardAvif": 36471,
+        "cardWebp": 52034,
+        "squareWebp": 49238
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/foolproof-poached-eggs/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Foolproof Poached Eggs cooked in a home kitchen setting."
+    },
+    "fried-egg-sandwich": {
+      "files": {
+        "heroAvif": "/images/recipes/fried-egg-sandwich/hero-16x9.avif",
+        "heroWebp": "/images/recipes/fried-egg-sandwich/hero-16x9.webp",
+        "cardAvif": "/images/recipes/fried-egg-sandwich/card-4x3.avif",
+        "cardWebp": "/images/recipes/fried-egg-sandwich/card-4x3.webp",
+        "squareWebp": "/images/recipes/fried-egg-sandwich/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 65676,
+        "heroWebp": 90966,
+        "cardAvif": 37088,
+        "cardWebp": 52984,
+        "squareWebp": 49940
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/fried-egg-sandwich/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Fried Egg Sandwich cooked in a home kitchen setting."
+    },
+    "fried-eggs-with-black-pudding-crumb": {
+      "files": {
+        "heroAvif": "/images/recipes/fried-eggs-with-black-pudding-crumb/hero-16x9.avif",
+        "heroWebp": "/images/recipes/fried-eggs-with-black-pudding-crumb/hero-16x9.webp",
+        "cardAvif": "/images/recipes/fried-eggs-with-black-pudding-crumb/card-4x3.avif",
+        "cardWebp": "/images/recipes/fried-eggs-with-black-pudding-crumb/card-4x3.webp",
+        "squareWebp": "/images/recipes/fried-eggs-with-black-pudding-crumb/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 64151,
+        "heroWebp": 89702,
+        "cardAvif": 36471,
+        "cardWebp": 52034,
+        "squareWebp": 49238
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/fried-eggs-with-black-pudding-crumb/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Fried Eggs with Black Pudding Crumb cooked in a home kitchen setting."
+    },
+    "full-english-breakfast-burrito": {
+      "files": {
+        "heroAvif": "/images/recipes/full-english-breakfast-burrito/hero-16x9.avif",
+        "heroWebp": "/images/recipes/full-english-breakfast-burrito/hero-16x9.webp",
+        "cardAvif": "/images/recipes/full-english-breakfast-burrito/card-4x3.avif",
+        "cardWebp": "/images/recipes/full-english-breakfast-burrito/card-4x3.webp",
+        "squareWebp": "/images/recipes/full-english-breakfast-burrito/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/full-english-breakfast-burrito/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Full English Breakfast Burrito cooked in a home kitchen setting."
+    },
+    "full-english-breakfast-hash": {
+      "files": {
+        "heroAvif": "/images/recipes/full-english-breakfast-hash/hero-16x9.avif",
+        "heroWebp": "/images/recipes/full-english-breakfast-hash/hero-16x9.webp",
+        "cardAvif": "/images/recipes/full-english-breakfast-hash/card-4x3.avif",
+        "cardWebp": "/images/recipes/full-english-breakfast-hash/card-4x3.webp",
+        "squareWebp": "/images/recipes/full-english-breakfast-hash/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/full-english-breakfast-hash/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Full English Breakfast Hash cooked in a home kitchen setting."
+    },
+    "full-english-breakfast-muffin": {
+      "files": {
+        "heroAvif": "/images/recipes/full-english-breakfast-muffin/hero-16x9.avif",
+        "heroWebp": "/images/recipes/full-english-breakfast-muffin/hero-16x9.webp",
+        "cardAvif": "/images/recipes/full-english-breakfast-muffin/card-4x3.avif",
+        "cardWebp": "/images/recipes/full-english-breakfast-muffin/card-4x3.webp",
+        "squareWebp": "/images/recipes/full-english-breakfast-muffin/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/full-english-breakfast-muffin/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Full English Breakfast Muffin cooked in a home kitchen setting."
+    },
+    "full-english-breakfast-pie": {
+      "files": {
+        "heroAvif": "/images/recipes/full-english-breakfast-pie/hero-16x9.avif",
+        "heroWebp": "/images/recipes/full-english-breakfast-pie/hero-16x9.webp",
+        "cardAvif": "/images/recipes/full-english-breakfast-pie/card-4x3.avif",
+        "cardWebp": "/images/recipes/full-english-breakfast-pie/card-4x3.webp",
+        "squareWebp": "/images/recipes/full-english-breakfast-pie/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/full-english-breakfast-pie/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Full English Breakfast Pie cooked in a home kitchen setting."
+    },
+    "full-english-breakfast-pizza": {
+      "files": {
+        "heroAvif": "/images/recipes/full-english-breakfast-pizza/hero-16x9.avif",
+        "heroWebp": "/images/recipes/full-english-breakfast-pizza/hero-16x9.webp",
+        "cardAvif": "/images/recipes/full-english-breakfast-pizza/card-4x3.avif",
+        "cardWebp": "/images/recipes/full-english-breakfast-pizza/card-4x3.webp",
+        "squareWebp": "/images/recipes/full-english-breakfast-pizza/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/full-english-breakfast-pizza/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Full English Breakfast Pizza cooked in a home kitchen setting."
+    },
+    "full-english-breakfast-toastie": {
+      "files": {
+        "heroAvif": "/images/recipes/full-english-breakfast-toastie/hero-16x9.avif",
+        "heroWebp": "/images/recipes/full-english-breakfast-toastie/hero-16x9.webp",
+        "cardAvif": "/images/recipes/full-english-breakfast-toastie/card-4x3.avif",
+        "cardWebp": "/images/recipes/full-english-breakfast-toastie/card-4x3.webp",
+        "squareWebp": "/images/recipes/full-english-breakfast-toastie/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 65676,
+        "heroWebp": 90966,
+        "cardAvif": 37088,
+        "cardWebp": 52984,
+        "squareWebp": 49940
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/full-english-breakfast-toastie/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Full English Breakfast Toastie cooked in a home kitchen setting."
+    },
+    "full-english-breakfast-wrap": {
+      "files": {
+        "heroAvif": "/images/recipes/full-english-breakfast-wrap/hero-16x9.avif",
+        "heroWebp": "/images/recipes/full-english-breakfast-wrap/hero-16x9.webp",
+        "cardAvif": "/images/recipes/full-english-breakfast-wrap/card-4x3.avif",
+        "cardWebp": "/images/recipes/full-english-breakfast-wrap/card-4x3.webp",
+        "squareWebp": "/images/recipes/full-english-breakfast-wrap/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/full-english-breakfast-wrap/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Full English Breakfast Wrap cooked in a home kitchen setting."
+    },
+    "gammon-steak-with-fried-eggs": {
+      "files": {
+        "heroAvif": "/images/recipes/gammon-steak-with-fried-eggs/hero-16x9.avif",
+        "heroWebp": "/images/recipes/gammon-steak-with-fried-eggs/hero-16x9.webp",
+        "cardAvif": "/images/recipes/gammon-steak-with-fried-eggs/card-4x3.avif",
+        "cardWebp": "/images/recipes/gammon-steak-with-fried-eggs/card-4x3.webp",
+        "squareWebp": "/images/recipes/gammon-steak-with-fried-eggs/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 67615,
+        "heroWebp": 95586,
+        "cardAvif": 37088,
+        "cardWebp": 52464,
+        "squareWebp": 49700
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/gammon-steak-with-fried-eggs/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Gammon Steak with Fried Eggs cooked in a home kitchen setting."
+    },
+    "garlic-thyme-field-mushrooms": {
+      "files": {
+        "heroAvif": "/images/recipes/garlic-thyme-field-mushrooms/hero-16x9.avif",
+        "heroWebp": "/images/recipes/garlic-thyme-field-mushrooms/hero-16x9.webp",
+        "cardAvif": "/images/recipes/garlic-thyme-field-mushrooms/card-4x3.avif",
+        "cardWebp": "/images/recipes/garlic-thyme-field-mushrooms/card-4x3.webp",
+        "squareWebp": "/images/recipes/garlic-thyme-field-mushrooms/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 64151,
+        "heroWebp": 89702,
+        "cardAvif": 36471,
+        "cardWebp": 52034,
+        "squareWebp": 49238
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/garlic-thyme-field-mushrooms/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Garlic-Thyme Field Mushrooms cooked in a home kitchen setting."
+    },
+    "gluten-free-full-english-breakfast": {
+      "files": {
+        "heroAvif": "/images/recipes/gluten-free-full-english-breakfast/hero-16x9.avif",
+        "heroWebp": "/images/recipes/gluten-free-full-english-breakfast/hero-16x9.webp",
+        "cardAvif": "/images/recipes/gluten-free-full-english-breakfast/card-4x3.avif",
+        "cardWebp": "/images/recipes/gluten-free-full-english-breakfast/card-4x3.webp",
+        "squareWebp": "/images/recipes/gluten-free-full-english-breakfast/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/gluten-free-full-english-breakfast/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Gluten-Free Full English Breakfast cooked in a home kitchen setting."
+    },
+    "grilled-breakfast-tomatoes": {
+      "files": {
+        "heroAvif": "/images/recipes/grilled-breakfast-tomatoes/hero-16x9.avif",
+        "heroWebp": "/images/recipes/grilled-breakfast-tomatoes/hero-16x9.webp",
+        "cardAvif": "/images/recipes/grilled-breakfast-tomatoes/card-4x3.avif",
+        "cardWebp": "/images/recipes/grilled-breakfast-tomatoes/card-4x3.webp",
+        "squareWebp": "/images/recipes/grilled-breakfast-tomatoes/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 64151,
+        "heroWebp": 89702,
+        "cardAvif": 36471,
+        "cardWebp": 52034,
+        "squareWebp": 49238
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/grilled-breakfast-tomatoes/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Grilled Breakfast Tomatoes cooked in a home kitchen setting."
+    },
+    "grilled-portobello-breakfast-mushrooms": {
+      "files": {
+        "heroAvif": "/images/recipes/grilled-portobello-breakfast-mushrooms/hero-16x9.avif",
+        "heroWebp": "/images/recipes/grilled-portobello-breakfast-mushrooms/hero-16x9.webp",
+        "cardAvif": "/images/recipes/grilled-portobello-breakfast-mushrooms/card-4x3.avif",
+        "cardWebp": "/images/recipes/grilled-portobello-breakfast-mushrooms/card-4x3.webp",
+        "squareWebp": "/images/recipes/grilled-portobello-breakfast-mushrooms/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 64151,
+        "heroWebp": 89702,
+        "cardAvif": 36471,
+        "cardWebp": 52034,
+        "squareWebp": 49238
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/grilled-portobello-breakfast-mushrooms/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Grilled Portobello Breakfast Mushrooms cooked in a home kitchen setting."
+    },
+    "higher-protein-full-english-breakfast": {
+      "files": {
+        "heroAvif": "/images/recipes/higher-protein-full-english-breakfast/hero-16x9.avif",
+        "heroWebp": "/images/recipes/higher-protein-full-english-breakfast/hero-16x9.webp",
+        "cardAvif": "/images/recipes/higher-protein-full-english-breakfast/card-4x3.avif",
+        "cardWebp": "/images/recipes/higher-protein-full-english-breakfast/card-4x3.webp",
+        "squareWebp": "/images/recipes/higher-protein-full-english-breakfast/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/higher-protein-full-english-breakfast/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Higher-Protein Full English Breakfast cooked in a home kitchen setting."
+    },
+    "homemade-british-style-baked-beans": {
+      "files": {
+        "heroAvif": "/images/recipes/homemade-british-style-baked-beans/hero-16x9.avif",
+        "heroWebp": "/images/recipes/homemade-british-style-baked-beans/hero-16x9.webp",
+        "cardAvif": "/images/recipes/homemade-british-style-baked-beans/card-4x3.avif",
+        "cardWebp": "/images/recipes/homemade-british-style-baked-beans/card-4x3.webp",
+        "squareWebp": "/images/recipes/homemade-british-style-baked-beans/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 68949,
+        "heroWebp": 99920,
+        "cardAvif": 41994,
+        "cardWebp": 54964,
+        "squareWebp": 58170
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/homemade-british-style-baked-beans/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Homemade British-Style Baked Beans cooked in a home kitchen setting."
+    },
+    "homemade-brown-breakfast-sauce": {
+      "files": {
+        "heroAvif": "/images/recipes/homemade-brown-breakfast-sauce/hero-16x9.avif",
+        "heroWebp": "/images/recipes/homemade-brown-breakfast-sauce/hero-16x9.webp",
+        "cardAvif": "/images/recipes/homemade-brown-breakfast-sauce/card-4x3.avif",
+        "cardWebp": "/images/recipes/homemade-brown-breakfast-sauce/card-4x3.webp",
+        "squareWebp": "/images/recipes/homemade-brown-breakfast-sauce/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/homemade-brown-breakfast-sauce/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Homemade Brown Breakfast Sauce cooked in a home kitchen setting."
+    },
+    "homemade-crumpets": {
+      "files": {
+        "heroAvif": "/images/recipes/homemade-crumpets/hero-16x9.avif",
+        "heroWebp": "/images/recipes/homemade-crumpets/hero-16x9.webp",
+        "cardAvif": "/images/recipes/homemade-crumpets/card-4x3.avif",
+        "cardWebp": "/images/recipes/homemade-crumpets/card-4x3.webp",
+        "squareWebp": "/images/recipes/homemade-crumpets/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 65676,
+        "heroWebp": 90966,
+        "cardAvif": 37088,
+        "cardWebp": 52984,
+        "squareWebp": 49940
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/homemade-crumpets/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Homemade Crumpets cooked in a home kitchen setting."
+    },
+    "homemade-cumberland-sausage-ring": {
+      "files": {
+        "heroAvif": "/images/recipes/homemade-cumberland-sausage-ring/hero-16x9.avif",
+        "heroWebp": "/images/recipes/homemade-cumberland-sausage-ring/hero-16x9.webp",
+        "cardAvif": "/images/recipes/homemade-cumberland-sausage-ring/card-4x3.avif",
+        "cardWebp": "/images/recipes/homemade-cumberland-sausage-ring/card-4x3.webp",
+        "squareWebp": "/images/recipes/homemade-cumberland-sausage-ring/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 67615,
+        "heroWebp": 95586,
+        "cardAvif": 37088,
+        "cardWebp": 52464,
+        "squareWebp": 49700
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/homemade-cumberland-sausage-ring/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Homemade Cumberland Sausage Ring cooked in a home kitchen setting."
+    },
+    "homemade-english-muffins": {
+      "files": {
+        "heroAvif": "/images/recipes/homemade-english-muffins/hero-16x9.avif",
+        "heroWebp": "/images/recipes/homemade-english-muffins/hero-16x9.webp",
+        "cardAvif": "/images/recipes/homemade-english-muffins/card-4x3.avif",
+        "cardWebp": "/images/recipes/homemade-english-muffins/card-4x3.webp",
+        "squareWebp": "/images/recipes/homemade-english-muffins/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 65676,
+        "heroWebp": 90966,
+        "cardAvif": 37088,
+        "cardWebp": 52984,
+        "squareWebp": 49940
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/homemade-english-muffins/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Homemade English Muffins cooked in a home kitchen setting."
+    },
+    "homemade-hash-browns": {
+      "files": {
+        "heroAvif": "/images/recipes/homemade-hash-browns/hero-16x9.avif",
+        "heroWebp": "/images/recipes/homemade-hash-browns/hero-16x9.webp",
+        "cardAvif": "/images/recipes/homemade-hash-browns/card-4x3.avif",
+        "cardWebp": "/images/recipes/homemade-hash-browns/card-4x3.webp",
+        "squareWebp": "/images/recipes/homemade-hash-browns/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 65676,
+        "heroWebp": 90966,
+        "cardAvif": 37088,
+        "cardWebp": 52984,
+        "squareWebp": 49940
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/homemade-hash-browns/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Homemade Hash Browns cooked in a home kitchen setting."
+    },
+    "homemade-lincolnshire-sausages": {
+      "files": {
+        "heroAvif": "/images/recipes/homemade-lincolnshire-sausages/hero-16x9.avif",
+        "heroWebp": "/images/recipes/homemade-lincolnshire-sausages/hero-16x9.webp",
+        "cardAvif": "/images/recipes/homemade-lincolnshire-sausages/card-4x3.avif",
+        "cardWebp": "/images/recipes/homemade-lincolnshire-sausages/card-4x3.webp",
+        "squareWebp": "/images/recipes/homemade-lincolnshire-sausages/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 67615,
+        "heroWebp": 95586,
+        "cardAvif": 37088,
+        "cardWebp": 52464,
+        "squareWebp": 49700
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/homemade-lincolnshire-sausages/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Homemade Lincolnshire Sausages cooked in a home kitchen setting."
+    },
+    "homemade-tomato-ketchup": {
+      "files": {
+        "heroAvif": "/images/recipes/homemade-tomato-ketchup/hero-16x9.avif",
+        "heroWebp": "/images/recipes/homemade-tomato-ketchup/hero-16x9.webp",
+        "cardAvif": "/images/recipes/homemade-tomato-ketchup/card-4x3.avif",
+        "cardWebp": "/images/recipes/homemade-tomato-ketchup/card-4x3.webp",
+        "squareWebp": "/images/recipes/homemade-tomato-ketchup/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/homemade-tomato-ketchup/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Homemade Tomato Ketchup cooked in a home kitchen setting."
+    },
+    "kippers-with-lemon-parsley-butter": {
+      "files": {
+        "heroAvif": "/images/recipes/kippers-with-lemon-parsley-butter/hero-16x9.avif",
+        "heroWebp": "/images/recipes/kippers-with-lemon-parsley-butter/hero-16x9.webp",
+        "cardAvif": "/images/recipes/kippers-with-lemon-parsley-butter/card-4x3.avif",
+        "cardWebp": "/images/recipes/kippers-with-lemon-parsley-butter/card-4x3.webp",
+        "squareWebp": "/images/recipes/kippers-with-lemon-parsley-butter/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 67615,
+        "heroWebp": 95586,
+        "cardAvif": 37088,
+        "cardWebp": 52464,
+        "squareWebp": 49700
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/kippers-with-lemon-parsley-butter/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Kippers with Lemon-Parsley Butter cooked in a home kitchen setting."
+    },
+    "lighter-full-english-breakfast": {
+      "files": {
+        "heroAvif": "/images/recipes/lighter-full-english-breakfast/hero-16x9.avif",
+        "heroWebp": "/images/recipes/lighter-full-english-breakfast/hero-16x9.webp",
+        "cardAvif": "/images/recipes/lighter-full-english-breakfast/card-4x3.avif",
+        "cardWebp": "/images/recipes/lighter-full-english-breakfast/card-4x3.webp",
+        "squareWebp": "/images/recipes/lighter-full-english-breakfast/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/lighter-full-english-breakfast/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Lighter Full English Breakfast cooked in a home kitchen setting."
+    },
+    "lincolnshire-sausage-fry-up": {
+      "files": {
+        "heroAvif": "/images/recipes/lincolnshire-sausage-fry-up/hero-16x9.avif",
+        "heroWebp": "/images/recipes/lincolnshire-sausage-fry-up/hero-16x9.webp",
+        "cardAvif": "/images/recipes/lincolnshire-sausage-fry-up/card-4x3.avif",
+        "cardWebp": "/images/recipes/lincolnshire-sausage-fry-up/card-4x3.webp",
+        "squareWebp": "/images/recipes/lincolnshire-sausage-fry-up/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 67615,
+        "heroWebp": 95586,
+        "cardAvif": 37088,
+        "cardWebp": 52464,
+        "squareWebp": 49700
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/lincolnshire-sausage-fry-up/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Lincolnshire Sausage Fry-Up cooked in a home kitchen setting."
+    },
+    "loose-leaf-english-breakfast-tea": {
+      "files": {
+        "heroAvif": "/images/recipes/loose-leaf-english-breakfast-tea/hero-16x9.avif",
+        "heroWebp": "/images/recipes/loose-leaf-english-breakfast-tea/hero-16x9.webp",
+        "cardAvif": "/images/recipes/loose-leaf-english-breakfast-tea/card-4x3.avif",
+        "cardWebp": "/images/recipes/loose-leaf-english-breakfast-tea/card-4x3.webp",
+        "squareWebp": "/images/recipes/loose-leaf-english-breakfast-tea/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/loose-leaf-english-breakfast-tea/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Loose-Leaf English Breakfast Tea cooked in a home kitchen setting."
+    },
+    "mini-full-english-brunch-plates": {
+      "files": {
+        "heroAvif": "/images/recipes/mini-full-english-brunch-plates/hero-16x9.avif",
+        "heroWebp": "/images/recipes/mini-full-english-brunch-plates/hero-16x9.webp",
+        "cardAvif": "/images/recipes/mini-full-english-brunch-plates/card-4x3.avif",
+        "cardWebp": "/images/recipes/mini-full-english-brunch-plates/card-4x3.webp",
+        "squareWebp": "/images/recipes/mini-full-english-brunch-plates/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/mini-full-english-brunch-plates/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Mini Full English Brunch Plates cooked in a home kitchen setting."
+    },
+    "mushrooms-tomatoes-and-spinach-fry-up": {
+      "files": {
+        "heroAvif": "/images/recipes/mushrooms-tomatoes-and-spinach-fry-up/hero-16x9.avif",
+        "heroWebp": "/images/recipes/mushrooms-tomatoes-and-spinach-fry-up/hero-16x9.webp",
+        "cardAvif": "/images/recipes/mushrooms-tomatoes-and-spinach-fry-up/card-4x3.avif",
+        "cardWebp": "/images/recipes/mushrooms-tomatoes-and-spinach-fry-up/card-4x3.webp",
+        "squareWebp": "/images/recipes/mushrooms-tomatoes-and-spinach-fry-up/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 64151,
+        "heroWebp": 89702,
+        "cardAvif": 36471,
+        "cardWebp": 52034,
+        "squareWebp": 49238
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/mushrooms-tomatoes-and-spinach-fry-up/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Mushrooms, Tomatoes and Spinach Fry-Up cooked in a home kitchen setting."
+    },
+    "one-pan-cast-iron-fry-up": {
+      "files": {
+        "heroAvif": "/images/recipes/one-pan-cast-iron-fry-up/hero-16x9.avif",
+        "heroWebp": "/images/recipes/one-pan-cast-iron-fry-up/hero-16x9.webp",
+        "cardAvif": "/images/recipes/one-pan-cast-iron-fry-up/card-4x3.avif",
+        "cardWebp": "/images/recipes/one-pan-cast-iron-fry-up/card-4x3.webp",
+        "squareWebp": "/images/recipes/one-pan-cast-iron-fry-up/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/one-pan-cast-iron-fry-up/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of One-Pan Cast-Iron Fry-Up cooked in a home kitchen setting."
+    },
+    "outdoor-flat-top-fry-up": {
+      "files": {
+        "heroAvif": "/images/recipes/outdoor-flat-top-fry-up/hero-16x9.avif",
+        "heroWebp": "/images/recipes/outdoor-flat-top-fry-up/hero-16x9.webp",
+        "cardAvif": "/images/recipes/outdoor-flat-top-fry-up/card-4x3.avif",
+        "cardWebp": "/images/recipes/outdoor-flat-top-fry-up/card-4x3.webp",
+        "squareWebp": "/images/recipes/outdoor-flat-top-fry-up/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/outdoor-flat-top-fry-up/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Outdoor Flat-Top Fry-Up cooked in a home kitchen setting."
+    },
+    "oven-baked-british-back-bacon": {
+      "files": {
+        "heroAvif": "/images/recipes/oven-baked-british-back-bacon/hero-16x9.avif",
+        "heroWebp": "/images/recipes/oven-baked-british-back-bacon/hero-16x9.webp",
+        "cardAvif": "/images/recipes/oven-baked-british-back-bacon/card-4x3.avif",
+        "cardWebp": "/images/recipes/oven-baked-british-back-bacon/card-4x3.webp",
+        "squareWebp": "/images/recipes/oven-baked-british-back-bacon/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 67615,
+        "heroWebp": 95586,
+        "cardAvif": 37088,
+        "cardWebp": 52464,
+        "squareWebp": 49700
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/oven-baked-british-back-bacon/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Oven-Baked British Back Bacon cooked in a home kitchen setting."
+    },
+    "oven-tray-full-english-breakfast": {
+      "files": {
+        "heroAvif": "/images/recipes/oven-tray-full-english-breakfast/hero-16x9.avif",
+        "heroWebp": "/images/recipes/oven-tray-full-english-breakfast/hero-16x9.webp",
+        "cardAvif": "/images/recipes/oven-tray-full-english-breakfast/card-4x3.avif",
+        "cardWebp": "/images/recipes/oven-tray-full-english-breakfast/card-4x3.webp",
+        "squareWebp": "/images/recipes/oven-tray-full-english-breakfast/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/oven-tray-full-english-breakfast/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Oven-Tray Full English Breakfast cooked in a home kitchen setting."
+    },
+    "pan-fried-breakfast-tomatoes": {
+      "files": {
+        "heroAvif": "/images/recipes/pan-fried-breakfast-tomatoes/hero-16x9.avif",
+        "heroWebp": "/images/recipes/pan-fried-breakfast-tomatoes/hero-16x9.webp",
+        "cardAvif": "/images/recipes/pan-fried-breakfast-tomatoes/card-4x3.avif",
+        "cardWebp": "/images/recipes/pan-fried-breakfast-tomatoes/card-4x3.webp",
+        "squareWebp": "/images/recipes/pan-fried-breakfast-tomatoes/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 64151,
+        "heroWebp": 89702,
+        "cardAvif": 36471,
+        "cardWebp": 52034,
+        "squareWebp": 49238
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/pan-fried-breakfast-tomatoes/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Pan-Fried Breakfast Tomatoes cooked in a home kitchen setting."
+    },
+    "pan-fried-british-back-bacon": {
+      "files": {
+        "heroAvif": "/images/recipes/pan-fried-british-back-bacon/hero-16x9.avif",
+        "heroWebp": "/images/recipes/pan-fried-british-back-bacon/hero-16x9.webp",
+        "cardAvif": "/images/recipes/pan-fried-british-back-bacon/card-4x3.avif",
+        "cardWebp": "/images/recipes/pan-fried-british-back-bacon/card-4x3.webp",
+        "squareWebp": "/images/recipes/pan-fried-british-back-bacon/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 67615,
+        "heroWebp": 95586,
+        "cardAvif": 37088,
+        "cardWebp": 52464,
+        "squareWebp": 49700
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/pan-fried-british-back-bacon/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Pan-Fried British Back Bacon cooked in a home kitchen setting."
+    },
+    "proper-cafe-fry-up": {
+      "files": {
+        "heroAvif": "/images/recipes/proper-cafe-fry-up/hero-16x9.avif",
+        "heroWebp": "/images/recipes/proper-cafe-fry-up/hero-16x9.webp",
+        "cardAvif": "/images/recipes/proper-cafe-fry-up/card-4x3.avif",
+        "cardWebp": "/images/recipes/proper-cafe-fry-up/card-4x3.webp",
+        "squareWebp": "/images/recipes/proper-cafe-fry-up/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/proper-cafe-fry-up/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Proper Café Fry-Up cooked in a home kitchen setting."
+    },
+    "proper-pan-fried-black-pudding": {
+      "files": {
+        "heroAvif": "/images/recipes/proper-pan-fried-black-pudding/hero-16x9.avif",
+        "heroWebp": "/images/recipes/proper-pan-fried-black-pudding/hero-16x9.webp",
+        "cardAvif": "/images/recipes/proper-pan-fried-black-pudding/card-4x3.avif",
+        "cardWebp": "/images/recipes/proper-pan-fried-black-pudding/card-4x3.webp",
+        "squareWebp": "/images/recipes/proper-pan-fried-black-pudding/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 79955,
+        "heroWebp": 115336,
+        "cardAvif": 43868,
+        "cardWebp": 49236,
+        "squareWebp": 59550
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/proper-pan-fried-black-pudding/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Proper Pan-Fried Black Pudding cooked in a home kitchen setting."
+    },
+    "quick-stovetop-breakfast-beans": {
+      "files": {
+        "heroAvif": "/images/recipes/quick-stovetop-breakfast-beans/hero-16x9.avif",
+        "heroWebp": "/images/recipes/quick-stovetop-breakfast-beans/hero-16x9.webp",
+        "cardAvif": "/images/recipes/quick-stovetop-breakfast-beans/card-4x3.avif",
+        "cardWebp": "/images/recipes/quick-stovetop-breakfast-beans/card-4x3.webp",
+        "squareWebp": "/images/recipes/quick-stovetop-breakfast-beans/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 64151,
+        "heroWebp": 89702,
+        "cardAvif": 36471,
+        "cardWebp": 52034,
+        "squareWebp": 49238
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/quick-stovetop-breakfast-beans/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Quick Stovetop Breakfast Beans cooked in a home kitchen setting."
+    },
+    "sage-and-onion-breakfast-sausages": {
+      "files": {
+        "heroAvif": "/images/recipes/sage-and-onion-breakfast-sausages/hero-16x9.avif",
+        "heroWebp": "/images/recipes/sage-and-onion-breakfast-sausages/hero-16x9.webp",
+        "cardAvif": "/images/recipes/sage-and-onion-breakfast-sausages/card-4x3.avif",
+        "cardWebp": "/images/recipes/sage-and-onion-breakfast-sausages/card-4x3.webp",
+        "squareWebp": "/images/recipes/sage-and-onion-breakfast-sausages/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 67615,
+        "heroWebp": 95586,
+        "cardAvif": 37088,
+        "cardWebp": 52464,
+        "squareWebp": 49700
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/sage-and-onion-breakfast-sausages/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Sage-and-Onion Breakfast Sausages cooked in a home kitchen setting."
+    },
+    "sausage-and-bean-breakfast-pasties": {
+      "files": {
+        "heroAvif": "/images/recipes/sausage-and-bean-breakfast-pasties/hero-16x9.avif",
+        "heroWebp": "/images/recipes/sausage-and-bean-breakfast-pasties/hero-16x9.webp",
+        "cardAvif": "/images/recipes/sausage-and-bean-breakfast-pasties/card-4x3.avif",
+        "cardWebp": "/images/recipes/sausage-and-bean-breakfast-pasties/card-4x3.webp",
+        "squareWebp": "/images/recipes/sausage-and-bean-breakfast-pasties/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/sausage-and-bean-breakfast-pasties/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Sausage-and-Bean Breakfast Pasties cooked in a home kitchen setting."
+    },
+    "sausage-sandwich-with-brown-sauce": {
+      "files": {
+        "heroAvif": "/images/recipes/sausage-sandwich-with-brown-sauce/hero-16x9.avif",
+        "heroWebp": "/images/recipes/sausage-sandwich-with-brown-sauce/hero-16x9.webp",
+        "cardAvif": "/images/recipes/sausage-sandwich-with-brown-sauce/card-4x3.avif",
+        "cardWebp": "/images/recipes/sausage-sandwich-with-brown-sauce/card-4x3.webp",
+        "squareWebp": "/images/recipes/sausage-sandwich-with-brown-sauce/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 65676,
+        "heroWebp": 90966,
+        "cardAvif": 37088,
+        "cardWebp": 52984,
+        "squareWebp": 49940
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/sausage-sandwich-with-brown-sauce/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Sausage Sandwich with Brown Sauce cooked in a home kitchen setting."
+    },
+    "slow-roasted-tomatoes": {
+      "files": {
+        "heroAvif": "/images/recipes/slow-roasted-tomatoes/hero-16x9.avif",
+        "heroWebp": "/images/recipes/slow-roasted-tomatoes/hero-16x9.webp",
+        "cardAvif": "/images/recipes/slow-roasted-tomatoes/card-4x3.avif",
+        "cardWebp": "/images/recipes/slow-roasted-tomatoes/card-4x3.webp",
+        "squareWebp": "/images/recipes/slow-roasted-tomatoes/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 64151,
+        "heroWebp": 89702,
+        "cardAvif": 36471,
+        "cardWebp": 52034,
+        "squareWebp": 49238
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/slow-roasted-tomatoes/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Slow-Roasted Tomatoes cooked in a home kitchen setting."
+    },
+    "smoky-bacon-baked-beans": {
+      "files": {
+        "heroAvif": "/images/recipes/smoky-bacon-baked-beans/hero-16x9.avif",
+        "heroWebp": "/images/recipes/smoky-bacon-baked-beans/hero-16x9.webp",
+        "cardAvif": "/images/recipes/smoky-bacon-baked-beans/card-4x3.avif",
+        "cardWebp": "/images/recipes/smoky-bacon-baked-beans/card-4x3.webp",
+        "squareWebp": "/images/recipes/smoky-bacon-baked-beans/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 64151,
+        "heroWebp": 89702,
+        "cardAvif": 36471,
+        "cardWebp": 52034,
+        "squareWebp": 49238
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/smoky-bacon-baked-beans/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Smoky Bacon Baked Beans cooked in a home kitchen setting."
+    },
+    "soft-scrambled-eggs": {
+      "files": {
+        "heroAvif": "/images/recipes/soft-scrambled-eggs/hero-16x9.avif",
+        "heroWebp": "/images/recipes/soft-scrambled-eggs/hero-16x9.webp",
+        "cardAvif": "/images/recipes/soft-scrambled-eggs/card-4x3.avif",
+        "cardWebp": "/images/recipes/soft-scrambled-eggs/card-4x3.webp",
+        "squareWebp": "/images/recipes/soft-scrambled-eggs/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 64151,
+        "heroWebp": 89702,
+        "cardAvif": 36471,
+        "cardWebp": 52034,
+        "squareWebp": 49238
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/soft-scrambled-eggs/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Soft Scrambled Eggs cooked in a home kitchen setting."
+    },
+    "spiced-breakfast-chutney": {
+      "files": {
+        "heroAvif": "/images/recipes/spiced-breakfast-chutney/hero-16x9.avif",
+        "heroWebp": "/images/recipes/spiced-breakfast-chutney/hero-16x9.webp",
+        "cardAvif": "/images/recipes/spiced-breakfast-chutney/card-4x3.avif",
+        "cardWebp": "/images/recipes/spiced-breakfast-chutney/card-4x3.webp",
+        "squareWebp": "/images/recipes/spiced-breakfast-chutney/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/spiced-breakfast-chutney/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Spiced Breakfast Chutney cooked in a home kitchen setting."
+    },
+    "sunday-full-english-for-two": {
+      "files": {
+        "heroAvif": "/images/recipes/sunday-full-english-for-two/hero-16x9.avif",
+        "heroWebp": "/images/recipes/sunday-full-english-for-two/hero-16x9.webp",
+        "cardAvif": "/images/recipes/sunday-full-english-for-two/card-4x3.avif",
+        "cardWebp": "/images/recipes/sunday-full-english-for-two/card-4x3.webp",
+        "squareWebp": "/images/recipes/sunday-full-english-for-two/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/sunday-full-english-for-two/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Sunday Full English for Two cooked in a home kitchen setting."
+    },
+    "toasted-farmhouse-bread-with-butter": {
+      "files": {
+        "heroAvif": "/images/recipes/toasted-farmhouse-bread-with-butter/hero-16x9.avif",
+        "heroWebp": "/images/recipes/toasted-farmhouse-bread-with-butter/hero-16x9.webp",
+        "cardAvif": "/images/recipes/toasted-farmhouse-bread-with-butter/card-4x3.avif",
+        "cardWebp": "/images/recipes/toasted-farmhouse-bread-with-butter/card-4x3.webp",
+        "squareWebp": "/images/recipes/toasted-farmhouse-bread-with-butter/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 65676,
+        "heroWebp": 90966,
+        "cardAvif": 37088,
+        "cardWebp": 52984,
+        "squareWebp": 49940
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/toasted-farmhouse-bread-with-butter/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Toasted Farmhouse Bread with Butter cooked in a home kitchen setting."
+    },
+    "traditional-fried-bread": {
+      "files": {
+        "heroAvif": "/images/recipes/traditional-fried-bread/hero-16x9.avif",
+        "heroWebp": "/images/recipes/traditional-fried-bread/hero-16x9.webp",
+        "cardAvif": "/images/recipes/traditional-fried-bread/card-4x3.avif",
+        "cardWebp": "/images/recipes/traditional-fried-bread/card-4x3.webp",
+        "squareWebp": "/images/recipes/traditional-fried-bread/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 72683,
+        "heroWebp": 110456,
+        "cardAvif": 40275,
+        "cardWebp": 53850,
+        "squareWebp": 56532
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/traditional-fried-bread/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Traditional Fried Bread cooked in a home kitchen setting."
+    },
+    "traditional-mushroom-ketchup": {
+      "files": {
+        "heroAvif": "/images/recipes/traditional-mushroom-ketchup/hero-16x9.avif",
+        "heroWebp": "/images/recipes/traditional-mushroom-ketchup/hero-16x9.webp",
+        "cardAvif": "/images/recipes/traditional-mushroom-ketchup/card-4x3.avif",
+        "cardWebp": "/images/recipes/traditional-mushroom-ketchup/card-4x3.webp",
+        "squareWebp": "/images/recipes/traditional-mushroom-ketchup/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/traditional-mushroom-ketchup/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Traditional Mushroom Ketchup cooked in a home kitchen setting."
+    },
+    "vegan-beans-and-mushrooms-skillet": {
+      "files": {
+        "heroAvif": "/images/recipes/vegan-beans-and-mushrooms-skillet/hero-16x9.avif",
+        "heroWebp": "/images/recipes/vegan-beans-and-mushrooms-skillet/hero-16x9.webp",
+        "cardAvif": "/images/recipes/vegan-beans-and-mushrooms-skillet/card-4x3.avif",
+        "cardWebp": "/images/recipes/vegan-beans-and-mushrooms-skillet/card-4x3.webp",
+        "squareWebp": "/images/recipes/vegan-beans-and-mushrooms-skillet/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 64151,
+        "heroWebp": 89702,
+        "cardAvif": 36471,
+        "cardWebp": 52034,
+        "squareWebp": 49238
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/vegan-beans-and-mushrooms-skillet/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Vegan Beans and Mushrooms Skillet cooked in a home kitchen setting."
+    },
+    "vegan-full-english-breakfast": {
+      "files": {
+        "heroAvif": "/images/recipes/vegan-full-english-breakfast/hero-16x9.avif",
+        "heroWebp": "/images/recipes/vegan-full-english-breakfast/hero-16x9.webp",
+        "cardAvif": "/images/recipes/vegan-full-english-breakfast/card-4x3.avif",
+        "cardWebp": "/images/recipes/vegan-full-english-breakfast/card-4x3.webp",
+        "squareWebp": "/images/recipes/vegan-full-english-breakfast/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/vegan-full-english-breakfast/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Vegan Full English Breakfast cooked in a home kitchen setting."
+    },
+    "vegetarian-full-english-breakfast": {
+      "files": {
+        "heroAvif": "/images/recipes/vegetarian-full-english-breakfast/hero-16x9.avif",
+        "heroWebp": "/images/recipes/vegetarian-full-english-breakfast/hero-16x9.webp",
+        "cardAvif": "/images/recipes/vegetarian-full-english-breakfast/card-4x3.avif",
+        "cardWebp": "/images/recipes/vegetarian-full-english-breakfast/card-4x3.webp",
+        "squareWebp": "/images/recipes/vegetarian-full-english-breakfast/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 61163,
+        "heroWebp": 86828,
+        "cardAvif": 35029,
+        "cardWebp": 50366,
+        "squareWebp": 47976
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/vegetarian-full-english-breakfast/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Vegetarian Full English Breakfast cooked in a home kitchen setting."
+    },
+    "wilted-spinach-with-nutmeg": {
+      "files": {
+        "heroAvif": "/images/recipes/wilted-spinach-with-nutmeg/hero-16x9.avif",
+        "heroWebp": "/images/recipes/wilted-spinach-with-nutmeg/hero-16x9.webp",
+        "cardAvif": "/images/recipes/wilted-spinach-with-nutmeg/card-4x3.avif",
+        "cardWebp": "/images/recipes/wilted-spinach-with-nutmeg/card-4x3.webp",
+        "squareWebp": "/images/recipes/wilted-spinach-with-nutmeg/square-1x1.webp"
+      },
+      "bytes": {
+        "heroAvif": 64151,
+        "heroWebp": 89702,
+        "cardAvif": 36471,
+        "cardWebp": 52034,
+        "squareWebp": 49238
+      },
+      "width": 1200,
+      "height": 675,
+      "license": "Proprietary Editorial Photography (Fryup.UK)",
+      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "sourceUrl": "/recipes/wilted-spinach-with-nutmeg/",
+      "attributionRequired": false,
+      "alt": "Photorealistic editorial photograph of Wilted Spinach with Nutmeg cooked in a home kitchen setting."
+    }
+  },
+  "hubs": {
+    "home": {
+      "heroAvif": "/images/hubs/home-hero.avif",
+      "heroWebp": "/images/hubs/home-hero.webp",
+      "cardAvif": "/images/hubs/home-card.avif",
+      "cardWebp": "/images/hubs/home-card.webp"
+    },
+    "sausages-bacon-and-puddings": {
+      "heroAvif": "/images/hubs/sausages-bacon-and-puddings-hero.avif",
+      "heroWebp": "/images/hubs/sausages-bacon-and-puddings-hero.webp",
+      "cardAvif": "/images/hubs/sausages-bacon-and-puddings-card.avif",
+      "cardWebp": "/images/hubs/sausages-bacon-and-puddings-card.webp"
+    },
+    "eggs-and-dairy": {
+      "heroAvif": "/images/hubs/eggs-and-dairy-hero.avif",
+      "heroWebp": "/images/hubs/eggs-and-dairy-hero.webp",
+      "cardAvif": "/images/hubs/eggs-and-dairy-card.avif",
+      "cardWebp": "/images/hubs/eggs-and-dairy-card.webp"
+    },
+    "griddle-breads-farls-and-scones": {
+      "heroAvif": "/images/hubs/griddle-breads-farls-and-scones-hero.avif",
+      "heroWebp": "/images/hubs/griddle-breads-farls-and-scones-hero.webp",
+      "cardAvif": "/images/hubs/griddle-breads-farls-and-scones-card.avif",
+      "cardWebp": "/images/hubs/griddle-breads-farls-and-scones-card.webp"
+    },
+    "potatoes-hash-and-bubble-and-squeak": {
+      "heroAvif": "/images/hubs/potatoes-hash-and-bubble-and-squeak-hero.avif",
+      "heroWebp": "/images/hubs/potatoes-hash-and-bubble-and-squeak-hero.webp",
+      "cardAvif": "/images/hubs/potatoes-hash-and-bubble-and-squeak-card.avif",
+      "cardWebp": "/images/hubs/potatoes-hash-and-bubble-and-squeak-card.webp"
+    },
+    "beans-tomatoes-mushrooms-and-sauces": {
+      "heroAvif": "/images/hubs/beans-tomatoes-mushrooms-and-sauces-hero.avif",
+      "heroWebp": "/images/hubs/beans-tomatoes-mushrooms-and-sauces-hero.webp",
+      "cardAvif": "/images/hubs/beans-tomatoes-mushrooms-and-sauces-card.avif",
+      "cardWebp": "/images/hubs/beans-tomatoes-mushrooms-and-sauces-card.webp"
+    },
+    "complete-regional-plates-and-brews": {
+      "heroAvif": "/images/hubs/complete-regional-plates-and-brews-hero.avif",
+      "heroWebp": "/images/hubs/complete-regional-plates-and-brews-hero.webp",
+      "cardAvif": "/images/hubs/complete-regional-plates-and-brews-card.avif",
+      "cardWebp": "/images/hubs/complete-regional-plates-and-brews-card.webp"
+    },
+    "build-your-fry-up": {
+      "heroAvif": "/images/hubs/build-your-fry-up-hero.avif",
+      "heroWebp": "/images/hubs/build-your-fry-up-hero.webp",
+      "cardAvif": "/images/hubs/build-your-fry-up-card.avif",
+      "cardWebp": "/images/hubs/build-your-fry-up-card.webp"
+    },
+    "guides": {
+      "heroAvif": "/images/hubs/guides-hero.avif",
+      "heroWebp": "/images/hubs/guides-hero.webp",
+      "cardAvif": "/images/hubs/guides-card.avif",
+      "cardWebp": "/images/hubs/guides-card.webp"
+    },
+    "glossary": {
+      "heroAvif": "/images/hubs/glossary-hero.avif",
+      "heroWebp": "/images/hubs/glossary-hero.webp",
+      "cardAvif": "/images/hubs/glossary-card.avif",
+      "cardWebp": "/images/hubs/glossary-card.webp"
+    }
+  },
+  "ogCards": {
+    "air-fryer-full-english-breakfast": {
+      "file": "/images/og/air-fryer-full-english-breakfast.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 49330,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "air-fryer-hash-browns-from-scratch": {
+      "file": "/images/og/air-fryer-hash-browns-from-scratch.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 50160,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "bacon-butty-with-brown-sauce": {
+      "file": "/images/og/bacon-butty-with-brown-sauce.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 48226,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "bacon-sausage-and-egg-breakfast-bap": {
+      "file": "/images/og/bacon-sausage-and-egg-breakfast-bap.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 50450,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "baked-eggs-with-beans-and-tomatoes": {
+      "file": "/images/og/baked-eggs-with-beans-and-tomatoes.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 49406,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "big-batch-full-english-for-six": {
+      "file": "/images/og/big-batch-full-english-for-six.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 46734,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "black-pudding-and-fried-egg-stack": {
+      "file": "/images/og/black-pudding-and-fried-egg-stack.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 49878,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "black-pudding-eggs-benedict": {
+      "file": "/images/og/black-pudding-eggs-benedict.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 47886,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "black-pudding-with-caramelised-apple": {
+      "file": "/images/og/black-pudding-with-caramelised-apple.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 50774,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "breakfast-potato-rosti": {
+      "file": "/images/og/breakfast-potato-rosti.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 46638,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "breakfast-scotch-eggs": {
+      "file": "/images/og/breakfast-scotch-eggs.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 47692,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "bubble-and-squeak-cakes": {
+      "file": "/images/og/bubble-and-squeak-cakes.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 49294,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "bubble-and-squeak-eggs-benedict": {
+      "file": "/images/og/bubble-and-squeak-eggs-benedict.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 47654,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "bubble-and-squeak-with-fried-eggs": {
+      "file": "/images/og/bubble-and-squeak-with-fried-eggs.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 49866,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "bubble-and-squeak": {
+      "file": "/images/og/bubble-and-squeak.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 47224,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "builders-breakfast": {
+      "file": "/images/og/builders-breakfast.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 44322,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "builders-tea": {
+      "file": "/images/og/builders-tea.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 46792,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "butter-basted-fried-eggs": {
+      "file": "/images/og/butter-basted-fried-eggs.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 46782,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "buttered-button-mushrooms": {
+      "file": "/images/og/buttered-button-mushrooms.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 48030,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "cafe-style-fried-onions": {
+      "file": "/images/og/cafe-style-fried-onions.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 45274,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "camping-fry-up": {
+      "file": "/images/og/camping-fry-up.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 43738,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "cheesy-beans-on-toast": {
+      "file": "/images/og/cheesy-beans-on-toast.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 46462,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "classic-beans-on-toast": {
+      "file": "/images/og/classic-beans-on-toast.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 45880,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "classic-full-english-breakfast": {
+      "file": "/images/og/classic-full-english-breakfast.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 50276,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "cornish-hogs-pudding-breakfast": {
+      "file": "/images/og/cornish-hogs-pudding-breakfast.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 49048,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "creamy-chive-scrambled-eggs": {
+      "file": "/images/og/creamy-chive-scrambled-eggs.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 48496,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "crispy-breakfast-potato-cubes": {
+      "file": "/images/og/crispy-breakfast-potato-cubes.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 48724,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "crispy-edged-fried-eggs": {
+      "file": "/images/og/crispy-edged-fried-eggs.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 46776,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "cumberland-sausage-fry-up": {
+      "file": "/images/og/cumberland-sausage-fry-up.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 48768,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "devilled-kidneys-on-toast": {
+      "file": "/images/og/devilled-kidneys-on-toast.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 48198,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "foolproof-poached-eggs": {
+      "file": "/images/og/foolproof-poached-eggs.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 46386,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "fried-egg-sandwich": {
+      "file": "/images/og/fried-egg-sandwich.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 47652,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "fried-eggs-with-black-pudding-crumb": {
+      "file": "/images/og/fried-eggs-with-black-pudding-crumb.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 50430,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "full-english-breakfast-burrito": {
+      "file": "/images/og/full-english-breakfast-burrito.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 46944,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "full-english-breakfast-hash": {
+      "file": "/images/og/full-english-breakfast-hash.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 45980,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "full-english-breakfast-muffin": {
+      "file": "/images/og/full-english-breakfast-muffin.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 46990,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "full-english-breakfast-pie": {
+      "file": "/images/og/full-english-breakfast-pie.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 45786,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "full-english-breakfast-pizza": {
+      "file": "/images/og/full-english-breakfast-pizza.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 47318,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "full-english-breakfast-toastie": {
+      "file": "/images/og/full-english-breakfast-toastie.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 48754,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "full-english-breakfast-wrap": {
+      "file": "/images/og/full-english-breakfast-wrap.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 46614,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "gammon-steak-with-fried-eggs": {
+      "file": "/images/og/gammon-steak-with-fried-eggs.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 49372,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "garlic-thyme-field-mushrooms": {
+      "file": "/images/og/garlic-thyme-field-mushrooms.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 48444,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "gluten-free-full-english-breakfast": {
+      "file": "/images/og/gluten-free-full-english-breakfast.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 47660,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "grilled-breakfast-tomatoes": {
+      "file": "/images/og/grilled-breakfast-tomatoes.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 47314,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "grilled-portobello-breakfast-mushrooms": {
+      "file": "/images/og/grilled-portobello-breakfast-mushrooms.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 49860,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "higher-protein-full-english-breakfast": {
+      "file": "/images/og/higher-protein-full-english-breakfast.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 48016,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "homemade-british-style-baked-beans": {
+      "file": "/images/og/homemade-british-style-baked-beans.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 49544,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "homemade-brown-breakfast-sauce": {
+      "file": "/images/og/homemade-brown-breakfast-sauce.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 47290,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "homemade-crumpets": {
+      "file": "/images/og/homemade-crumpets.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 48856,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "homemade-cumberland-sausage-ring": {
+      "file": "/images/og/homemade-cumberland-sausage-ring.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 49242,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "homemade-english-muffins": {
+      "file": "/images/og/homemade-english-muffins.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 48602,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "homemade-hash-browns": {
+      "file": "/images/og/homemade-hash-browns.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 49388,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "homemade-lincolnshire-sausages": {
+      "file": "/images/og/homemade-lincolnshire-sausages.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 49664,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "homemade-tomato-ketchup": {
+      "file": "/images/og/homemade-tomato-ketchup.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 46080,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "kippers-with-lemon-parsley-butter": {
+      "file": "/images/og/kippers-with-lemon-parsley-butter.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 49558,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "lighter-full-english-breakfast": {
+      "file": "/images/og/lighter-full-english-breakfast.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 46770,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "lincolnshire-sausage-fry-up": {
+      "file": "/images/og/lincolnshire-sausage-fry-up.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 48774,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "loose-leaf-english-breakfast-tea": {
+      "file": "/images/og/loose-leaf-english-breakfast-tea.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 47146,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "mini-full-english-brunch-plates": {
+      "file": "/images/og/mini-full-english-brunch-plates.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 47440,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "mushrooms-tomatoes-and-spinach-fry-up": {
+      "file": "/images/og/mushrooms-tomatoes-and-spinach-fry-up.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 49002,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "one-pan-cast-iron-fry-up": {
+      "file": "/images/og/one-pan-cast-iron-fry-up.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 45002,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "outdoor-flat-top-fry-up": {
+      "file": "/images/og/outdoor-flat-top-fry-up.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 44916,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "oven-baked-british-back-bacon": {
+      "file": "/images/og/oven-baked-british-back-bacon.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 48790,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "oven-tray-full-english-breakfast": {
+      "file": "/images/og/oven-tray-full-english-breakfast.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 46774,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "pan-fried-breakfast-tomatoes": {
+      "file": "/images/og/pan-fried-breakfast-tomatoes.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 48522,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "pan-fried-british-back-bacon": {
+      "file": "/images/og/pan-fried-british-back-bacon.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 48452,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "proper-cafe-fry-up": {
+      "file": "/images/og/proper-cafe-fry-up.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 43864,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "proper-pan-fried-black-pudding": {
+      "file": "/images/og/proper-pan-fried-black-pudding.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 55034,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "quick-stovetop-breakfast-beans": {
+      "file": "/images/og/quick-stovetop-breakfast-beans.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 48924,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "sage-and-onion-breakfast-sausages": {
+      "file": "/images/og/sage-and-onion-breakfast-sausages.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 50232,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "sausage-and-bean-breakfast-pasties": {
+      "file": "/images/og/sausage-and-bean-breakfast-pasties.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 48300,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "sausage-sandwich-with-brown-sauce": {
+      "file": "/images/og/sausage-sandwich-with-brown-sauce.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 50624,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "slow-roasted-tomatoes": {
+      "file": "/images/og/slow-roasted-tomatoes.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 48658,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "smoky-bacon-baked-beans": {
+      "file": "/images/og/smoky-bacon-baked-beans.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 47544,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "soft-scrambled-eggs": {
+      "file": "/images/og/soft-scrambled-eggs.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 48154,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "spiced-breakfast-chutney": {
+      "file": "/images/og/spiced-breakfast-chutney.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 46320,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "sunday-full-english-for-two": {
+      "file": "/images/og/sunday-full-english-for-two.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 46262,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "toasted-farmhouse-bread-with-butter": {
+      "file": "/images/og/toasted-farmhouse-bread-with-butter.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 50696,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "traditional-fried-bread": {
+      "file": "/images/og/traditional-fried-bread.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 50636,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "traditional-mushroom-ketchup": {
+      "file": "/images/og/traditional-mushroom-ketchup.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 48032,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "vegan-beans-and-mushrooms-skillet": {
+      "file": "/images/og/vegan-beans-and-mushrooms-skillet.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 49722,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "vegan-full-english-breakfast": {
+      "file": "/images/og/vegan-full-english-breakfast.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 46496,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "vegetarian-full-english-breakfast": {
+      "file": "/images/og/vegetarian-full-english-breakfast.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 48068,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "wilted-spinach-with-nutmeg": {
+      "file": "/images/og/wilted-spinach-with-nutmeg.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 48106,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "home": {
+      "file": "/images/og/home.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 55920,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "sausages-bacon-and-puddings": {
+      "file": "/images/og/sausages-bacon-and-puddings.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 51838,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "eggs-and-dairy": {
+      "file": "/images/og/eggs-and-dairy.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 49030,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "griddle-breads-farls-and-scones": {
+      "file": "/images/og/griddle-breads-farls-and-scones.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 54870,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "potatoes-hash-and-bubble-and-squeak": {
+      "file": "/images/og/potatoes-hash-and-bubble-and-squeak.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 52638,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "beans-tomatoes-mushrooms-and-sauces": {
+      "file": "/images/og/beans-tomatoes-mushrooms-and-sauces.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 52208,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "complete-regional-plates-and-brews": {
+      "file": "/images/og/complete-regional-plates-and-brews.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 51334,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "build-your-fry-up": {
+      "file": "/images/og/build-your-fry-up.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 52062,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "guides": {
+      "file": "/images/og/guides.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 50920,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    },
+    "glossary": {
+      "file": "/images/og/glossary.webp",
+      "width": 1200,
+      "height": 630,
+      "bytes": 58396,
+      "safeZonePx": 48,
+      "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
+    }
+  },
+  "processStrips": {
+    "bubble-and-squeak": [
+      {
+        "stage": 1,
+        "schematic": "potato-wring",
+        "layoutMode": "blueprint-schematic",
+        "label": "Cold Dry Mash & Squeezed Cabbage",
+        "avif": "/images/process/bubble-and-squeak/stage-1.avif",
+        "webp": "/images/process/bubble-and-squeak/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 9688,
+        "webpBytes": 13562
+      },
+      {
+        "stage": 2,
+        "schematic": "potato-wring",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "Undisturbed 6-Min Cast-Iron Disc",
+        "avif": "/images/process/bubble-and-squeak/stage-2.avif",
+        "webp": "/images/process/bubble-and-squeak/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 12173,
+        "webpBytes": 18334
+      },
+      {
+        "stage": 3,
+        "schematic": "potato-wring",
+        "layoutMode": "finished-target-medallion",
+        "label": "Deep Gold Crust & 75 °C / 30s Core",
+        "avif": "/images/process/bubble-and-squeak/stage-3.avif",
+        "webp": "/images/process/bubble-and-squeak/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 14754,
+        "webpBytes": 23484
+      }
+    ],
+    "bubble-and-squeak-cakes": [
+      {
+        "stage": 1,
+        "schematic": "potato-wring",
+        "layoutMode": "blueprint-schematic",
+        "label": "2 cm Firm Patties & 20-Min Chill",
+        "avif": "/images/process/bubble-and-squeak-cakes/stage-1.avif",
+        "webp": "/images/process/bubble-and-squeak-cakes/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 9521,
+        "webpBytes": 13348
+      },
+      {
+        "stage": 2,
+        "schematic": "potato-wring",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "Hot-Ish 3-Min Undisturbed Sear",
+        "avif": "/images/process/bubble-and-squeak-cakes/stage-2.avif",
+        "webp": "/images/process/bubble-and-squeak-cakes/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 12040,
+        "webpBytes": 18174
+      },
+      {
+        "stage": 3,
+        "schematic": "potato-wring",
+        "layoutMode": "finished-target-medallion",
+        "label": "75 °C / 30s Core & Audible Crust",
+        "avif": "/images/process/bubble-and-squeak-cakes/stage-3.avif",
+        "webp": "/images/process/bubble-and-squeak-cakes/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 14714,
+        "webpBytes": 23436
+      }
+    ],
+    "air-fryer-full-english-breakfast": [
+      {
+        "stage": 1,
+        "schematic": "cold-pan-sausage",
+        "layoutMode": "blueprint-schematic",
+        "label": "190 °C Preheat & Sausage First Load",
+        "avif": "/images/process/air-fryer-full-english-breakfast/stage-1.avif",
+        "webp": "/images/process/air-fryer-full-english-breakfast/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 10464,
+        "webpBytes": 14792
+      },
+      {
+        "stage": 2,
+        "schematic": "cold-pan-sausage",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "T-10 Bacon, Pudding & Tomato Drop",
+        "avif": "/images/process/air-fryer-full-english-breakfast/stage-2.avif",
+        "webp": "/images/process/air-fryer-full-english-breakfast/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 13380,
+        "webpBytes": 20066
+      },
+      {
+        "stage": 3,
+        "schematic": "cold-pan-sausage",
+        "layoutMode": "finished-target-medallion",
+        "label": "75 °C / 30s Core & Crisp Finish",
+        "avif": "/images/process/air-fryer-full-english-breakfast/stage-3.avif",
+        "webp": "/images/process/air-fryer-full-english-breakfast/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 16154,
+        "webpBytes": 26094
+      }
+    ],
+    "bacon-butty-with-brown-sauce": [
+      {
+        "stage": 1,
+        "schematic": "back-bacon-render",
+        "layoutMode": "blueprint-schematic",
+        "label": "Cold-Pan Back Bacon & Thick Bloomer",
+        "avif": "/images/process/bacon-butty-with-brown-sauce/stage-1.avif",
+        "webp": "/images/process/bacon-butty-with-brown-sauce/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 9670,
+        "webpBytes": 13728
+      },
+      {
+        "stage": 2,
+        "schematic": "back-bacon-render",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "Crisp Fat Render & Edge Buttering",
+        "avif": "/images/process/bacon-butty-with-brown-sauce/stage-2.avif",
+        "webp": "/images/process/bacon-butty-with-brown-sauce/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 12257,
+        "webpBytes": 18546
+      },
+      {
+        "stage": 3,
+        "schematic": "back-bacon-render",
+        "layoutMode": "finished-target-medallion",
+        "label": "Hot Steam-Melted Butter & Sauce",
+        "avif": "/images/process/bacon-butty-with-brown-sauce/stage-3.avif",
+        "webp": "/images/process/bacon-butty-with-brown-sauce/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 14842,
+        "webpBytes": 23706
+      }
+    ],
+    "builders-tea": [
+      {
+        "stage": 1,
+        "schematic": "builders-tea",
+        "layoutMode": "blueprint-schematic",
+        "label": "Fresh Cold Water & Warmed Mug",
+        "avif": "/images/process/builders-tea/stage-1.avif",
+        "webp": "/images/process/builders-tea/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 9458,
+        "webpBytes": 13130
+      },
+      {
+        "stage": 2,
+        "schematic": "builders-tea",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "3–4 Min Press-and-Fold Steep",
+        "avif": "/images/process/builders-tea/stage-2.avif",
+        "webp": "/images/process/builders-tea/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 12053,
+        "webpBytes": 18214
+      },
+      {
+        "stage": 3,
+        "schematic": "builders-tea",
+        "layoutMode": "finished-target-medallion",
+        "label": "Bag Out, Cold Whole Milk Last",
+        "avif": "/images/process/builders-tea/stage-3.avif",
+        "webp": "/images/process/builders-tea/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 13961,
+        "webpBytes": 22570
+      }
+    ],
+    "buttered-button-mushrooms": [
+      {
+        "stage": 1,
+        "schematic": "bean-tomato-acid",
+        "layoutMode": "blueprint-schematic",
+        "label": "Dry-Wiped Halves in Single Layer",
+        "avif": "/images/process/buttered-button-mushrooms/stage-1.avif",
+        "webp": "/images/process/buttered-button-mushrooms/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 9701,
+        "webpBytes": 13622
+      },
+      {
+        "stage": 2,
+        "schematic": "bean-tomato-acid",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "4-Min Undisturbed Cut-Face Sear",
+        "avif": "/images/process/buttered-button-mushrooms/stage-2.avif",
+        "webp": "/images/process/buttered-button-mushrooms/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 11921,
+        "webpBytes": 18060
+      },
+      {
+        "stage": 3,
+        "schematic": "bean-tomato-acid",
+        "layoutMode": "finished-target-medallion",
+        "label": "Late Butter, Sea Salt & Thyme Glaze",
+        "avif": "/images/process/buttered-button-mushrooms/stage-3.avif",
+        "webp": "/images/process/buttered-button-mushrooms/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 14392,
+        "webpBytes": 23346
+      }
+    ],
+    "butter-basted-fried-eggs": [
+      {
+        "stage": 1,
+        "schematic": "egg-control",
+        "layoutMode": "blueprint-schematic",
+        "label": "Foaming Salted Butter Cushion",
+        "avif": "/images/process/butter-basted-fried-eggs/stage-1.avif",
+        "webp": "/images/process/butter-basted-fried-eggs/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 9672,
+        "webpBytes": 13716
+      },
+      {
+        "stage": 2,
+        "schematic": "egg-control",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "Tilted-Pan Continuous Spoon Baste",
+        "avif": "/images/process/butter-basted-fried-eggs/stage-2.avif",
+        "webp": "/images/process/butter-basted-fried-eggs/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 12088,
+        "webpBytes": 18354
+      },
+      {
+        "stage": 3,
+        "schematic": "egg-control",
+        "layoutMode": "finished-target-medallion",
+        "label": "Tender Satin White & Glossy Yolk",
+        "avif": "/images/process/butter-basted-fried-eggs/stage-3.avif",
+        "webp": "/images/process/butter-basted-fried-eggs/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 14378,
+        "webpBytes": 23022
+      }
+    ],
+    "cornish-hogs-pudding-breakfast": [
+      {
+        "stage": 1,
+        "schematic": "pudding-sear",
+        "layoutMode": "blueprint-schematic",
+        "label": "Fridge-Cold 2 cm Suet Slices",
+        "avif": "/images/process/cornish-hogs-pudding-breakfast/stage-1.avif",
+        "webp": "/images/process/cornish-hogs-pudding-breakfast/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 9465,
+        "webpBytes": 13096
+      },
+      {
+        "stage": 2,
+        "schematic": "pudding-sear",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "Gentle Medium-Low Crust Lock",
+        "avif": "/images/process/cornish-hogs-pudding-breakfast/stage-2.avif",
+        "webp": "/images/process/cornish-hogs-pudding-breakfast/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 11985,
+        "webpBytes": 17982
+      },
+      {
+        "stage": 3,
+        "schematic": "pudding-sear",
+        "layoutMode": "finished-target-medallion",
+        "label": "Golden Crust & 75 °C Peppered Core",
+        "avif": "/images/process/cornish-hogs-pudding-breakfast/stage-3.avif",
+        "webp": "/images/process/cornish-hogs-pudding-breakfast/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 14640,
+        "webpBytes": 23502
+      }
+    ],
+    "classic-full-english-breakfast": [
+      {
+        "stage": 1,
+        "schematic": "cold-pan-sausage",
+        "layoutMode": "blueprint-schematic",
+        "label": "Cold-Pan Sausage Start & Staging",
+        "avif": "/images/process/classic-full-english-breakfast/stage-1.avif",
+        "webp": "/images/process/classic-full-english-breakfast/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 10136,
+        "webpBytes": 14210
+      },
+      {
+        "stage": 2,
+        "schematic": "cold-pan-sausage",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "Fat Economy & 75 °C Core Check",
+        "avif": "/images/process/classic-full-english-breakfast/stage-2.avif",
+        "webp": "/images/process/classic-full-english-breakfast/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 13523,
+        "webpBytes": 19876
+      },
+      {
+        "stage": 3,
+        "schematic": "cold-pan-sausage",
+        "layoutMode": "finished-target-medallion",
+        "label": "T-0 Hot Plate & Sausage Breakwater",
+        "avif": "/images/process/classic-full-english-breakfast/stage-3.avif",
+        "webp": "/images/process/classic-full-english-breakfast/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 15567,
+        "webpBytes": 24816
+      }
+    ],
+    "crispy-edged-fried-eggs": [
+      {
+        "stage": 1,
+        "schematic": "egg-control",
+        "layoutMode": "blueprint-schematic",
+        "label": "Ramekin Crack & Shimmering Dripping",
+        "avif": "/images/process/crispy-edged-fried-eggs/stage-1.avif",
+        "webp": "/images/process/crispy-edged-fried-eggs/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 10076,
+        "webpBytes": 14266
+      },
+      {
+        "stage": 2,
+        "schematic": "egg-control",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "Instant Lacy Skirt & Spoon Baste",
+        "avif": "/images/process/crispy-edged-fried-eggs/stage-2.avif",
+        "webp": "/images/process/crispy-edged-fried-eggs/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 11972,
+        "webpBytes": 18142
+      },
+      {
+        "stage": 3,
+        "schematic": "egg-control",
+        "layoutMode": "finished-target-medallion",
+        "label": "Set Opaque White & Liquid Yolk",
+        "avif": "/images/process/crispy-edged-fried-eggs/stage-3.avif",
+        "webp": "/images/process/crispy-edged-fried-eggs/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 14417,
+        "webpBytes": 23072
+      }
+    ],
+    "cumberland-sausage-fry-up": [
+      {
+        "stage": 1,
+        "schematic": "cold-pan-sausage",
+        "layoutMode": "blueprint-schematic",
+        "label": "Cold Skillet & Intact Hog Casings",
+        "avif": "/images/process/cumberland-sausage-fry-up/stage-1.avif",
+        "webp": "/images/process/cumberland-sausage-fry-up/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 9881,
+        "webpBytes": 13668
+      },
+      {
+        "stage": 2,
+        "schematic": "cold-pan-sausage",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "Even Quarter-Turn Bronze Sear",
+        "avif": "/images/process/cumberland-sausage-fry-up/stage-2.avif",
+        "webp": "/images/process/cumberland-sausage-fry-up/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 11907,
+        "webpBytes": 18012
+      },
+      {
+        "stage": 3,
+        "schematic": "cold-pan-sausage",
+        "layoutMode": "finished-target-medallion",
+        "label": "UK FSA 75 °C Core & Clear Juices",
+        "avif": "/images/process/cumberland-sausage-fry-up/stage-3.avif",
+        "webp": "/images/process/cumberland-sausage-fry-up/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 14611,
+        "webpBytes": 23288
+      }
+    ],
+    "foolproof-poached-eggs": [
+      {
+        "stage": 1,
+        "schematic": "egg-control",
+        "layoutMode": "blueprint-schematic",
+        "label": "Fine-Sieve Strained Fresh Eggs",
+        "avif": "/images/process/foolproof-poached-eggs/stage-1.avif",
+        "webp": "/images/process/foolproof-poached-eggs/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 9801,
+        "webpBytes": 13722
+      },
+      {
+        "stage": 2,
+        "schematic": "egg-control",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "85 °C Bare-Shimmer Water Drop",
+        "avif": "/images/process/foolproof-poached-eggs/stage-2.avif",
+        "webp": "/images/process/foolproof-poached-eggs/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 12014,
+        "webpBytes": 18134
+      },
+      {
+        "stage": 3,
+        "schematic": "egg-control",
+        "layoutMode": "finished-target-medallion",
+        "label": "Tight Oval White & Warm Runny Core",
+        "avif": "/images/process/foolproof-poached-eggs/stage-3.avif",
+        "webp": "/images/process/foolproof-poached-eggs/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 14514,
+        "webpBytes": 23492
+      }
+    ],
+    "homemade-british-style-baked-beans": [
+      {
+        "stage": 1,
+        "schematic": "bean-tomato-acid",
+        "layoutMode": "blueprint-schematic",
+        "label": "Tender Haricot & Savoury Tomato",
+        "avif": "/images/process/homemade-british-style-baked-beans/stage-1.avif",
+        "webp": "/images/process/homemade-british-style-baked-beans/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 10508,
+        "webpBytes": 14834
+      },
+      {
+        "stage": 2,
+        "schematic": "bean-tomato-acid",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "Uncovered Glossy Sauce Reduction",
+        "avif": "/images/process/homemade-british-style-baked-beans/stage-2.avif",
+        "webp": "/images/process/homemade-british-style-baked-beans/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 12993,
+        "webpBytes": 19208
+      },
+      {
+        "stage": 3,
+        "schematic": "bean-tomato-acid",
+        "layoutMode": "finished-target-medallion",
+        "label": "Velvet Savoury Glaze & Butter Fold",
+        "avif": "/images/process/homemade-british-style-baked-beans/stage-3.avif",
+        "webp": "/images/process/homemade-british-style-baked-beans/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 16187,
+        "webpBytes": 25366
+      }
+    ],
+    "grilled-breakfast-tomatoes": [
+      {
+        "stage": 1,
+        "schematic": "bean-tomato-acid",
+        "layoutMode": "blueprint-schematic",
+        "label": "Ripe Plum Halves & Light Oil Rub",
+        "avif": "/images/process/grilled-breakfast-tomatoes/stage-1.avif",
+        "webp": "/images/process/grilled-breakfast-tomatoes/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 9721,
+        "webpBytes": 13646
+      },
+      {
+        "stage": 2,
+        "schematic": "bean-tomato-acid",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "High Overhead Grill / Cut Sear",
+        "avif": "/images/process/grilled-breakfast-tomatoes/stage-2.avif",
+        "webp": "/images/process/grilled-breakfast-tomatoes/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 11952,
+        "webpBytes": 18060
+      },
+      {
+        "stage": 3,
+        "schematic": "bean-tomato-acid",
+        "layoutMode": "finished-target-medallion",
+        "label": "Blistered Skin & Jammy Intact Pulp",
+        "avif": "/images/process/grilled-breakfast-tomatoes/stage-3.avif",
+        "webp": "/images/process/grilled-breakfast-tomatoes/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 14357,
+        "webpBytes": 23196
+      }
+    ],
+    "homemade-brown-breakfast-sauce": [
+      {
+        "stage": 1,
+        "schematic": "bean-tomato-acid",
+        "layoutMode": "blueprint-schematic",
+        "label": "Dates, Tamarind & Malt Vinegar",
+        "avif": "/images/process/homemade-brown-breakfast-sauce/stage-1.avif",
+        "webp": "/images/process/homemade-brown-breakfast-sauce/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 9862,
+        "webpBytes": 13690
+      },
+      {
+        "stage": 2,
+        "schematic": "bean-tomato-acid",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "45-Min Slow Reduction & Sieve",
+        "avif": "/images/process/homemade-brown-breakfast-sauce/stage-2.avif",
+        "webp": "/images/process/homemade-brown-breakfast-sauce/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 12079,
+        "webpBytes": 18274
+      },
+      {
+        "stage": 3,
+        "schematic": "bean-tomato-acid",
+        "layoutMode": "finished-target-medallion",
+        "label": "Sharp-Spiced Glossy Bottle Finish",
+        "avif": "/images/process/homemade-brown-breakfast-sauce/stage-3.avif",
+        "webp": "/images/process/homemade-brown-breakfast-sauce/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 14416,
+        "webpBytes": 22886
+      }
+    ],
+    "homemade-crumpets": [
+      {
+        "stage": 1,
+        "schematic": "griddle-crumpet",
+        "layoutMode": "blueprint-schematic",
+        "label": "Foaming Yeast & Bicarb Batter",
+        "avif": "/images/process/homemade-crumpets/stage-1.avif",
+        "webp": "/images/process/homemade-crumpets/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 9545,
+        "webpBytes": 13392
+      },
+      {
+        "stage": 2,
+        "schematic": "griddle-crumpet",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "165 °C Oiled Rings & Bubble Burst",
+        "avif": "/images/process/homemade-crumpets/stage-2.avif",
+        "webp": "/images/process/homemade-crumpets/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 12351,
+        "webpBytes": 18628
+      },
+      {
+        "stage": 3,
+        "schematic": "griddle-crumpet",
+        "layoutMode": "finished-target-medallion",
+        "label": "Cratered Top & Quick Grill Toast",
+        "avif": "/images/process/homemade-crumpets/stage-3.avif",
+        "webp": "/images/process/homemade-crumpets/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 14717,
+        "webpBytes": 23650
+      }
+    ],
+    "homemade-hash-browns": [
+      {
+        "stage": 1,
+        "schematic": "potato-wring",
+        "layoutMode": "blueprint-schematic",
+        "label": "Tea-Towel Bone-Dry Potato Wring",
+        "avif": "/images/process/homemade-hash-browns/stage-1.avif",
+        "webp": "/images/process/homemade-hash-browns/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 9464,
+        "webpBytes": 13378
+      },
+      {
+        "stage": 2,
+        "schematic": "potato-wring",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "Medium-High Oil & Butter Crust",
+        "avif": "/images/process/homemade-hash-browns/stage-2.avif",
+        "webp": "/images/process/homemade-hash-browns/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 12019,
+        "webpBytes": 18234
+      },
+      {
+        "stage": 3,
+        "schematic": "potato-wring",
+        "layoutMode": "finished-target-medallion",
+        "label": "Audible Crunch & Fluffy Interior",
+        "avif": "/images/process/homemade-hash-browns/stage-3.avif",
+        "webp": "/images/process/homemade-hash-browns/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 14653,
+        "webpBytes": 23276
+      }
+    ],
+    "lincolnshire-sausage-fry-up": [
+      {
+        "stage": 1,
+        "schematic": "cold-pan-sausage",
+        "layoutMode": "blueprint-schematic",
+        "label": "Sage Links in Cold Heavy Iron",
+        "avif": "/images/process/lincolnshire-sausage-fry-up/stage-1.avif",
+        "webp": "/images/process/lincolnshire-sausage-fry-up/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 9754,
+        "webpBytes": 13588
+      },
+      {
+        "stage": 2,
+        "schematic": "cold-pan-sausage",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "Gentle Fat Render & Skin Snap",
+        "avif": "/images/process/lincolnshire-sausage-fry-up/stage-2.avif",
+        "webp": "/images/process/lincolnshire-sausage-fry-up/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 12160,
+        "webpBytes": 18270
+      },
+      {
+        "stage": 3,
+        "schematic": "cold-pan-sausage",
+        "layoutMode": "finished-target-medallion",
+        "label": "75 °C FSA Core & 3-Min Rest",
+        "avif": "/images/process/lincolnshire-sausage-fry-up/stage-3.avif",
+        "webp": "/images/process/lincolnshire-sausage-fry-up/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 14468,
+        "webpBytes": 23100
+      }
+    ],
+    "homemade-english-muffins": [
+      {
+        "stage": 1,
+        "schematic": "griddle-crumpet",
+        "layoutMode": "blueprint-schematic",
+        "label": "Semolina-Dusted Proofed Rounds",
+        "avif": "/images/process/homemade-english-muffins/stage-1.avif",
+        "webp": "/images/process/homemade-english-muffins/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 9531,
+        "webpBytes": 13328
+      },
+      {
+        "stage": 2,
+        "schematic": "griddle-crumpet",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "Low Dry Cast-Iron Griddle Bake",
+        "avif": "/images/process/homemade-english-muffins/stage-2.avif",
+        "webp": "/images/process/homemade-english-muffins/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 12115,
+        "webpBytes": 18236
+      },
+      {
+        "stage": 3,
+        "schematic": "griddle-crumpet",
+        "layoutMode": "finished-target-medallion",
+        "label": "93 °C Internal & Fork-Split Nooks",
+        "avif": "/images/process/homemade-english-muffins/stage-3.avif",
+        "webp": "/images/process/homemade-english-muffins/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 14696,
+        "webpBytes": 23642
+      }
+    ],
+    "oven-tray-full-english-breakfast": [
+      {
+        "stage": 1,
+        "schematic": "cold-pan-sausage",
+        "layoutMode": "blueprint-schematic",
+        "label": "200 °C / 180 °C Fan Hot Tray Start",
+        "avif": "/images/process/oven-tray-full-english-breakfast/stage-1.avif",
+        "webp": "/images/process/oven-tray-full-english-breakfast/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 9830,
+        "webpBytes": 13710
+      },
+      {
+        "stage": 2,
+        "schematic": "cold-pan-sausage",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "Mid-Bake Bacon & Mushroom Addition",
+        "avif": "/images/process/oven-tray-full-english-breakfast/stage-2.avif",
+        "webp": "/images/process/oven-tray-full-english-breakfast/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 12200,
+        "webpBytes": 18474
+      },
+      {
+        "stage": 3,
+        "schematic": "cold-pan-sausage",
+        "layoutMode": "finished-target-medallion",
+        "label": "75 °C Sausages & Tray-Set Eggs",
+        "avif": "/images/process/oven-tray-full-english-breakfast/stage-3.avif",
+        "webp": "/images/process/oven-tray-full-english-breakfast/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 14262,
+        "webpBytes": 22632
+      }
+    ],
+    "traditional-fried-bread": [
+      {
+        "stage": 1,
+        "schematic": "griddle-crumpet",
+        "layoutMode": "blueprint-schematic",
+        "label": "Day-Old Thick White Bloomer Slice",
+        "avif": "/images/process/traditional-fried-bread/stage-1.avif",
+        "webp": "/images/process/traditional-fried-bread/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 9893,
+        "webpBytes": 14056
+      },
+      {
+        "stage": 2,
+        "schematic": "griddle-crumpet",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "180 °C Clear Bacon-Fat Flash Fry",
+        "avif": "/images/process/traditional-fried-bread/stage-2.avif",
+        "webp": "/images/process/traditional-fried-bread/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 13125,
+        "webpBytes": 19436
+      },
+      {
+        "stage": 3,
+        "schematic": "griddle-crumpet",
+        "layoutMode": "finished-target-medallion",
+        "label": "Dry Shatter-Crisp Gold Crust",
+        "avif": "/images/process/traditional-fried-bread/stage-3.avif",
+        "webp": "/images/process/traditional-fried-bread/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 16293,
+        "webpBytes": 26590
+      }
+    ],
+    "proper-pan-fried-black-pudding": [
+      {
+        "stage": 1,
+        "schematic": "pudding-sear",
+        "layoutMode": "blueprint-schematic",
+        "label": "Chilled 1.5–2 cm Bury Slices",
+        "avif": "/images/process/proper-pan-fried-black-pudding/stage-1.avif",
+        "webp": "/images/process/proper-pan-fried-black-pudding/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 9412,
+        "webpBytes": 12968
+      },
+      {
+        "stage": 2,
+        "schematic": "pudding-sear",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "Undisturbed 3-Min Bacon-Fat Sear",
+        "avif": "/images/process/proper-pan-fried-black-pudding/stage-2.avif",
+        "webp": "/images/process/proper-pan-fried-black-pudding/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 12792,
+        "webpBytes": 18750
+      },
+      {
+        "stage": 3,
+        "schematic": "pudding-sear",
+        "layoutMode": "finished-target-medallion",
+        "label": "Crisp Dark Crust & 75 °C Centre",
+        "avif": "/images/process/proper-pan-fried-black-pudding/stage-3.avif",
+        "webp": "/images/process/proper-pan-fried-black-pudding/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 16425,
+        "webpBytes": 26470
+      }
+    ],
+    "soft-scrambled-eggs": [
+      {
+        "stage": 1,
+        "schematic": "egg-control",
+        "layoutMode": "blueprint-schematic",
+        "label": "Pre-Salted Whisk & Cold Butter",
+        "avif": "/images/process/soft-scrambled-eggs/stage-1.avif",
+        "webp": "/images/process/soft-scrambled-eggs/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 9726,
+        "webpBytes": 13722
+      },
+      {
+        "stage": 2,
+        "schematic": "egg-control",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "Low-Heat On-Off Ribbon Fold",
+        "avif": "/images/process/soft-scrambled-eggs/stage-2.avif",
+        "webp": "/images/process/soft-scrambled-eggs/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 11948,
+        "webpBytes": 18116
+      },
+      {
+        "stage": 3,
+        "schematic": "egg-control",
+        "layoutMode": "finished-target-medallion",
+        "label": "Pull Early for Glossy Custard Curd",
+        "avif": "/images/process/soft-scrambled-eggs/stage-3.avif",
+        "webp": "/images/process/soft-scrambled-eggs/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 14530,
+        "webpBytes": 23456
+      }
+    ],
+    "pan-fried-british-back-bacon": [
+      {
+        "stage": 1,
+        "schematic": "back-bacon-render",
+        "layoutMode": "blueprint-schematic",
+        "label": "Cold Cast Iron & Dry-Cured Rashers",
+        "avif": "/images/process/pan-fried-british-back-bacon/stage-1.avif",
+        "webp": "/images/process/pan-fried-british-back-bacon/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 9581,
+        "webpBytes": 13640
+      },
+      {
+        "stage": 2,
+        "schematic": "back-bacon-render",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "Slow Fat-Rim Render (Zero Foam)",
+        "avif": "/images/process/pan-fried-british-back-bacon/stage-2.avif",
+        "webp": "/images/process/pan-fried-british-back-bacon/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 12065,
+        "webpBytes": 18328
+      },
+      {
+        "stage": 3,
+        "schematic": "back-bacon-render",
+        "layoutMode": "finished-target-medallion",
+        "label": "Crisp Amber Fat & Tender Loin Eye",
+        "avif": "/images/process/pan-fried-british-back-bacon/stage-3.avif",
+        "webp": "/images/process/pan-fried-british-back-bacon/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 14873,
+        "webpBytes": 23892
+      }
+    ],
+    "vegan-full-english-breakfast": [
+      {
+        "stage": 1,
+        "schematic": "bean-tomato-acid",
+        "layoutMode": "blueprint-schematic",
+        "label": "Dry-Pan Mushrooms & Smoked Seasoning",
+        "avif": "/images/process/vegan-full-english-breakfast/stage-1.avif",
+        "webp": "/images/process/vegan-full-english-breakfast/stage-1.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 10074,
+        "webpBytes": 14126
+      },
+      {
+        "stage": 2,
+        "schematic": "bean-tomato-acid",
+        "layoutMode": "split-thermal-detail-crop",
+        "label": "Cut-Down Tomatoes & Glossy Beans",
+        "avif": "/images/process/vegan-full-english-breakfast/stage-2.avif",
+        "webp": "/images/process/vegan-full-english-breakfast/stage-2.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 12073,
+        "webpBytes": 18290
+      },
+      {
+        "stage": 3,
+        "schematic": "bean-tomato-acid",
+        "layoutMode": "finished-target-medallion",
+        "label": "Hot Balanced Plant Caff Plate",
+        "avif": "/images/process/vegan-full-english-breakfast/stage-3.avif",
+        "webp": "/images/process/vegan-full-english-breakfast/stage-3.webp",
+        "width": 480,
+        "height": 360,
+        "safeZonePx": 20,
+        "avifBytes": 14064,
+        "webpBytes": 22520
+      }
+    ]
+  },
+  "ogCardTotal": 94,
+  "processStripRecipeCount": 25,
+  "processStageImageCount": 75,
+  "visualAudit": {
+    "version": "2.2.0-gm",
+    "ogSafeZonePx": 48,
+    "processSafeZonePx": 20,
+    "minContrastRatio": 8.03,
+    "wcagAaaCompliant": true,
+    "boundingBoxViolations": 0,
+    "distinctThreeStageSchematics": true,
+    "maxHeroAvifBytes": 79955,
+    "maxHeroWebpBytes": 115336,
+    "maxCardWebpBytes": 54964,
+    "maxOgBytes": 58396,
+    "maxProcessAvifBytes": 16425,
+    "maxProcessWebpBytes": 26590
+  }
+}

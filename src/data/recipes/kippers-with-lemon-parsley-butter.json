@@ -1,0 +1,257 @@
+{
+  "id": "055",
+  "slug": "kippers-with-lemon-parsley-butter",
+  "status": "published",
+  "titleEn": "Kippers with Lemon-Parsley Butter",
+  "titleRegional": "Kippers & Butter",
+  "pronunciationEn": "[KIP-uz with LEM-un PAR-slee BUT-uh]",
+  "speechLang": "en-GB",
+  "etymologyNote": "From Old English cypera (spawning salmon), perfected along Northumberland and Scottish coasts as split oak-smoked breakfast herring (Arbroath, Craster & Isle of Man).",
+  "spoSummary": "Kippers with Lemon-Parsley Butter (Full Scottish, Arbroath, Craster & Isle of Man) cooks in 15 minutes (5 min prep, 10 min cook) using dual UK metric and US imperial precision with UK FSA thermal checks.",
+  "headnote": "The kipper — herring split, salted and smoked — is the great old breakfast fish of the British table: the smell of seaside hotels and grandfather's grill, unapologetically smoky, rich enough to carry a morning on two fillets. The old methods (jugging, grilling whole) have mostly given way to the buttered pan, which is faster and better: the smoked fish warmed through in foaming butter, finished with lemon and parsley to cut the smoke, and served on hot buttered toast with the pan's butter spooned over. Kippers are sold whole (split down the back, butterfly style) or as fillets; either works here. The single technical matter is temperature — the fish is already cooked by the curing and smoking, so this is a warming, not a cooking, and gentle heat keeps the flesh from drying into salt-cured cardboard.",
+  "course": "sausages-bacon-and-puddings",
+  "legacyCategory": "proteins",
+  "region": "full-scottish",
+  "countyOrigin": "Arbroath, Craster & Isle of Man",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Milk",
+    "Fish"
+  ],
+  "timings": {
+    "prepMinutes": 5,
+    "cookMinutes": 10,
+    "passiveMinutes": 0,
+    "totalMinutes": 15
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The kippers",
+      "items": [
+        {
+          "metricQty": 300,
+          "metricUnit": "g",
+          "usQty": 10.6,
+          "usUnit": "oz",
+          "item": "whole kippers or 4 kipper fillets",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 40,
+          "metricUnit": "g",
+          "usQty": 1.4,
+          "usUnit": "oz",
+          "item": "unsalted butter",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "(5 ml) neutral oil",
+          "prepNote": "to stop the butter burning",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The finish",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "½ lemon, in wedges (30 g)",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "g",
+          "usQty": 0.53,
+          "usUnit": "oz",
+          "item": "flat-leaf parsley",
+          "prepNote": "roughly chopped",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Freshly cracked black pepper (kippers are salty; no added salt needed)",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    },
+    {
+      "group": "To serve",
+      "items": [
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "slices thick white or wholemeal toast, buttered",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "whole",
+          "usQty": 1,
+          "usUnit": "whole",
+          "item": "grilled tomato half per person (optional, and excellent — the acid cuts the smoke)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Tea, strong",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Warm the fish in foaming butter, 6–8 minutes",
+      "instruction": "Melt the butter with the oil in a large frying pan over medium-low heat. Lay the kippers flesh-side (cut-face) down first for 3–4 minutes, spooning the foaming butter over the skin sides continuously, then gently turn for a final 2–3 minutes skin-side down, still basting.",
+      "timerMinutes": 4,
+      "sensoryCue": "the flesh has turned from translucent ruby to opaque coral all the way through, it flakes at the touch of a fork but still holds its shape, and the surface glistens with butter — warmed through, not cooked to death. This is the recipe's entire margin: the moment the flesh goes opaque, it is done."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "The lemon-parsley finish, off the heat",
+      "instruction": "Pull the pan from the heat. Squeeze the juice of half a lemon over the fish (about 2 teaspoons), scatter the parsley across, grind pepper over, and spoon the pan's butter up over everything once or twice to marry it.",
+      "sensoryCue": "the butter in the pan has turned a pale sauce — lemony, flecked with green — and the kipper's smoke now carries a bright, fresh edge. Taste the butter from the spoon: sharp enough to answer the fish, rich enough to coat the toast."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Land and serve",
+      "instruction": "A kipper (or two fillets) onto each plate of hot buttered toast, the pan's lemon-parsley butter spooned generously over and around, lemon wedges and the grilled tomato alongside, bones lifted with a flourish if they were left in.",
+      "sensoryCue": "the eating test: smoke, then butter, then lemon, in sequence — and the toast underneath soaked dark where the butter ran, which is not a flaw but the dish's second course."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Fish dry and fibrous",
+      "rootCause": "Overheated or cooked too long",
+      "immediateFix": "Medium-low and opaque-flesh timing; the fish is pre-cooked, only warming"
+    },
+    {
+      "symptom": "Kitchen smoked out",
+      "rootCause": "Pan too hot, butter browned hard",
+      "immediateFix": "The oil in the butter, lower heat — foaming, not frying"
+    },
+    {
+      "symptom": "Overpowering saltiness",
+      "rootCause": "Heavily cured kippers",
+      "immediateFix": "A 10-minute milk bath before cooking draws salt (old hotel trick); then pat very dry"
+    },
+    {
+      "symptom": "Fish stuck to the pan",
+      "rootCause": "Flesh-side down in a cool pan",
+      "immediateFix": "Pan and butter foaming before the fish lands; flesh is delicate — baste, don't flip often"
+    }
+  ],
+  "chefTips": [
+    "basting does for the kipper what it does for the fried egg — cooks the top gently with the pan's own heat while protecting the bottom from drying. A kipper left flat in a pan dries on its underside before its top warms; a basted kipper warms evenly in its own buttered steam. Six minutes, t",
+    "Check for bones or not: quality kippers are traditionally boned by the smokehouse; if yours aren't, the big central bones lift cleanly from the cooked flesh in one pull — do it at the table with ceremony, or in the kitchen with efficiency.",
+    "Butter plus a teaspoon of oil in the pan — the oil raises the butter's burn threshold, which matters because the fish wants a few unhurried minutes.",
+    "Toast under way as the pan heats; the plate assembles in the fish's final 60 seconds."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "butcherSpecKey": "welsh-laverbread-and-cockles",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/kippers-with-lemon-parsley-butter/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/kippers-with-lemon-parsley-butter/hero-16x9.webp",
+    "card4x3": "/images/recipes/kippers-with-lemon-parsley-butter/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/kippers-with-lemon-parsley-butter/card-4x3.webp",
+    "square1x1": "/images/recipes/kippers-with-lemon-parsley-butter/square-1x1.webp",
+    "ogCard": "/images/og/kippers-with-lemon-parsley-butter.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Kippers with Lemon-Parsley Butter cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/kippers-with-lemon-parsley-butter/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

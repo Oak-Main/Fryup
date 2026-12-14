@@ -1,0 +1,247 @@
+{
+  "id": "044",
+  "slug": "grilled-breakfast-tomatoes",
+  "status": "published",
+  "titleEn": "Grilled Breakfast Tomatoes",
+  "titleRegional": "Grilled Tomatoes",
+  "pronunciationEn": "[grilled breakfast tomatoes (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full English home and caff breakfast cookery (England (Traditional Caff & Farmhouse)), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The tomato's job on a full English plate is the same job it has had for a hundred years: cut through everything else.  Eight components of salt, fat and starch, and then one blistered, collapsing tomato half that resets the palate between bites.",
+  "headnote": "The tomato's job on a full English plate is the same job it has had for a hundred years: cut through everything else. Eight components of salt, fat and starch, and then one blistered, collapsing tomato half that resets the palate between bites. The café standard is a halved tomato, seasoned, grilled until the cut face chars lightly and the flesh slumps — sharp, jammy, and faintly smoky at the edges. The version here adds the two upgrades that separate the good ones from the sad ones: a slow salt-and-drain that concentrates the flavour instead of watering down the plate, and a pinch of brown sugar that pulls the tomato's acidity into balance. Nothing more. A breakfast tomato seasoned like a dinner tomato — garlic, herbs, balsamic — is doing somebody else's job.",
+  "course": "beans-tomatoes-mushrooms-and-sauces",
+  "legacyCategory": "eggs-&-vegetables",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Milk"
+  ],
+  "timings": {
+    "prepMinutes": 5,
+    "cookMinutes": 12,
+    "passiveMinutes": 0,
+    "totalMinutes": 17
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The tomatoes",
+      "items": [
+        {
+          "metricQty": 400,
+          "metricUnit": "g",
+          "usQty": 14.1,
+          "usUnit": "oz",
+          "item": "medium vine tomatoes, ripe but firm",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "g",
+          "usQty": 0.11,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "soft light brown sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "olive oil",
+          "prepNote": "or 15 g melted butter",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "freshly cracked black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To finish",
+      "items": [
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "fresh thyme leaves (optional) or a pinch of dried oregano",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Extra salt, to taste",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Season the drained halves",
+      "instruction": "After their 10-minute rest, blot the cut faces gently with kitchen paper. Sprinkle each with the remaining salt, the sugar, and the pepper, and drizzle or brush with the oil or butter. Sit them cut-side up on the grill pan or a foil-lined baking tray.",
+      "sensoryCue": "each half holds a thin pool of seasoned oil in its seed cavity and the cut surface looks matte, not weeping. If water still beads on the surface, blot again — the seasoning should stick, not slide."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Grill hot and close",
+      "instruction": "Slide under a preheated grill (broiler) set about 10 cm from the element, or a grill set at 220 °C / gas mark 7 equivalent. Grill 10–12 minutes until the cut faces are lightly blistered and flecked with char at the edges, the flesh has slumped and shrunk from the skin, and the juices in the cavities are bubbling.",
+      "timerMinutes": 12,
+      "sensoryCue": "the tomato has visibly collapsed by about a quarter — the skin pulls away from the flesh in loose wrinkles, the cut face is spotted with dark blisters, and a skewer slides through the wall with no resistance. This is a tomato that will collapse into sauce on the fork."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Rest 1 minute and serve",
+      "instruction": "Pull the tomatoes, scatter with thyme if using, and let them sit just long enough that the scalding juice in the cavities settles. They land on the plate blistered-side up.",
+      "sensoryCue": "eaten, the first bite should be char, then sweet-acid jam, then the soft collapse of the flesh — the reset button pressed."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Tomatoes flooded the tray",
+      "rootCause": "Skipped the salt-and-drain",
+      "immediateFix": "10 minutes cut-side up on a rack, then blot — non-negotiable"
+    },
+    {
+      "symptom": "Skin split and the tomato collapsed entirely",
+      "rootCause": "Overcooked or too close to the element",
+      "immediateFix": "Pull at the first deep wrinkle; dinner-plate tomatoes are softer and need less time"
+    },
+    {
+      "symptom": "Bland flavour",
+      "rootCause": "Winter tomatoes",
+      "immediateFix": "Add the sugar, roast at 160 °C for 35–40 minutes instead of grilling hot"
+    },
+    {
+      "symptom": "Burnt spots before the flesh slumped",
+      "rootCause": "Grill too close to the element",
+      "immediateFix": "Drop the tray one shelf lower and add 3–4 minutes"
+    }
+  ],
+  "chefTips": [
+    "resist the urge to turn them. Everything happens on the cut face: the char, the concentration, the jamminess. The skin side is there to hold the package together. Flipping gives you a peeled, steamed tomato — bland on top, waterlogged below.",
+    "Choose tomatoes that feel heavy for their size and smell like a tomato at the stem end. Pale, light winter tomatoes are worth roasting longer at lower heat (see Variations) rather than grilling hard.",
+    "Halve through the equator, not pole-to-pole — a horizontal cut puts the seed cavities facing up, so the juices and seasoning pool in the halves rather than running out onto the tray.",
+    "Salt and drain for 10 minutes before cooking: sprinkle the cut faces with half the salt, rest them cut-side up on a rack, and let the excess liquid weep out. This single step is the difference between a concentrated, jammy tomato and a watery one that floods the bacon."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "visualCheckpoints": [
+    {
+      "stageNumber": 1,
+      "stageLabel": "Ripe Plum Halves & Light Oil Rub",
+      "tempC": 20,
+      "tempF": 68,
+      "textureCue": "Firm ripe plum tomatoes (USDA FDC 170457) halved cleanly across the equator.",
+      "imageAvif": "/images/process/grilled-breakfast-tomatoes/stage-1.avif",
+      "imageWebp": "/images/process/grilled-breakfast-tomatoes/stage-1.webp",
+      "alt": "Stage 1 halved plum tomatoes brushed with oil and thyme"
+    },
+    {
+      "stageNumber": 2,
+      "stageLabel": "High Overhead Grill / Cut Sear",
+      "tempC": 220,
+      "tempF": 428,
+      "textureCue": "Blistered cut-side up under hot grill (or cut-side down in iron) to drive off juice.",
+      "imageAvif": "/images/process/grilled-breakfast-tomatoes/stage-2.avif",
+      "imageWebp": "/images/process/grilled-breakfast-tomatoes/stage-2.webp",
+      "alt": "Stage 2 caramelising breakfast tomatoes under high grill"
+    },
+    {
+      "stageNumber": 3,
+      "stageLabel": "Blistered Skin & Jammy Intact Pulp",
+      "tempC": 95,
+      "tempF": 203,
+      "textureCue": "Holds shape cleanly on the fork with zero watery red puddle on the plate.",
+      "imageAvif": "/images/process/grilled-breakfast-tomatoes/stage-3.avif",
+      "imageWebp": "/images/process/grilled-breakfast-tomatoes/stage-3.webp",
+      "alt": "Stage 3 finished caramelised grilled breakfast tomatoes"
+    }
+  ],
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/grilled-breakfast-tomatoes/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/grilled-breakfast-tomatoes/hero-16x9.webp",
+    "card4x3": "/images/recipes/grilled-breakfast-tomatoes/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/grilled-breakfast-tomatoes/card-4x3.webp",
+    "square1x1": "/images/recipes/grilled-breakfast-tomatoes/square-1x1.webp",
+    "ogCard": "/images/og/grilled-breakfast-tomatoes.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Grilled Breakfast Tomatoes cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/grilled-breakfast-tomatoes/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

@@ -1,0 +1,175 @@
+{
+  "id": "078",
+  "slug": "toasted-farmhouse-bread-with-butter",
+  "status": "published",
+  "titleEn": "Toasted Farmhouse Bread with Butter",
+  "titleRegional": "Toasted Farmhouse Bread",
+  "pronunciationEn": "[toasted farmhouse bread with butter (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Ulster Fry home and caff breakfast cookery (Northern Ireland & England), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "Toasted Farmhouse Bread with Butter (Ulster Fry, Northern Ireland & England) cooks in 6 minutes (2 min prep, 4 min cook) using dual UK metric and US imperial precision with UK FSA thermal checks.",
+  "headnote": "The full English's foundation stone, given its due: a thick slab of proper farmhouse white — a dense, close crumb with real crust — toasted until the crust cracks and the crumb steams, and buttered so generously the butter melts to every corner and pools at the slab's base. It sounds like the simplest thing on the site, and it is, which is exactly why it is done badly so often: thin bread, timid toasting, cold butter, and a knife-drag that leaves the butter sitting on top instead of soaked in. This record exists because the toast is the plate's structural and saucal base — the thing the yolk runs onto and the beans are mopped with — and its quality sets the ceiling for everything above it. Six minutes, three rules, no excuses.",
+  "course": "griddle-breads-farls-and-scones",
+  "legacyCategory": "potatoes-&-breads",
+  "region": "ulster-fry",
+  "countyOrigin": "Northern Ireland & England",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Milk"
+  ],
+  "timings": {
+    "prepMinutes": 2,
+    "cookMinutes": 4,
+    "passiveMinutes": 0,
+    "totalMinutes": 6
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The bread and butter",
+      "items": [
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "thick slices farmhouse white or a good bloomer — dense crumb, real crust; a 800 g loaf yields 8 such slices",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 20,
+          "metricUnit": "g",
+          "usQty": 0.71,
+          "usUnit": "oz",
+          "item": "salted butter (an extra 5 g per slice for the generous hand)",
+          "prepNote": "at spreading softness, cold-from-the-fridge butter is the recipe's only real failure mode",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To finish",
+      "items": [
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "flaky salt (a few grains",
+          "prepNote": "about 10 crystals), for the butter's surface",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Toast to deep gold with a yielding crumb",
+      "instruction": "Grill or toast the thick slices on a medium-high setting — about 2 minutes a side under the grill — until the crust's ridges take colour and the faces are deep, even gold. Watch the crust's edges: they colour first and burn first.",
+      "timerMinutes": 2,
+      "sensoryCue": "the slab rings faintly at the crust when tapped, but the centre gives under a gentle thumb-press — crisp shell, steaming crumb. Pale toast has 30 more seconds; uniformly rigid toast has gone too far."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Butter at the second of landing",
+      "instruction": "The toast hits the board and the butter hits the toast — a 10-second window, while the surface is still scalding, so the butter melts on contact rather than sitting as a layer. Spread edge to edge, then sweep the excess from the knife back over the centre — the middle wants a double pass.",
+      "sensoryCue": "the butter has visibly soaked in at the surface — a sheen, not a film — with a small molten pool gathering where the slice meets the board. This pool is not waste; it is the last bite's dip."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Serve standing-ready",
+      "instruction": "The slices propped against the plate's components — under the egg's corner, beside the beans, ready for the yolk's arrival. A few grains of flaky salt over the butter if using.",
+      "sensoryCue": "the eating test: crust cracks, crumb steams and pulls, butter is in the bread rather than on it — and the yolk that arrives next finds a foundation worthy of the run."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Butter sat on top, greasy",
+      "rootCause": "Cold butter or toast cooled",
+      "immediateFix": "Soft butter, the 10-second window"
+    },
+    {
+      "symptom": "Dry, cracker-like toast",
+      "rootCause": "Thin bread or over-toasted",
+      "immediateFix": "2.5–3 cm; pull at deep gold, not brown-through"
+    },
+    {
+      "symptom": "Torn crumb while spreading",
+      "rootCause": "Butter cold, dragged hard",
+      "immediateFix": "Softer butter, gentle sweep, double-pass the centre"
+    },
+    {
+      "symptom": "Soggy under the beans",
+      "rootCause": "Toasted pale or buttered one-sided",
+      "immediateFix": "Deep gold both faces; butter both if the beans ride on top"
+    }
+  ],
+  "chefTips": [
+    "the ten-second window is the whole recipe: butter applied to scalding toast melts into the top millimetre of the crumb, becoming part of the bread; butter applied to cooling toast stays on top, greasing rather than soaking. It is the same physics as searing meat to lock rather than boiling",
+    "Thickness first: 2.5–3 cm, cut by hand if the loaf allows. Thin toast crisps to a cracker and cannot hold an egg's yolk; thick toast keeps a steaming crumb under its crust.",
+    "Butter soft, really soft — 30 minutes at room temperature. Cold butter tears the crumb and rides the surface; soft butter melts inward on contact.",
+    "The toaster's or grill's job is two-tone: a deep gold surface with a still-soft interior — not an even brown-through. Bread toasted to the core is dried bread wearing toast's colour."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/toasted-farmhouse-bread-with-butter/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/toasted-farmhouse-bread-with-butter/hero-16x9.webp",
+    "card4x3": "/images/recipes/toasted-farmhouse-bread-with-butter/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/toasted-farmhouse-bread-with-butter/card-4x3.webp",
+    "square1x1": "/images/recipes/toasted-farmhouse-bread-with-butter/square-1x1.webp",
+    "ogCard": "/images/og/toasted-farmhouse-bread-with-butter.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Toasted Farmhouse Bread with Butter cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/toasted-farmhouse-bread-with-butter/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

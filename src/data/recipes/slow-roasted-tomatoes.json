@@ -1,0 +1,221 @@
+{
+  "id": "073",
+  "slug": "slow-roasted-tomatoes",
+  "status": "published",
+  "titleEn": "Slow-Roasted Tomatoes",
+  "titleRegional": "Slow-Roasted Tomatoes",
+  "pronunciationEn": "[slow-roasted tomatoes (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Full English home and caff breakfast cookery (England (Traditional Caff & Farmhouse)), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "Slow-Roasted Tomatoes (Full English, England (Traditional Caff & Farmhouse)) cooks in 50 minutes (5 min prep, 45 min cook) using dual UK metric and US imperial precision with UK FSA thermal checks.",
+  "headnote": "The tomato given time: halved, seasoned, and roasted at low heat for three-quarters of an hour until the flesh concentrates into something between a vegetable and a preserve — deeply sweet, faintly smoky at the edges, its juices reduced to a syrup in the cavity. This is the Sunday version of the grilled tomato and the make-ahead version of them all: a tray of slow-roasted tomatoes made once feeds four breakfasts, improves in the fridge, and turns a weekday plate into one that tastes like it had all morning. The technique is low-and-long: 150 °C dries and concentrates without burning, the sugar develops slowly, and the only judgement is the pull point — slumped and syrupy, not dried and leathery. Winter tomatoes, which the high-heat methods punish, become honest food here.",
+  "course": "beans-tomatoes-mushrooms-and-sauces",
+  "legacyCategory": "eggs-&-vegetables",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [],
+  "timings": {
+    "prepMinutes": 5,
+    "cookMinutes": 45,
+    "passiveMinutes": 0,
+    "totalMinutes": 50
+  },
+  "temperatures": [
+    {
+      "label": "Oven / Fan Setting",
+      "celsius": 200,
+      "fanCelsius": 180,
+      "fahrenheit": 400,
+      "note": "Gas Mark 6 · preheat heavy baking trays thoroughly."
+    }
+  ],
+  "yield": {
+    "baseServings": 4,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The tomatoes",
+      "items": [
+        {
+          "metricQty": 800,
+          "metricUnit": "g",
+          "usQty": 28.2,
+          "usUnit": "oz",
+          "item": "medium vine tomatoes, halved through the equator — ripe ones if the season allows; respectable ones otherwise, because the method forgives",
+          "prepNote": "8 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The seasoning",
+      "items": [
+        {
+          "metricQty": 30,
+          "metricUnit": "ml",
+          "usQty": 2,
+          "usUnit": "tbsp",
+          "item": "olive oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 4,
+          "metricUnit": "g",
+          "usQty": 0.14,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "soft light brown sugar",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.2,
+          "usUnit": "oz",
+          "item": "sprigs fresh thyme",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "whole",
+          "usQty": 2,
+          "usUnit": "whole",
+          "item": "garlic cloves, skin-on, smashed (optional — they roast sweet in their skins and squeeze out over the finished tomato)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Season and load",
+      "instruction": "After the salt-drain and blot, arrange the halves cut-face up on the tray. Drizzle the oil over, then the sugar, pepper, and a final light salt; tuck the thyme sprigs and garlic between the halves.",
+      "sensoryCue": "each cavity holds a small pool of seasoned oil, the cut faces are matte and dry, and the seasoning sits where the roasting will concentrate it. Crowded halves get their own second tray — space is an ingredient here."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Roast at 150 °C, 45 minutes",
+      "instruction": "Into the oven, middle shelf. At 25 minutes, check once: the edges should be beginning to wrinkle and the cavities to deepen. At 45 minutes, pull them when the flesh has slumped by about a third, the edges are lightly caramelised, and the cavity juices have thickened to a syrup that coats a spoon.",
+      "timerMinutes": 25,
+      "sensoryCue": "the tomato is deeply slumped, glossy, and dense — a spoon lifts a half whole, and its cavity holds syrup, not water. The edges are bronzed, never black. If the cavities still swim at 45 minutes, give 10 more; if the edges have gone dark at 35, the oven runs hot — drop 10 °C."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Rest in the tray, 10 minutes",
+      "instruction": "Out of the oven and left on the tray — the halves reabsorb a little of their syrup as they cool, and the garlic squeezes from its skins over them if using.",
+      "sensoryCue": "the tomatoes are warm-not-hot, glossy with their own syrup, and hold their shape when lifted. Serve now, or cool completely and refrigerate — they are better on day two, which almost no breakfast component can claim."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Land — hot on the plate, or from the fridge re-warmed",
+      "instruction": "For the Sunday plate, spoon the syrup over them and serve beside the eggs. For the weekday, re-warm 4–5 halves on a tray at 160 °C for 8 minutes.",
+      "timerMinutes": 8,
+      "sensoryCue": "the eating test: a spoonful that tastes of tomato intensified — sweet, salted, faintly thymic — with a yielding jam texture and none of the raw acidity the fresh tomato carries. It is the grilled tomato's flavour, multiplied."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Still watery at 45 minutes",
+      "rootCause": "Oven cool or tray crowded",
+      "immediateFix": "Verify 150 °C; space the halves; give 10–15 more minutes"
+    },
+    {
+      "symptom": "Leathery, dried-out halves",
+      "rootCause": "Over-roasted or too hot",
+      "immediateFix": "Pull at the slumped-syrup stage; 140 °C for a longer run next time"
+    },
+    {
+      "symptom": "Bitter edges",
+      "rootCause": "Oven hot or sugar skipped",
+      "immediateFix": "The 150 °C check; the sugar buffers the caramelisation"
+    },
+    {
+      "symptom": "Bland result",
+      "rootCause": "Under-salted or unripe tomatoes, uncorrected",
+      "immediateFix": "Salt up at the end; a final squeeze of lemon lifts a flat tray"
+    }
+  ],
+  "chefTips": [
+    "the slow roast's transformation is mostly water leaving: a tomato loses roughly half its weight in this tray, and everything that remains — sugars, glutamates, the smoky edge from the caramelising rims — is the tomato concentrated by half. This is why winter tomatoes, thin and watery in th",
+    "Low heat is the method's spine: 150 °C (fan 130 °C). The temperature dries the flesh slowly enough for its sugars to concentrate without caramelising to bitterness — the exact opposite logic of the pan-fried tomato's hot-and-fast sear, and the two dishes prove the same vegetable ",
+    "Salt and drain 10 minutes first, blot, then season — the standard move, and at this long a roast it matters even more: water left in the flesh steams the first 20 minutes and delays the concentration.",
+    "One tray, cut-face up, well-spaced — the halves' juices reduce in their own cavities; crowding steams them together into a compote. Lovely, but a different dish."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": false,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/slow-roasted-tomatoes/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/slow-roasted-tomatoes/hero-16x9.webp",
+    "card4x3": "/images/recipes/slow-roasted-tomatoes/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/slow-roasted-tomatoes/card-4x3.webp",
+    "square1x1": "/images/recipes/slow-roasted-tomatoes/square-1x1.webp",
+    "ogCard": "/images/og/slow-roasted-tomatoes.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Slow-Roasted Tomatoes cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/slow-roasted-tomatoes/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

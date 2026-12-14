@@ -1,0 +1,268 @@
+{
+  "id": "040",
+  "slug": "full-english-breakfast-wrap",
+  "status": "published",
+  "titleEn": "Full English Breakfast Wrap",
+  "titleRegional": "Breakfast Wrap",
+  "pronunciationEn": "[full english breakfast wrap (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Modern British Caff home and caff breakfast cookery (British Market Stalls), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "The full English in soft flatbread: sausage, bacon, black pudding, mushrooms, tomato, and a soft scramble wrapped in a warm tortilla and griddled to seal.  The wrap is the burrito's looser cousin — less engineered, quicker to fold, and friendlier to the wet fillings that the toastie bans: here the roasted tomatoes and mushrooms come along, and the wrap's generous circle absorbs what a pressed sandwich cannot.",
+  "headnote": "The full English in soft flatbread: sausage, bacon, black pudding, mushrooms, tomato, and a soft scramble wrapped in a warm tortilla and griddled to seal. The wrap is the burrito's looser cousin — less engineered, quicker to fold, and friendlier to the wet fillings that the toastie bans: here the roasted tomatoes and mushrooms come along, and the wrap's generous circle absorbs what a pressed sandwich cannot. The technique is the warm-fold-seal sequence: a tortilla warmed until pliable, filled along its centre with a compact line, folded in the sides, rolled, and finished seam-down in a dry pan so the fold fuses shut. Sixty seconds of discipline per wrap, and the full English becomes portable in the tidy, holdable sense.",
+  "course": "griddle-breads-farls-and-scones",
+  "legacyCategory": "modern-fry-ups",
+  "region": "vegetarian-vegan-and-modern-caff",
+  "countyOrigin": "British Market Stalls",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Traditional British"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "passiveMinutes": 0,
+    "totalMinutes": 25
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The fillings (2 wraps)",
+      "items": [
+        {
+          "metricQty": 160,
+          "metricUnit": "g",
+          "usQty": 5.6,
+          "usUnit": "oz",
+          "item": "pork sausages, cooked and halved lengthways",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "rashers back bacon, cooked and halved",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "black pudding",
+          "prepNote": "seared and crumbled large",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 220,
+          "metricUnit": "g",
+          "usQty": 7.8,
+          "usUnit": "oz",
+          "item": "large eggs, soft-scrambled with 10 g butter",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "chestnut mushrooms",
+          "prepNote": "browned",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 120,
+          "metricUnit": "g",
+          "usQty": 4.2,
+          "usUnit": "oz",
+          "item": "tomato, deseeded and diced",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 20,
+          "metricUnit": "ml",
+          "usQty": 4,
+          "usUnit": "tsp",
+          "item": "(20 g) brown breakfast sauce",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 20,
+          "metricUnit": "g",
+          "usQty": 0.71,
+          "usUnit": "oz",
+          "item": "mature Cheddar",
+          "prepNote": "grated (optional)",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The wraps",
+      "items": [
+        {
+          "metricQty": 60,
+          "metricUnit": "g",
+          "usQty": 2.1,
+          "usUnit": "oz",
+          "item": "large flour tortillas",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "butter",
+          "prepNote": "for the final griddle",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Cook the meats in one pan, 12 minutes",
+      "instruction": "Sausages whole first (10 minutes, turned), then the bacon for 4, then the black pudding for 3 — each in the accumulated fat. Rest, then halve the sausages lengthways and crumble the pudding large. The sausages are done at 71 °C (160 °F) in the centre. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "timerMinutes": 10,
+      "sensoryCue": "all three meats browned and cooked; the pan's fat used through, nothing poured away wastefully. Rested 5 minutes to warm-not-hot."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Eggs and mushrooms, 4 minutes",
+      "instruction": "Scramble the eggs soft-set (glossy, not wet) in the butter; brown the mushrooms in a second pan or after a wipe of the first. Dice the tomato.",
+      "sensoryCue": "eggs soft-dry — they finish in the wrap; mushrooms browned, not grey; tomato diced flesh only."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Warm, fill, fold",
+      "instruction": "Warm each tortilla 15 seconds in a dry pan until pliable. Down each centre: a stripe of brown sauce, then the eggs, meats, mushrooms, tomato, and cheese if using — in a compact line with 5 cm clear at every edge. Fold the two sides in, then roll tightly from the bottom, seam down.",
+      "sensoryCue": "a firm cylinder with the filling central and no bulging ends; the seam underneath, holding. Loose rolls burst; tight rolls with clearance never do."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Griddle to seal, 2 minutes",
+      "instruction": "Melt the butter in the wiped pan over medium heat and toast each wrap seam-down 1 minute, then turn for 30 seconds more — just enough to fuse and freckle, not to crisp the whole surface. Halve on the diagonal.",
+      "timerMinutes": 1,
+      "sensoryCue": "the seam holds when the half is lifted, the tortilla is freckled gold at the seal and still soft elsewhere, and the cut shows the full English in cross-section — egg, sausage, bacon, pudding, mushroom, tomato — every layer in its place."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Wrap burst at the roll",
+      "rootCause": "Overfilled or cold-brittle tortilla",
+      "immediateFix": "Compact stripe, 5 cm clearance, the full 15-second warm"
+    },
+    {
+      "symptom": "Soggy middle",
+      "rootCause": "Wet tomato or hot-assembled fillings",
+      "immediateFix": "Deseeded flesh only; the 5-minute rest"
+    },
+    {
+      "symptom": "Seam opened in the pan",
+      "rootCause": "Seam up, or no final griddle",
+      "immediateFix": "Seam down first; the butter griddle is the weld"
+    },
+    {
+      "symptom": "Filling cold at the centre",
+      "rootCause": "Assembled long after cooking",
+      "immediateFix": "Assemble within 5 minutes; the griddle re-warms the outer layer"
+    }
+  ],
+  "chefTips": [
+    "the wrap is more forgiving than the burrito precisely because its filling line is smaller relative to the bread — a 25 cm tortilla needs only a 6 cm stripe of filling, and the fold's overlap is generous. The discipline that transfers from the burrito is the clearance: 5 cm at every edge, f",
+    "Cook the fillings first, cool them 5 minutes. The burrito master's rule holds: hot fillings steam the tortilla limp and burst the roll. Components rested to warm-not-hot wrap clean.",
+    "The tomato is deseeded — seeds and gel are the wrap's wet enemy; the flesh dices clean and sweet.",
+    "One pan in sequence for the meats (the fat economy), a second for the eggs and mushrooms; the wraps warm while the eggs finish."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "butcherSpecKey": "cumberland-lincolnshire-sausages",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/full-english-breakfast-wrap/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/full-english-breakfast-wrap/hero-16x9.webp",
+    "card4x3": "/images/recipes/full-english-breakfast-wrap/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/full-english-breakfast-wrap/card-4x3.webp",
+    "square1x1": "/images/recipes/full-english-breakfast-wrap/square-1x1.webp",
+    "ogCard": "/images/og/full-english-breakfast-wrap.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Full English Breakfast Wrap cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/full-english-breakfast-wrap/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

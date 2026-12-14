@@ -1,0 +1,357 @@
+{
+  "id": "083",
+  "slug": "vegetarian-full-english-breakfast",
+  "status": "published",
+  "titleEn": "Vegetarian Full English Breakfast",
+  "titleRegional": "Vegetarian Fry-Up",
+  "pronunciationEn": "[vegetarian full english breakfast (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Rooted in Modern British Caff home and caff breakfast cookery (Modern British Caffs), uniting metric precision with traditional cast-iron thermal discipline.",
+  "spoSummary": "Vegetarian Full English Breakfast (Modern British Caff, Modern British Caffs) cooks in 45 minutes (15 min prep, 30 min cook) using dual UK metric and US imperial precision with UK FSA thermal checks.",
+  "headnote": "The vegetarian full English is the easiest of all the variants to make superbly, because eggs, mushrooms, tomatoes, beans, hash browns, and fried bread — already the majority of the classic plate — are all present and unaltered. The only question is what stands in the bacon-and-sausage slots, and the answer here is the one the great cafés converged on: haloumi seared until golden, eggs fried in the same pan's butter, and mushrooms given the meat treatment — roasted hard until their edges caramelise into something a carnivore respects. This plate's quiet advantage is that its fat economy runs on butter, olive oil, and mushroom essence instead of bacon fat — lighter, and it lets each component taste distinctly of itself.",
+  "course": "complete-regional-plates-and-brews",
+  "legacyCategory": "full-plates",
+  "region": "vegetarian-vegan-and-modern-caff",
+  "countyOrigin": "Modern British Caffs",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Vegetarian",
+    "Naturally Gluten-Free"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Milk",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 15,
+    "cookMinutes": 30,
+    "passiveMinutes": 0,
+    "totalMinutes": 45
+  },
+  "temperatures": [
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 2,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The centrepieces",
+      "items": [
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "haloumi",
+          "prepNote": "cut into 8 thick slices (about 1 cm)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 220,
+          "metricUnit": "g",
+          "usQty": 7.8,
+          "usUnit": "oz",
+          "item": "large eggs",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "field or chestnut mushrooms",
+          "prepNote": "halved or thickly sliced",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The components",
+      "items": [
+        {
+          "metricQty": 280,
+          "metricUnit": "g",
+          "usQty": 9.9,
+          "usUnit": "oz",
+          "item": "vegetarian sausages, pricked once",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 250,
+          "metricUnit": "g",
+          "usQty": 8.8,
+          "usUnit": "oz",
+          "item": "medium vine tomatoes, halved through the equator",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "baked beans",
+          "prepNote": "or the homemade British-style baked beans",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 180,
+          "metricUnit": "g",
+          "usQty": 6.3,
+          "usUnit": "oz",
+          "item": "frozen or par-frozen homemade hash browns",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 200,
+          "metricUnit": "g",
+          "usQty": 7.1,
+          "usUnit": "oz",
+          "item": "slices thick white bread",
+          "prepNote": "4 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "Fat and seasoning",
+      "items": [
+        {
+          "metricQty": 45,
+          "metricUnit": "g",
+          "usQty": 1.6,
+          "usUnit": "oz",
+          "item": "unsalted butter",
+          "prepNote": "divided",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 15,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tbsp",
+          "item": "olive oil",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 3,
+          "metricUnit": "g",
+          "usQty": 0.11,
+          "usUnit": "oz",
+          "item": "fine sea salt",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "(2 g) brown sugar",
+          "prepNote": "for the tomatoes",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "g",
+          "usQty": 0.18,
+          "usUnit": "oz",
+          "item": "fresh thyme leaves",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "ml",
+          "usQty": 0.7,
+          "usUnit": "tbsp",
+          "item": "mushroom ketchup (optional but transformative)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "portion",
+          "usQty": 1,
+          "usUnit": "portion",
+          "item": "Brown breakfast sauce, to serve",
+          "prepNote": "to serve / to taste",
+          "pantryKey": "",
+          "scalable": false
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "The tray — 22 minutes at 200 °C",
+      "instruction": "On one tray: mushrooms in 10 ml of the oil, cut-faces down, seasoned; tomato halves cut-face up with sugar, salt, and a drop of oil each; hash browns alongside. Roast 11 minutes, turn the hash browns, and continue 8–11 minutes more until everything is deeply browned.",
+      "timerMinutes": 11,
+      "sensoryCue": "the mushrooms' cut faces are caramelised dark chestnut and their texture has gone dense and juicy; the tomatoes have slumped jammy with blistered faces; the hash browns are deep gold and lacy-edged on both faces."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "The sausages — 10 minutes in the pan",
+      "instruction": "Film the pan with the remaining oil over medium heat and cook the vegetarian sausages 10 minutes, turning every 2–3 minutes, until browned all over. Lift to a warm plate.",
+      "timerMinutes": 10,
+      "sensoryCue": "evenly browned, taut-skinned, heated through, no split crumble — vegetarian sausages want medium heat and patience."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "The haloumi — 4 minutes, same pan",
+      "instruction": "Melt 15 g of the butter in the sausage pan over medium heat and lay in the dried haloumi slices. Sear 2 minutes a side until deeply golden — haloumi colour is its flavour; pale haloumi is a wasted opportunity.",
+      "timerMinutes": 2,
+      "sensoryCue": "each slice carries a dark-gold, slightly blistered crust on both faces and gives a squeaky, resistant bite. The pan holds nutty-brown butter."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "The eggs — 3 minutes, the butter's last act",
+      "instruction": "With the haloumi off to join the sausages, add the remaining 15 g butter to the pan and fry the 4 eggs to the butter-basted master's spec — basting the whites until set, yolks liquid, edges lacy.",
+      "sensoryCue": "whites set, yolks running, fringed gold — cooked in the butter that seared the haloumi, which is this plate's version of the fat economy."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "The beans, meanwhile — 5 minutes",
+      "instruction": "Warm the beans in the small pan with the mushroom ketchup (if using) and a grind of pepper, simmering 5 minutes to thicken and darken.",
+      "timerMinutes": 5,
+      "sensoryCue": "the beans have gone from bright sweet tomato to deep, savoury, faintly smoky — the umami note the plate needs where bacon would have provided it."
+    },
+    {
+      "stepNumber": 6,
+      "phaseTitle": "The fried bread, then landing",
+      "instruction": "Fry the bread for 1 minute a side in a final knob of butter (10 g) until golden, then plate everything: egg at the crown, haloumi and sausages flanking, hash brown and mushrooms at the sides, tomato and beans filling, fried bread beneath the egg's corner.",
+      "timerMinutes": 1,
+      "sensoryCue": "the complete plate — every classic slot filled, hot simultaneously, the haloumi still squeaking, the yolk breaking on command."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Haloumi pale and rubbery",
+      "rootCause": "Pan too cool or slices wet",
+      "immediateFix": "Dry well, hot butter, patience to dark gold"
+    },
+    {
+      "symptom": "Mushrooms grey and watery on the tray",
+      "rootCause": "Cut-faces up, or pan-crowded tray",
+      "immediateFix": "Faces down on the hot tray; space matters"
+    },
+    {
+      "symptom": "Vegetarian sausages split",
+      "rootCause": "High heat, frequent poking",
+      "immediateFix": "Medium, turn with tongs gently"
+    },
+    {
+      "symptom": "Beans taste flat, \"missing something\"",
+      "rootCause": "No umami thread",
+      "immediateFix": "The mushroom ketchup — 10 ml, then taste again"
+    }
+  ],
+  "chefTips": [
+    "haloumi rewards boldness more than any other breakfast component: a patient 2 minutes a side in hot butter takes it from white rubber to golden, savoury, faintly sweet — the closest texture to a rasher in the vegetarian canon. Pull it only when the underside is genuinely dark gold; the sec",
+    "mushroom ketchup in the beans is this recipe's highest-value move: one tablespoon rebuilds the savoury depth that the pork's absence leaves. It's also excellent dabbed on the plate beside the eggs as a brown-sauce companion.",
+    "Three heat sources, three tasks. Oven at 200 °C for tomatoes, mushrooms, and hash browns (one tray); a frying pan for sausages, then haloumi, then eggs; a small pan for the beans. The sequence is calmer than the classic — no fat economy to police — so the timing map runs in comfo",
+    "Dry the haloumi slices on kitchen paper before searing — surface moisture steams instead of golden. A light dusting of flour (5 g) on the slices is the café trick for an extra-crisp crust; optional."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": false,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Egg Standard: British Lion Mark eggs are FSA-approved safe runny for all diners; non-Lion or unpasteurised US eggs should be cooked until whites and yolks are solid for vulnerable groups.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Savoury seared plant protein, mushrooms, or legumes anchoring the hot breakfast plate.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "In North American kitchens, swap Maris Piper potatoes with floury Russet baking potatoes, UK double cream with heavy whipping cream, and UK grill with overhead oven broiler.",
+    "structuralBreakers": "Never overcrowd cast iron (steams ingredients grey instead of browning) or skip pre-warming breakfast stoneware plates."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/vegetarian-full-english-breakfast/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/vegetarian-full-english-breakfast/hero-16x9.webp",
+    "card4x3": "/images/recipes/vegetarian-full-english-breakfast/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/vegetarian-full-english-breakfast/card-4x3.webp",
+    "square1x1": "/images/recipes/vegetarian-full-english-breakfast/square-1x1.webp",
+    "ogCard": "/images/og/vegetarian-full-english-breakfast.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Vegetarian Full English Breakfast cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/vegetarian-full-english-breakfast/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}

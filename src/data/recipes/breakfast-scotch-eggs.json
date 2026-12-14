@@ -1,0 +1,319 @@
+{
+  "id": "011",
+  "slug": "breakfast-scotch-eggs",
+  "status": "published",
+  "titleEn": "Breakfast Scotch Eggs",
+  "titleRegional": "Breakfast Scotch Eggs",
+  "pronunciationEn": "[breakfast scotch eggs (en-GB)]",
+  "speechLang": "en-GB",
+  "etymologyNote": "Recorded in 18th-century London coaching inns and Fortnum & Mason travel hampers—soft-boiled eggs encased in seasoned sausage meat (England (Traditional Caff & Farmhouse)).",
+  "spoSummary": "The Scotch egg is the full English compressed into a sphere you can hold in one hand: soft egg in the middle, seasoned sausage meat around it, crisp fried shell outside.  Allegedly born at Fortnum & Mason as a carriage snack in 1738 and refined in every pub and picnic basket since, it is the finest thing you can do with two breakfast staples and a pan of hot oil.",
+  "headnote": "The Scotch egg is the full English compressed into a sphere you can hold in one hand: soft egg in the middle, seasoned sausage meat around it, crisp fried shell outside. Allegedly born at Fortnum & Mason as a carriage snack in 1738 and refined in every pub and picnic basket since, it is the finest thing you can do with two breakfast staples and a pan of hot oil. The breakfast version runs softer and warmer than the picnic version — the yolk should be jammy and just-flowing, not hard-boiled grey, and the egg should be eaten hot with the sausage crust still crackling. That means two precise timings: a six-and-a-half-minute egg to start, and a fry that cooks the sausage without overcooking the yolk a second time. Both are learnable in one batch.",
+  "course": "sausages-bacon-and-puddings",
+  "legacyCategory": "modern-fry-ups",
+  "region": "full-english",
+  "countyOrigin": "England (Traditional Caff & Farmhouse)",
+  "difficulty": "Easy",
+  "dietaryTags": [
+    "Traditional British"
+  ],
+  "allergens": [
+    "Gluten (Wheat/Barley/Oats)",
+    "Eggs",
+    "Mustard",
+    "Sulphites (check commercial labels)"
+  ],
+  "timings": {
+    "prepMinutes": 30,
+    "cookMinutes": 20,
+    "passiveMinutes": 30,
+    "totalMinutes": 80
+  },
+  "temperatures": [
+    {
+      "label": "UK FSA Pork Core (30s)",
+      "celsius": 75,
+      "fahrenheit": 167,
+      "note": "Hold thickest centre at 75 °C (167 °F) for 30s (or 70 °C / 158 °F for 2 min for fresh pork)."
+    },
+    {
+      "label": "Cast-Iron Skillet Surface",
+      "celsius": 170,
+      "fahrenheit": 338,
+      "note": "Start sausages/bacon cold; warm plates at 80 °C (175 °F)."
+    },
+    {
+      "label": "Warming Oven Plate Hold",
+      "celsius": 80,
+      "fanCelsius": 70,
+      "fahrenheit": 175,
+      "note": "Keep stoneware hot while eggs cook in the final 2 minutes."
+    }
+  ],
+  "yield": {
+    "baseServings": 6,
+    "unitLabel": "servings",
+    "portionSizeMetric": "1 hearty British portion",
+    "portionSizeUs": "1 full breakfast serving",
+    "scaleMultipliers": [
+      0.5,
+      1,
+      2,
+      3
+    ]
+  },
+  "ingredients": [
+    {
+      "group": "The eggs",
+      "items": [
+        {
+          "metricQty": 55,
+          "metricUnit": "g",
+          "usQty": 1.9,
+          "usUnit": "oz",
+          "item": "large eggs, at room temperature",
+          "prepNote": "6 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The sausage layer",
+      "items": [
+        {
+          "metricQty": 450,
+          "metricUnit": "g",
+          "usQty": 15.9,
+          "usUnit": "oz",
+          "item": "good-quality sausagemeat",
+          "prepNote": "or 500 g sausages, skins slit and meat squeezed out, a coarse Cumberland or Lincolnshire is ideal",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 30,
+          "metricUnit": "g",
+          "usQty": 1.1,
+          "usUnit": "oz",
+          "item": "fresh white breadcrumbs (about 1 slice)",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "(2 g) fresh thyme leaves",
+          "prepNote": "or ½ tsp dried",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 2,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "fine sea salt (only if using skinless sausagemeat",
+          "prepNote": "ready sausages are already seasoned)",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 1,
+          "metricUnit": "g",
+          "usQty": 0.1,
+          "usUnit": "oz",
+          "item": "freshly cracked black pepper",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 10,
+          "metricUnit": "g",
+          "usQty": 0.35,
+          "usUnit": "oz",
+          "item": "chopped flat-leaf parsley",
+          "prepNote": "",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 5,
+          "metricUnit": "ml",
+          "usQty": 1,
+          "usUnit": "tsp",
+          "item": "(5 g) English mustard",
+          "prepNote": "optional",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "The coating",
+      "items": [
+        {
+          "metricQty": 100,
+          "metricUnit": "g",
+          "usQty": 3.5,
+          "usUnit": "oz",
+          "item": "plain flour",
+          "prepNote": "seasoned with salt and pepper",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 110,
+          "metricUnit": "g",
+          "usQty": 3.9,
+          "usUnit": "oz",
+          "item": "eggs, beaten with a pinch of salt",
+          "prepNote": "2 count",
+          "pantryKey": "",
+          "scalable": true
+        },
+        {
+          "metricQty": 150,
+          "metricUnit": "g",
+          "usQty": 5.3,
+          "usUnit": "oz",
+          "item": "panko breadcrumbs (or 180 g fresh white breadcrumbs",
+          "prepNote": "finer-crusted but softer)",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    },
+    {
+      "group": "To fry",
+      "items": [
+        {
+          "metricQty": 400,
+          "metricUnit": "ml",
+          "usQty": 1.69,
+          "usUnit": "cup",
+          "item": "litre neutral oil, for deep frying",
+          "prepNote": "1 count",
+          "pantryKey": "",
+          "scalable": true
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "phaseTitle": "Season and divide the sausagemeat",
+      "instruction": "In a bowl, mix the sausagemeat (squeezed from skins if using sausages) with the breadcrumbs, thyme, parsley, mustard if using, and the salt and pepper — the last two only if the meat is unseasoned. Mix briefly with your hands until just cohesive, then divide into 6 equal balls (about 80 g each). Keep cold. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "sensoryCue": "each ball feels tacky, pliable, and holds its shape; a ball flattened in the palm spreads without cracking at the edges."
+    },
+    {
+      "stepNumber": 2,
+      "phaseTitle": "Encase the eggs",
+      "instruction": "With wet hands, flatten one ball into a rough 12 cm disc between your palms. Cup a peeled egg in one hand, lay the disc over it, and gently press the meat around and around with your fingers, patching and smoothing until the egg is evenly enclosed with no thin spots (thin spots split in the fryer and leak). Roll gently between flat palms to smooth into a sphere. Repeat with the remaining eggs.",
+      "sensoryCue": "each sphere shows an even, roughly 1 cm layer of sausage all around — hold one up to the light and no shadow of the egg's outline should show through a thin patch. The surface is smooth and sealed, no cracks."
+    },
+    {
+      "stepNumber": 3,
+      "phaseTitle": "Bread the spheres",
+      "instruction": "Roll each in the seasoned flour (shake off excess), then the beaten egg (let it drip for 2 seconds), then the panko, pressing the crumbs on firmly all around with cupped palms. Set on the tray and chill the breaded eggs 15 minutes — the crust sets and adheres.",
+      "timerMinutes": 15,
+      "sensoryCue": "the crumb coating is continuous and pressed tight, with no bald patches or loose crumbs on the tray. After the chill, the spheres feel dry and firm to a light touch."
+    },
+    {
+      "stepNumber": 4,
+      "phaseTitle": "Fry at 170 °C",
+      "instruction": "Heat the oil in a deep pan to 170 °C on a thermometer — or test with a crumb of bread: it should sizzle vigorously and turn golden in 45–60 seconds. Lower the eggs in two or three at a time on a slotted spoon and fry 5–6 minutes, turning gently, until the crust is deep golden-brown all over and the sausage is cooked through. Lift out and drain on a wire rack (not kitchen paper, which steams the crust soft) for 4 minutes.",
+      "timerMinutes": 6,
+      "sensoryCue": "the crust is evenly deep gold and audibly crisp, the sphere feels firm-but-springy to a gentle press, and a probe into the sausage layer (avoiding the yolk) reads 72 °C or above. Rested 4 minutes, the first cut reveals: crust, savoury sausage, and a yolk that flows thick and jammy — not a hard ball, not a gush."
+    },
+    {
+      "stepNumber": 5,
+      "phaseTitle": "Serve hot or at room temperature — never fridge-warm",
+      "instruction": "Half each egg with a sharp knife for the café presentation, or serve whole with brown breakfast sauce for the picnic standard.",
+      "sensoryCue": "the cut half shows its architecture cleanly: a crisp shell about 3 mm thick, an even sausage stratum, white, then a yolk dome that holds its shape and oozes only at the cut."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "symptom": "Sausage layer split in the fryer",
+      "rootCause": "Thin patch, or egg not chilled",
+      "immediateFix": "Even 1 cm all around; chill at every stage"
+    },
+    {
+      "symptom": "Yolk fully hard after frying",
+      "rootCause": "Initial boil too long, or oil too cool (long fry)",
+      "immediateFix": "6½-minute boil; 170 °C so the fry stays at 5–6 minutes"
+    },
+    {
+      "symptom": "Crust detached in the pan",
+      "rootCause": "Loose breading, no chill after crumbing",
+      "immediateFix": "Press crumbs on firmly; the 15-minute set"
+    },
+    {
+      "symptom": "Oil foamed violently on the first egg",
+      "rootCause": "Wet hands transferred water to the crust",
+      "immediateFix": "Flick hands dry before the coating line"
+    }
+  ],
+  "chefTips": [
+    "wet hands are the assembler's whole toolkit. Dry hands drag the meat and tear it; palms flicked with water let the sausagemeat glide and self-smooth. If a sphere ends thin on one side, steal a pinch of meat from the next ball — the divisions are guides, not contracts.",
+    "the shallow-fry alternative (400 ml of oil, turning every minute for 8–9 minutes) works well for the pan-shy, but the deep fry is faster and browns more evenly. Either way, the oil temperature is the safety margin: at 170 °C, the crust and the sausage cook in the same 5 minutes the yolk ne",
+    "The 6½-minute rule and the ice bath. Boil the eggs for exactly 6½ minutes from a rolling start, then plunge into iced water for 5 minutes. This lands the yolk jammy-set and the white just firm — the texture that survives being re-warmed by the fry. Fresh eggs peel worst; a pinch ",
+    "Peel under cold running water, gently, starting from the fat end where the air pocket lives. Any nicked whites will be covered by the sausage layer, so perfection is not required — but tears in the yolk membrane mean a leak, so handle with cupped palms, never fingertips."
+  ],
+  "fsaSafety": {
+    "requiresPorkCoreTemp": true,
+    "requiresEggGuidance": true,
+    "requiresReheatRule": false,
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
+  },
+  "plateSystem": {
+    "anchorRole": "Cold-pan seared British breakfast protein or complete fry-up centrepiece cooked to UK FSA thermal targets.",
+    "starchSlug": "traditional-fried-bread",
+    "starchNote": "Crisp pan-dripping fried bread, hash browns, tattie scones, or thick buttered farmhouse toast sweeps up yolk and sauce.",
+    "acidVegSlug": "grilled-breakfast-tomatoes",
+    "acidVegNote": "Cut-side-down caramelised plum tomatoes (USDA FDC 170457) and undisturbed mushrooms cut rich breakfast fat cleanly.",
+    "brewSauceSlug": "homemade-brown-breakfast-sauce",
+    "brewSauceNote": "Tangy tamarind-date brown sauce and a hot mug of brisk Builder’s tea reset the palate between savoury forkfuls.",
+    "combinedPrepOrder": [
+      "Pre-warm stoneware plates in an 80 °C (175 °F) oven and stage wiped mushrooms, halved tomatoes, and bread.",
+      "Start longest-clock sausages/proteins first in cold iron, checking UK FSA 75 °C (167 °F) for 30s before holding warm.",
+      "Sear mushrooms undisturbed, blister tomatoes cut-side down, warm beans gently, and crisp bread in clear pan fat.",
+      "Cook eggs last (90–120 seconds), brew fresh Builder’s tea (3–4 min), and plate immediately onto hot stoneware."
+    ]
+  },
+  "butcherSpecKey": "cumberland-lincolnshire-sausages",
+  "pairedRecipeSlugs": [
+    "classic-full-english-breakfast",
+    "builders-tea",
+    "homemade-brown-breakfast-sauce"
+  ],
+  "substitutionLimits": {
+    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
+    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+  },
+  "media": {
+    "hero16x9": "/images/recipes/breakfast-scotch-eggs/hero-16x9.avif",
+    "hero16x9Webp": "/images/recipes/breakfast-scotch-eggs/hero-16x9.webp",
+    "card4x3": "/images/recipes/breakfast-scotch-eggs/card-4x3.avif",
+    "card4x3Webp": "/images/recipes/breakfast-scotch-eggs/card-4x3.webp",
+    "square1x1": "/images/recipes/breakfast-scotch-eggs/square-1x1.webp",
+    "ogCard": "/images/og/breakfast-scotch-eggs.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Photorealistic editorial photograph of Breakfast Scotch Eggs cooked in a home kitchen setting.",
+    "license": "Proprietary Editorial Photography (Fryup.UK)",
+    "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+    "sourceUrl": "/recipes/breakfast-scotch-eggs/",
+    "attributionRequired": false,
+    "attributionText": ""
+  },
+  "datePublished": "2026-07-27",
+  "dateModified": "2026-12-14"
+}
