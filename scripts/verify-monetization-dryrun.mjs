@@ -27,55 +27,48 @@ const MIME = {
   '.svg': 'image/svg+xml',
 };
 
+function buildDistRouteMap(rootDir) {
+  const map = new Map();
+  const walk = (dir) => {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) walk(full);
+      else {
+        const rel = '/' + path.relative(rootDir, full).replace(/\\/g, '/');
+        map.set(rel, full);
+        if (entry.name === 'index.html') {
+          const dirRoute = rel.slice(0, -'index.html'.length);
+          map.set(dirRoute, full);
+          if (dirRoute.length > 1 && dirRoute.endsWith('/')) map.set(dirRoute.slice(0, -1), full);
+        }
+      }
+    }
+  };
+  walk(rootDir);
+  return map;
+}
+
 function startStaticServer() {
-  const distRoot = fs.realpathSync(DIST);
-  const distPrefix = distRoot.endsWith(path.sep) ? distRoot : distRoot + path.sep;
+  const routeMap = buildDistRouteMap(DIST);
   return new Promise((resolve) => {
     const server = http.createServer((req, res) => {
-      const rawUrl = (req.url || '/').split('?')[0];
-      let urlPath;
+      let urlPath = '/';
       try {
-        urlPath = decodeURIComponent(rawUrl);
+        urlPath = decodeURIComponent((req.url || '/').split('?')[0]);
       } catch {
         res.writeHead(400);
         res.end('Bad Request');
         return;
       }
-      const safeRel = path.posix.normalize('/' + urlPath).replace(/^\/+/, '');
-      const candidate = path.resolve(distRoot, safeRel);
-      if (candidate !== distRoot && !candidate.startsWith(distPrefix)) {
-        res.writeHead(403);
-        res.end('Forbidden');
-        return;
-      }
-      if (!fs.existsSync(candidate)) {
+      const allowedFile = routeMap.get(urlPath);
+      if (!allowedFile) {
         res.writeHead(404);
         res.end('Not Found');
         return;
       }
-      let realPath = fs.realpathSync(candidate);
-      if (realPath !== distRoot && !realPath.startsWith(distPrefix)) {
-        res.writeHead(403);
-        res.end('Forbidden');
-        return;
-      }
-      if (fs.statSync(realPath).isDirectory()) {
-        const idxPath = path.join(realPath, 'index.html');
-        if (!fs.existsSync(idxPath)) {
-          res.writeHead(404);
-          res.end('Not Found');
-          return;
-        }
-        realPath = fs.realpathSync(idxPath);
-        if (!realPath.startsWith(distPrefix)) {
-          res.writeHead(403);
-          res.end('Forbidden');
-          return;
-        }
-      }
-      const ext = path.extname(realPath).toLowerCase();
+      const ext = path.extname(allowedFile).toLowerCase();
       res.writeHead(200, { 'Content-Type': MIME[ext] || 'application/octet-stream' });
-      fs.createReadStream(realPath).pipe(res);
+      fs.createReadStream(allowedFile).pipe(res);
     });
     server.listen(0, '127.0.0.1', () => {
       const { port } = server.address();
