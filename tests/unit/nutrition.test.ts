@@ -113,4 +113,47 @@ describe('ingredient nutrition reference data', () => {
       expect(nutritionForPlateComponent(firstId)).toBeUndefined();
     }
   });
+
+  it('binds Grilled Tomato Halves to verified USDA SR Legacy FDC 170457 (18 kcal) with zero 170368 leakage', () => {
+    const rawNutritionJson = readFileSync(
+      new URL('../../src/data/ingredient-nutrition.json', import.meta.url),
+      'utf8',
+    );
+    const rawDictionaryJson = readFileSync(
+      new URL('../../src/data/ingredient-dictionary.json', import.meta.url),
+      'utf8',
+    );
+    expect(rawNutritionJson).not.toContain('170368');
+    expect(rawDictionaryJson).not.toContain('170368');
+
+    const tomatoPlate = nutritionForPlateComponent('tomato');
+    expect(tomatoPlate).toBeDefined();
+    expect(tomatoPlate?.name).toBe('Grilled Tomato Halves');
+    expect(tomatoPlate?.entry.fdcId).toBe(170457);
+    expect(tomatoPlate?.entry.dataType).toBe('SR Legacy');
+    expect(tomatoPlate?.entry.fdcName).toBe(
+      'Tomatoes, red, ripe, raw, year round average',
+    );
+    expect(tomatoPlate?.entry.per100g).toMatchObject({
+      kcal: 18,
+      protein_g: 0.88,
+      fat_g: 0.2,
+      carbs_g: 3.89,
+    });
+    expect(formatPer100gLine(tomatoPlate!.entry)).toBe(
+      '18 kcal, 0.88 g protein, 0.2 g fat, 3.89 g carbs (per 100 g)',
+    );
+  });
+
+  it('preserves verified Baked Beans FDC 2707390 and leaves mis-matched restaurant/avocado entries unresolved', () => {
+    const beans = nutritionForPlateComponent('beans');
+    expect(beans?.entry.fdcId).toBe(2707390);
+    expect(beans?.entry.per100g?.kcal).toBe(105);
+
+    // Sea Salt & Black Pepper (previously mis-matched to FDC 2508470 Avocado Mash)
+    // and Homemade Hash Browns (previously DENNY'S restaurant item FDC 169025)
+    // must remain unresolved rather than showing mis-matched nutrition figures.
+    expect(nutritionForIngredient('Sea Salt & Black Pepper')).toBeUndefined();
+    expect(nutritionForPlateComponent('hashbrown')).toBeUndefined();
+  });
 });

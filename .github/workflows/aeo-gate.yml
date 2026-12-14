@@ -1,0 +1,64 @@
+name: AEO Gate
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: aeo-gate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  aeo-gate:
+    name: AEO Mirrors & CITABLE Lint
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Node dependencies
+        run: npm ci
+
+      - name: Install Python AEO dependencies
+        run: python3 -m pip install --no-cache-dir beautifulsoup4
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Validate content
+        run: npm run validate:content
+
+      - name: Unit and food-safety tests
+        run: npm run test
+
+      - name: Build site
+        run: npm run build
+
+      - name: Compile AX Markdown mirrors & llms.txt
+        run: python3 scripts/compile_md_mirrors.py --config aeo.config.json --dist-dir dist
+
+      - name: Run Master AEO build linter
+        run: python3 scripts/aeo_build_linter.py --config aeo.config.json --dist-dir dist --mode master
+
+      - name: Upload AEO KV bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: aeo-kv-upload
+          path: |
+            dist/_aeo_kv/kv_upload.json
+            dist/llms.txt
+          if-no-files-found: error

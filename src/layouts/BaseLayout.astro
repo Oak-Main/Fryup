@@ -10,6 +10,7 @@ interface Props {
   image?: string;
   type?: 'website' | 'article';
   canonicalUrl?: string;
+  extraSchemas?: Array<Record<string, unknown>>;
 }
 
 const {
@@ -17,20 +18,40 @@ const {
   description,
   image = '/images/recipes/classic-full-english-breakfast.jpg',
   type = 'website',
-  canonicalUrl = Astro.url.href
+  canonicalUrl = Astro.url.href,
+  extraSchemas = []
 } = Astro.props;
 
 const siteSchema = {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Fryup.UK",
-  "url": "https://fryup.uk",
-  "description": "The proper fry-up, made at home. Premium British English-breakfast cookbook, recipe library, and timing planner.",
-  "potentialAction": {
-    "@type": "SearchAction",
-    "target": "https://fryup.uk/search/?q={search_term_string}",
-    "query-input": "required name=search_term_string"
-  }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://fryup.uk/#organization",
+      "name": "Oak and Main Developers LLC",
+      "alternateName": "Fryup.UK",
+      "url": "https://fryup.uk",
+      "logo": {
+        "@type": "ImageObject",
+        "url": new URL('/favicon.svg', Astro.site).href
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fryup.uk/#website",
+      "name": "Fryup.UK",
+      "url": "https://fryup.uk",
+      "publisher": {
+        "@id": "https://fryup.uk/#organization"
+      },
+      "description": "The proper fry-up, made at home. Premium British English-breakfast cookbook, recipe library, and timing planner.",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://fryup.uk/search/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ]
 };
 ---
 
@@ -62,7 +83,10 @@ const siteSchema = {
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
   <!-- Structured Data -->
-  <script type="application/ld+json" set:html={JSON.stringify(siteSchema)}></script>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(siteSchema)}></script>
+  {extraSchemas.map((schema) => (
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+  ))}
 </head>
 <body class="min-h-screen flex flex-col bg-stone-50 text-stone-900 font-sans antialiased">
   <!-- Skip Link for Accessibility -->

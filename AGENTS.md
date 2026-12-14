@@ -48,3 +48,12 @@ Every agent phase completion requires a handoff file under `docs/handoffs/agent-
 ## Acceptance Status: PASS | CONDITIONAL | FAIL
 ## Receiver Instructions
 ```
+
+
+---
+
+## Master AEO Contract Addendum
+
+This repository also adheres to the Oak & Main Master AEO Contract stored at `.agent/rules/aeo-contract.md`. **All existing Fryup.UK invariants in this `AGENTS.md` take strict precedence**—including authentic British English (`en-GB`), metric-first UK measurements, UK Food Standards Agency (FSA) food safety guidance (`70°C for 2 minutes` or `75°C` instantaneous core temperature for pork sausages), zero fabricated ratings/reviews/testimonials, feature-flagged monetisation (`ENABLE_ADS=false`), zero-telemetry privacy posture, strict Astro Zod schema validation, and the portfolio visual layout freeze.
+
+Additive AEO deliverables governed by `.agent/rules/aeo-contract.md` include semantic `<main><article id="...">` CITABLE landmarks, verified USDA FoodData Central raw-ingredient nutrition bindings (blank rather than estimated when unverified), non-autonomous WebMCP `<form>` annotations (`toolname`, `tooldescription`, `toolparamdescription`; never `toolautosubmit`), synchronized JSON-LD, and compiled Markdown mirrors (`dist/_aeo_kv/kv_upload.json` and `dist/llms.txt`).

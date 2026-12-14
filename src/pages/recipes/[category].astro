@@ -1,42 +1,69 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/layout/Breadcrumbs.astro';
+import FryupKeyFactsAside from '../../components/aeo/FryupKeyFactsAside.astro';
 import { getCollection } from 'astro:content';
 
 export async function getStaticPaths() {
   const recipes = await getCollection('recipes');
   // Get all unique categories
   const categories = Array.from(new Set(recipes.map(r => r.data.recipeCategory)));
-  
+
   return categories.map(category => {
     // Generate slug from category name
     const slug = category.toLowerCase().replace(/ /g, '-');
     return {
       params: { category: slug },
-      props: { 
+      props: {
         categoryName: category,
+        categorySlug: slug,
         recipes: recipes.filter(r => r.data.recipeCategory === category)
       }
     };
   });
 }
 
-const { categoryName, recipes } = Astro.props;
+const { categoryName, categorySlug, recipes } = Astro.props;
+const articleId = `recipes-${categorySlug.replace(/[^a-z0-9-]+/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '')}`;
+const minTotal = Math.min(...recipes.map((r) => r.data.totalTimeMinutes));
+const maxTotal = Math.max(...recipes.map((r) => r.data.totalTimeMinutes));
+
+const categorySchemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": `${categoryName} Recipes — Fryup.UK`,
+    "url": `https://fryup.uk/recipes/${categorySlug}/`,
+    "inLanguage": "en-GB",
+    "publisher": {
+      "@id": "https://fryup.uk/#organization"
+    },
+    "description": `Browse all ${recipes.length} ${categoryName} recipes on Fryup.UK with metric UK measurements and UK FSA food safety guidance.`
+  }
+];
 ---
 
-<BaseLayout title={`${categoryName} Recipes — Fryup.UK`} description={`Browse all ${recipes.length} recipes in the ${categoryName} category for your perfect English breakfast.`}>
+<BaseLayout
+  title={`${categoryName} Recipes — Fryup.UK`}
+  description={`Browse all ${recipes.length} recipes in the ${categoryName} category for your perfect English breakfast.`}
+  extraSchemas={categorySchemas}
+>
   <Breadcrumbs items={[
     { label: 'Recipes', url: '/recipes/' },
     { label: categoryName }
   ]} />
 
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+  <article id={articleId} class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
     <header class="space-y-4 border-b border-stone-200 pb-6">
-      <span class="text-xs uppercase font-bold text-amber-700 tracking-wider">CATEGORY ARCHIVE</span>
+      <div class="flex flex-wrap items-center gap-3">
+        <span class="text-xs uppercase font-bold text-amber-700 tracking-wider">CATEGORY ARCHIVE</span>
+        <span class="text-xs font-mono text-stone-500">Last updated: 2026-12-14 · {recipes.length} recipes ({minTotal}–{maxTotal} mins)</span>
+      </div>
       <h1 class="text-4xl font-serif font-bold text-stone-950">{categoryName} Recipes</h1>
-      <p class="text-stone-600 max-w-3xl text-base">
-        Explore {recipes.length} complete recipes in this category with metric UK measurements, FSA food safety temperatures, and detailed step-by-step instructions.
+      <p class="aeo-bluf text-stone-700 max-w-4xl text-base leading-relaxed">
+        Fryup.UK (fryup.uk) collects {recipes.length} complete {categoryName} recipes spanning {minTotal} to {maxTotal} total minutes with metric UK measurements, clear pan-heat checkpoints, and UK Food Standards Agency cooking safety rules. Home cooks can pair any dish below with our 18-minute T-minus synchronized plate builder so every component reaches the table hot together.
       </p>
+      <FryupKeyFactsAside compact />
     </header>
 
     <!-- Recipe Grid -->
@@ -57,5 +84,12 @@ const { categoryName, recipes } = Astro.props;
         </a>
       ))}
     </div>
-  </div>
+
+    <section id="category-cooking-and-safety-reference" class="bg-stone-100 p-6 rounded-xl border border-stone-200 space-y-3">
+      <h2 class="text-2xl font-serif font-bold text-stone-900">Metric Prep, Holding &amp; UK FSA Safety Standards</h2>
+      <p class="text-sm text-stone-700 leading-relaxed">
+        Every {categoryName} recipe on Fryup.UK specifies metric UK quantities in grams, millilitres, and degrees Celsius so results stay repeatable across cast-iron skillets, grills, and air fryers. Hold finished breakfast items on a warmed tray at 100°C while finishing eggs, verify pork sausages reach 70°C for 2 minutes or 75°C instantaneously with juices running clear, and consult manufacturer allergen labels for branded supermarket packs.
+      </p>
+    </section>
+  </article>
 </BaseLayout>

@@ -2,12 +2,50 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/layout/Breadcrumbs.astro';
 import FryUpTimer from '../components/tools/FryUpTimer';
+import FryupKeyFactsAside from '../components/aeo/FryupKeyFactsAside.astro';
+import SynchronizedCookScheduleSection from '../components/aeo/SynchronizedCookScheduleSection.astro';
+
+const timerSchemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Synchronized Fry-Up Multi-Timer — Fryup.UK",
+    "url": "https://fryup.uk/fry-up-timer/",
+    "applicationCategory": "LifestyleApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "en-GB",
+    "publisher": {
+      "@id": "https://fryup.uk/#organization"
+    },
+    "description": "Coordinated multi-dish British breakfast timer tracking Cumberland sausages (18 min), hash browns (12 min), black pudding (6 min), back bacon (5–6 min), and fried eggs (3 min)."
+  }
+];
 ---
 
-<BaseLayout title="Synchronized Fry-Up Multi-Timer — Fryup.UK" description="Coordinated multi-dish breakfast timer so your bacon, sausages, eggs, black pudding, and hash browns finish hot at the exact same moment.">
+<BaseLayout
+  title="Synchronized Fry-Up Multi-Timer — Fryup.UK"
+  description="Coordinated multi-dish breakfast timer so your bacon, sausages, eggs, black pudding, and hash browns finish hot at the exact same moment."
+  extraSchemas={timerSchemas}
+>
   <Breadcrumbs items={[{ label: 'Fry-Up Timer' }]} />
 
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-    <FryUpTimer client:load />
-  </div>
+  <article id="fry-up-timer" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+    <header class="space-y-4 border-b border-stone-200 pb-6">
+      <div class="flex flex-wrap items-center gap-3">
+        <span class="text-xs uppercase font-bold text-amber-700 tracking-wider">MULTI-DISH COOKING CLOCK</span>
+        <span class="text-xs font-mono text-stone-500">Last updated: 2026-12-14 · T-18 to T-0 synchronized timers</span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-serif font-bold text-stone-950">Synchronized Fry-Up Multi-Timer</h1>
+      <p class="aeo-bluf text-base text-stone-700 max-w-4xl leading-relaxed">
+        Fryup.UK (fryup.uk) provides parallel browser countdown clocks for an 18-minute Full English breakfast so cooks track Cumberland sausages, homemade hash browns, Bury black pudding, smoked back bacon, and runny-yolk fried eggs independently without losing track of pan heat or UK Food Standards Agency pork core safety temperatures.
+      </p>
+      <FryupKeyFactsAside compact />
+    </header>
+
+    <div>
+      <FryUpTimer client:load />
+    </div>
+
+    <SynchronizedCookScheduleSection />
+  </article>
 </BaseLayout>

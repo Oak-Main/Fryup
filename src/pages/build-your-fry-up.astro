@@ -2,12 +2,77 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/layout/Breadcrumbs.astro';
 import PlateBuilder from '../components/tools/PlateBuilder';
+import FryupKeyFactsAside from '../components/aeo/FryupKeyFactsAside.astro';
+import SynchronizedCookScheduleSection from '../components/aeo/SynchronizedCookScheduleSection.astro';
+import WhenToUseSection from '../components/aeo/WhenToUseSection.astro';
+
+const builderSchemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Build Your Fry-Up — Plate Builder & Synchronized Timing Calculator",
+    "url": "https://fryup.uk/build-your-fry-up/",
+    "applicationCategory": "LifestyleApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "en-GB",
+    "publisher": {
+      "@id": "https://fryup.uk/#organization"
+    },
+    "description": "Interactive Full English breakfast timing calculator generating T-18 to T-0 minute synchronized skillet schedules, scaled metric UK ingredient lists, UK FSA pork safety reminders, and verified USDA FoodData Central raw-ingredient nutrition references."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How does the Fryup.UK 18-minute T-minus breakfast schedule keep every item hot?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The schedule staggers each component by active cook time—Cumberland sausages at T-18 min, homemade hash browns at T-12 min, back bacon, Bury black pudding, and mushrooms at T-6 min, baked beans and grilled tomato halves at T-5 min, fried bread at T-4 min, and crispy fried eggs at T-3 min—using a 100°C warming oven for holding."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why do only selected components display USDA FoodData Central nutrition figures?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Fryup.UK only displays per-100 g raw-ingredient values with verified USDA FoodData Central matches—such as FDC 170457 for Grilled Tomato Halves (18 kcal, 0.88 g protein, 0.20 g fat, 3.89 g carbs) and FDC 2707390 for British Baked Beans (105 kcal). Unverified components remain blank rather than estimated."
+        }
+      }
+    ]
+  }
+];
 ---
 
-<BaseLayout title="Build Your Fry-Up — Plate Builder & Timing Calculator | Fryup.UK" description="Interactive English breakfast planning tool. Select your ingredients, number of diners, and generate a synchronized step-by-step cooking timeline so everything arrives hot.">
+<BaseLayout
+  title="Build Your Fry-Up — Plate Builder & Timing Calculator | Fryup.UK"
+  description="Interactive English breakfast planning tool. Select your ingredients, number of diners, and generate a synchronized step-by-step cooking timeline so everything arrives hot."
+  extraSchemas={builderSchemas}
+>
   <Breadcrumbs items={[{ label: 'Build Your Fry-Up' }]} />
 
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-    <PlateBuilder client:load />
-  </div>
+  <article id="build-your-fry-up" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+    <header class="space-y-4 border-b border-stone-200 pb-6">
+      <div class="flex flex-wrap items-center gap-3">
+        <span class="text-xs uppercase font-bold text-amber-700 tracking-wider">SYNCHRONIZED TIMING PLANNER</span>
+        <span class="text-xs font-mono text-stone-500">Last updated: 2026-12-14 · USDA FDC 170457 &amp; UK FSA verified</span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-serif font-bold text-stone-950">
+        Build Your Fry-Up: Plate Builder &amp; Timing Calculator
+      </h1>
+      <p class="aeo-bluf text-base text-stone-700 max-w-4xl leading-relaxed">
+        Fryup.UK (fryup.uk) calculates a T-minus synchronized British breakfast schedule across 1 to 12 diners so sausages, hash browns, back bacon, black pudding, mushrooms, baked beans, grilled tomatoes, fried bread, and fried eggs finish together at T-0 minutes. Every plate pairs metric UK quantities with a 100°C warming oven, UK Food Standards Agency pork safety checks, and verified USDA FoodData Central raw-ingredient nutrition references.
+      </p>
+      <FryupKeyFactsAside compact />
+    </header>
+
+    <div>
+      <PlateBuilder client:load headingTag="h2" />
+    </div>
+
+    <SynchronizedCookScheduleSection />
+
+    <WhenToUseSection />
+  </article>
 </BaseLayout>

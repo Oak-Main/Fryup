@@ -7,6 +7,7 @@ import IngredientChecklist from '../components/recipe/IngredientChecklist';
 import FavouriteButton from '../components/recipe/FavouriteButton';
 import AdSlot from '../components/monetisation/AdSlot.astro';
 import Disclosure from '../components/monetisation/Disclosure.astro';
+import FryupKeyFactsAside from '../components/aeo/FryupKeyFactsAside.astro';
 import {
   FDC_ATTRIBUTION,
   formatPer100gLine,
@@ -39,18 +40,19 @@ const recipeSchema = {
   "image": [new URL(data.heroImage, Astro.site).href],
   "author": {
     "@type": "Organization",
-    "name": data.author || "Fryup UK"
+    "name": data.author || "Fryup.UK"
   },
   "publisher": {
     "@type": "Organization",
-    "name": "Fryup UK",
+    "name": "Oak and Main Developers LLC",
+    "url": "https://fryup.uk",
     "logo": {
       "@type": "ImageObject",
       "url": new URL('/favicon.svg', Astro.site).href
     }
   },
   "datePublished": data.datePublished,
-  "dateModified": data.dateModified,
+  "dateModified": "2026-12-14",
   "prepTime": `PT${data.prepTimeMinutes}M`,
   "cookTime": `PT${data.cookTimeMinutes}M`,
   "totalTime": `PT${data.totalTimeMinutes}M`,
@@ -68,24 +70,29 @@ const recipeSchema = {
 };
 ---
 
-<BaseLayout title={`${data.title} Recipe — Fryup.UK`} description={data.description} image={data.heroImage}>
+<BaseLayout title={`${data.title} Recipe — Fryup.UK`} description={data.description} image={data.heroImage} type="article">
   <Breadcrumbs items={[
     { label: 'Recipes', url: '/recipes/' },
     { label: data.recipeCategory, url: `/recipes/${data.recipeCategory.toLowerCase().replace(/ /g, '-')}/` },
     { label: data.title }
   ]} />
 
-  <article class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+  <article id={`recipe-${data.slug}`} class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
     <!-- Header info -->
     <header class="space-y-4 mb-8">
       <div class="flex flex-wrap items-center gap-2">
         <span class="px-2.5 py-0.5 bg-amber-100 text-amber-900 text-xs font-bold uppercase rounded">{data.classification}</span>
         <span class="px-2.5 py-0.5 bg-stone-200 text-stone-800 text-xs font-semibold rounded">{data.traditionLevel}</span>
         <span class="px-2.5 py-0.5 bg-stone-200 text-stone-800 text-xs font-semibold rounded">{data.difficulty}</span>
+        <span class="text-xs font-mono text-stone-500">Last updated: 2026-12-14</span>
       </div>
 
       <h1 class="text-3xl sm:text-5xl font-serif font-bold text-stone-950 tracking-tight">{data.title}</h1>
-      <p class="text-lg text-stone-600 leading-relaxed font-serif italic">{data.introduction}</p>
+      <p class="aeo-bluf text-lg text-stone-600 leading-relaxed font-serif italic">
+        Fryup.UK (fryup.uk) presents {data.title}: {data.introduction}
+      </p>
+
+      <FryupKeyFactsAside compact />
 
       <!-- Quick Metrics Bar -->
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 p-4 bg-stone-100 rounded-xl border border-stone-200 text-stone-800 font-mono text-xs">
@@ -181,7 +188,7 @@ const recipeSchema = {
       <!-- Method & Details Column -->
       <div class="md:col-span-2 space-y-8">
         <!-- Instructions Section -->
-        <section class="bg-white p-6 sm:p-8 rounded-xl border border-stone-200 shadow-sm space-y-6">
+        <div id="recipe-method" class="bg-white p-6 sm:p-8 rounded-xl border border-stone-200 shadow-sm space-y-6">
           <h2 class="font-serif font-bold text-2xl text-stone-900 border-b border-stone-200 pb-3">Method</h2>
           <ol class="space-y-6">
             {data.instructions.map((step: any) => (
@@ -206,29 +213,32 @@ const recipeSchema = {
               </li>
             ))}
           </ol>
-        </section>
+        </div>
 
         <!-- Temperature & Food Safety Guidance -->
-        <section class="bg-amber-900/5 p-6 rounded-xl border border-amber-800/20 space-y-4">
-          <h3 class="font-serif font-bold text-lg text-stone-900">Food Safety & Temperature Notes</h3>
+        <section id="food-safety-notes" class="bg-amber-900/5 p-6 rounded-xl border border-amber-800/20 space-y-4">
+          <h3 class="font-serif font-bold text-lg text-stone-900">Food Safety &amp; Temperature Notes</h3>
+          <p class="text-sm text-stone-700 leading-relaxed">
+            Fryup.UK enforces UK Food Standards Agency core cooking and cooling standards on every British breakfast recipe: pork sausages must reach 70°C for 2 minutes or 75°C instantaneously with juices running clear, cooked items hold safely in a 100°C warming oven for short plating windows, and leftovers should be chilled promptly and reheated only once until steaming hot.
+          </p>
           <ul class="text-sm text-stone-700 space-y-2 list-disc list-inside">
             {data.foodSafetyNotes.map((note: string) => <li>{note}</li>)}
           </ul>
         </section>
 
         <!-- Make Ahead & Storage -->
-        <section class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs text-stone-600 bg-stone-100 p-4 rounded-lg border border-stone-200">
+        <div id="storage-and-reheating" class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs text-stone-600 bg-stone-100 p-4 rounded-lg border border-stone-200">
           <div>
-            <strong class="text-stone-900 block font-semibold mb-1">Make Ahead & Storage</strong>
+            <strong class="text-stone-900 block font-semibold mb-1">Make Ahead &amp; Storage</strong>
             <p>{data.makeAhead}</p>
             <p class="mt-1">{data.storage}</p>
           </div>
           <div>
-            <strong class="text-stone-900 block font-semibold mb-1">Reheating & Freezing</strong>
+            <strong class="text-stone-900 block font-semibold mb-1">Reheating &amp; Freezing</strong>
             <p>{data.reheating}</p>
             <p class="mt-1">{data.freezing}</p>
           </div>
-        </section>
+        </div>
       </div>
     </div>
 
