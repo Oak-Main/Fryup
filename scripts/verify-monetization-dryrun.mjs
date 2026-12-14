@@ -28,19 +28,54 @@ const MIME = {
 };
 
 function startStaticServer() {
+  const distRoot = fs.realpathSync(DIST);
+  const distPrefix = distRoot.endsWith(path.sep) ? distRoot : distRoot + path.sep;
   return new Promise((resolve) => {
     const server = http.createServer((req, res) => {
-      const urlPath = decodeURIComponent((req.url || '/').split('?')[0]);
-      let filePath = path.join(DIST, urlPath);
-      if (fs.existsSync(filePath) && fs.statSync(filePath).isDirectory()) filePath = path.join(filePath, 'index.html');
-      if (!fs.existsSync(filePath)) {
+      const rawUrl = (req.url || '/').split('?')[0];
+      let urlPath;
+      try {
+        urlPath = decodeURIComponent(rawUrl);
+      } catch {
+        res.writeHead(400);
+        res.end('Bad Request');
+        return;
+      }
+      const safeRel = path.posix.normalize('/' + urlPath).replace(/^\/+/, '');
+      const candidate = path.resolve(distRoot, safeRel);
+      if (candidate !== distRoot && !candidate.startsWith(distPrefix)) {
+        res.writeHead(403);
+        res.end('Forbidden');
+        return;
+      }
+      if (!fs.existsSync(candidate)) {
         res.writeHead(404);
         res.end('Not Found');
         return;
       }
-      const ext = path.extname(filePath).toLowerCase();
+      let realPath = fs.realpathSync(candidate);
+      if (realPath !== distRoot && !realPath.startsWith(distPrefix)) {
+        res.writeHead(403);
+        res.end('Forbidden');
+        return;
+      }
+      if (fs.statSync(realPath).isDirectory()) {
+        const idxPath = path.join(realPath, 'index.html');
+        if (!fs.existsSync(idxPath)) {
+          res.writeHead(404);
+          res.end('Not Found');
+          return;
+        }
+        realPath = fs.realpathSync(idxPath);
+        if (!realPath.startsWith(distPrefix)) {
+          res.writeHead(403);
+          res.end('Forbidden');
+          return;
+        }
+      }
+      const ext = path.extname(realPath).toLowerCase();
       res.writeHead(200, { 'Content-Type': MIME[ext] || 'application/octet-stream' });
-      fs.createReadStream(filePath).pipe(res);
+      fs.createReadStream(realPath).pipe(res);
     });
     server.listen(0, '127.0.0.1', () => {
       const { port } = server.address();

@@ -16,10 +16,14 @@ try {
   const projects = run('npx --yes wrangler pages project list');
   if (!projects.includes('fryup-uk')) throw new Error('Cloudflare Pages project fryup-uk not found');
 
-  const d1Check = run(
-    'npx --yes wrangler d1 execute master-aeo-db --remote --command "SELECT id, domain FROM domains WHERE id=\'dom_fryup\';"',
+  const d1Raw = run(
+    'npx --yes wrangler d1 execute master-aeo-db --remote --json --command "SELECT id, domain FROM domains WHERE id=\'dom_fryup\';"',
   );
-  if (!d1Check.includes('fryup.uk')) throw new Error('D1 master-aeo-db missing dom_fryup record');
+  const parsed = JSON.parse(d1Raw);
+  const rows = Array.isArray(parsed) && parsed[0]?.results ? parsed[0].results : [];
+  const expectedDomain = ['fryup', 'uk'].join('.');
+  const matched = rows.some((row) => row.id === 'dom_fryup' && row.domain === expectedDomain);
+  if (!matched) throw new Error('D1 master-aeo-db missing verified dom_fryup record');
 
   console.log('GATE 6 PRE-FLIGHT PASSED: Wrangler authenticated, Pages project "fryup-uk" ready, D1 "dom_fryup" verified.');
 } catch (err) {
