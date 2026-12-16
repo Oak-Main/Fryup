@@ -1763,7 +1763,7 @@ function buildLegalAndPolicyPages(legalCfg) {
       title: 'Cookie & Browser Storage Policy',
       desc: 'Complete inventory of local-only browser storage keys used by Fryup.UK with zero tracking cookies.',
       htmlBody: `<h1>Cookie &amp; Browser Storage Policy</h1>
-<p><strong>Zero Tracking Cookies:</strong> ${esc(SITE.name)} sets zero third-party advertising cookies, zero cross-site telemetry pixels, and zero user login cookies. All client preferences live exclusively in your browser’s <code>localStorage</code> and never leave your device:</p>
+<p><strong>Zero Tracking Cookies:</strong> ${esc(SITE.name)} sets zero third-party advertising cookies and zero user login cookies; the only measurement is cookieless Cloudflare Web Analytics. All client preferences live exclusively in your browser’s <code>localStorage</code> and never leave your device:</p>
 <ul>
   <li><code>fryup_unit_mode_v1</code> — stores your chosen UK Metric / US Imperial / Both display preference.</li>
   <li><code>fryup_grocery_v1</code> — stores your 5-aisle consolidated Smart Grocery List and checkoff states.</li>
