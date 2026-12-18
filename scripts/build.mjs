@@ -711,6 +711,30 @@ function buildHomePage(recipes, regionCounts) {
   </div>
 </section>
 
+<section id="what-is-a-fry-up" class="citable-section" aria-labelledby="what-is-a-fry-up-heading">
+  <h2 id="what-is-a-fry-up-heading">What Is a Fry-Up?</h2>
+  <p><strong>A fry-up is a cooked British or Irish breakfast built from fried, grilled or baked components served together on one hot plate.</strong> The Full English is the best-known version: bacon, sausages, eggs, tomatoes, mushrooms, baked beans and toast or fried bread, usually with tea. Scotland, Wales, Northern Ireland, Ireland and the West Country each swap in their own breads and puddings, which is why no two regional plates are identical.</p>
+  <div class="callout-grid">
+    <div class="index-card">
+      <h3 style="margin-top:2px">Essential, Optional and Regional</h3>
+      <ul>
+        <li><strong>Essential:</strong> bacon (usually back bacon), pork sausages, eggs and toast or fried bread.</li>
+        <li><strong>Common but optional:</strong> grilled or fried tomatoes, mushrooms, baked beans, black pudding and hash browns.</li>
+        <li><strong>Regional:</strong> Lorne square sausage and tattie scones (Scotland), laverbread and cockles (Wales), soda and potato farls (Ulster), white pudding (Ireland) and hog&rsquo;s pudding (Cornwall and Devon).</li>
+      </ul>
+    </div>
+    <div class="index-card">
+      <h3 style="margin-top:2px">Meat-Free Fry-Ups</h3>
+      <ul>
+        <li><strong>Vegetarian:</strong> vegetarian sausages, halloumi or extra eggs in place of bacon, and a vegetarian black pudding where you can find one.</li>
+        <li><strong>Vegan:</strong> plant sausages, smoky mushrooms, beans, tomatoes, hash browns and scrambled tofu instead of eggs.</li>
+        <li>Recipes: <a href="/recipes/vegetarian-full-english-breakfast/">Vegetarian Full English</a> and <a href="/recipes/vegan-full-english-breakfast/">Vegan Full English</a>.</li>
+      </ul>
+    </div>
+  </div>
+  <p>Compare every regional plate side by side on the <a href="/regions/">regional traditions page</a>, or time a whole plate in one pan with the <a href="/build-your-fry-up/">Pan &amp; Oven Synchroniser</a>.</p>
+</section>
+
 ${renderPanSynchronizerWidget()}
 ${renderRegencyDividerSvg()}
 
@@ -758,6 +782,14 @@ ${renderWhenToUseSection()}
     '',
     '## Summary',
     `Fryup.UK publishes ${recipes.length} metric-first British and Irish Isles breakfast recipes in dual UK metric and US imperial units, with a deterministic Multi-Item Pan & Oven Synchroniser, UK FSA 75 °C thermal checks, 8 expat butcher counter specs, and audited USDA FoodData Central raw references.`,
+    '',
+    '## What Is a Fry-Up?',
+    'A fry-up is a cooked British or Irish breakfast built from fried, grilled or baked components served together on one hot plate. The Full English is the best-known version: bacon, sausages, eggs, tomatoes, mushrooms, baked beans and toast or fried bread, usually with tea. Scotland, Wales, Northern Ireland, Ireland and the West Country each swap in their own breads and puddings.',
+    '',
+    '- **Essential:** bacon (usually back bacon), pork sausages, eggs and toast or fried bread.',
+    '- **Common but optional:** grilled or fried tomatoes, mushrooms, baked beans, black pudding and hash browns.',
+    '- **Regional:** Lorne square sausage and tattie scones (Scotland), laverbread and cockles (Wales), soda and potato farls (Ulster), white pudding (Ireland) and hog’s pudding (Cornwall and Devon).',
+    '- **Vegetarian:** vegetarian sausages, halloumi or extra eggs in place of bacon. **Vegan:** plant sausages, mushrooms, beans, tomatoes, hash browns and scrambled tofu.',
     '',
     '## Primary Hubs',
     `- [All ${recipes.length} Breakfast Recipes](${SITE.origin}/recipes/)`,
