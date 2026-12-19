@@ -10,7 +10,7 @@
     "generate:media": "node scripts/generate-media.mjs",
     "build": "node scripts/legal-build.mjs --check-only && node scripts/validate-recipes.ts --strict && node scripts/build.mjs && node scripts/legal-build.mjs --out dist",
     "lint:aeo": "node scripts/lint-aeo.mjs",
-    "test": "node --test tests/unit/safety-and-nutrition.test.mjs",
+    "test": "node --test tests/unit/safety-and-nutrition.test.mjs tests/unit/recipe-jsonld.test.mjs",
     "check": "npm run validate:recipes && npm run test && npm run build && npm run lint:aeo"
   },
   "dependencies": {

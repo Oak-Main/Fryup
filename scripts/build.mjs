@@ -6,7 +6,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { RecipeV2Schema, findBannedSlop, formatIsoDuration } from '../src/schemas/recipe.ts';
+import { RecipeV2Schema, findBannedSlop } from '../src/schemas/recipe.ts';
+import { buildRecipeJsonLd } from './lib/recipe-jsonld.mjs';
 import {
   COURSE_HUBS,
   LEGACY_CATEGORY_HUBS,
@@ -260,44 +261,7 @@ function buildRecipePage(rec, recBySlug) {
   const url = `${SITE.origin}/recipes/${rec.slug}/`;
   const mdPath = `/recipes/${rec.slug}.md`;
 
-  const flatIngredients = rec.ingredients.flatMap((g) =>
-    g.items.map((it) => `${fmtDualIngredient(it)} ${it.item}${it.prepNote ? `, ${it.prepNote}` : ''}`),
-  );
-
-  // Strict JSON-LD Timing Parity: prepTime includes passiveMinutes so prep + cook === total to the exact minute!
-  // Zero fabricated AggregateRating, ratingValue, reviewCount, or estimated per-plate nutrition.
-  const jsonLdPrepMinutes = rec.timings.prepMinutes + rec.timings.passiveMinutes;
-  const recipeLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Recipe',
-    name: rec.titleEn,
-    alternateName: rec.titleRegional,
-    description: rec.spoSummary,
-    inLanguage: 'en-GB',
-    image: [
-      `${SITE.origin}${rec.media.hero16x9Webp}`,
-      `${SITE.origin}${rec.media.card4x3Webp}`,
-      `${SITE.origin}${rec.media.square1x1}`,
-    ],
-    author: { '@type': 'Organization', name: `${SITE.name} — ${SITE.entity}`, url: SITE.origin },
-    publisher: { '@type': 'Organization', name: SITE.entity, url: SITE.origin },
-    recipeCuisine: 'British',
-    recipeCategory: courseMeta.titleEn,
-    keywords: `${rec.titleEn}, ${rec.titleRegional}, ${regionMeta.title}, ${rec.countyOrigin}, British breakfast, fry-up`,
-    recipeYield: `${rec.yield.baseServings} ${rec.yield.unitLabel}`,
-    prepTime: formatIsoDuration(jsonLdPrepMinutes),
-    cookTime: formatIsoDuration(rec.timings.cookMinutes),
-    totalTime: formatIsoDuration(rec.timings.totalMinutes),
-    recipeIngredient: flatIngredients,
-    recipeInstructions: rec.steps.map((s) => ({
-      '@type': 'HowToStep',
-      position: s.stepNumber,
-      name: s.phaseTitle,
-      text: `${s.instruction} Visual/sensory cue: ${s.sensoryCue}`,
-      url: `${url}#step-${s.stepNumber}`,
-    })),
-    mainEntityOfPage: url,
-  };
+  const recipeLd = buildRecipeJsonLd(rec);
 
   const derivedFaqs = [
     {
