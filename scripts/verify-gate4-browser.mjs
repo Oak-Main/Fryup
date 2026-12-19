@@ -273,12 +273,20 @@ async function main() {
         const timerVisible = !document.getElementById('fu-timer-bar').hidden;
         document.getElementById('fu-timer-close').click();
         const hasFdcTable = document.body.textContent.includes('FDC 170457') && document.body.textContent.includes('FDC 2707390');
-        return { cls, totalText, stepCount, timerVisible, hasFdcTable };
+        const eggAdvice = window.__fryupTools.checkFsaBreakfastCoreTemp({ item: 'eggs', audience: 'severely immunocompromised' });
+        const hasEggException = document.querySelector('[data-sync-safety]').textContent.includes('medically supervised diets') && eggAdvice.ukFsaRule.includes('medically supervised diets') && eggAdvice.coreTempC === null;
+        const hasEggClockAdvice = [...document.querySelectorAll('.sync-step')].some((step) => step.textContent.includes('Allow longer than the 90–120 second estimate'));
+        return { cls, totalText, stepCount, timerVisible, hasFdcTable, hasEggException, hasEggClockAdvice };
       })()
     `);
     if (syncAudit.stepCount < 5 || !syncAudit.totalText.includes('10:00')) failures.push(`Pan Synchroniser failed to update schedule: ${syncAudit.totalText}`);
     if (!syncAudit.timerVisible) failures.push('Pan Synchroniser step timer failed to start');
     if (!syncAudit.hasFdcTable) failures.push('/build-your-fry-up/ missing audited USDA FDC 170457 / 2707390 references');
+    if (!syncAudit.hasEggException || !syncAudit.hasEggClockAdvice) failures.push('Generated egg safety guidance or timer instruction is incorrect');
+    await cdp.send('Emulation.setEmulatedMedia', { media: 'print' });
+    const printAudit = await evalJs(cdp, `(() => { const widget = document.querySelector('[data-print-schedule]'); return getComputedStyle(widget).display !== 'none' && getComputedStyle(widget.querySelector('form')).display === 'none' && widget.querySelector('[data-sync-safety]').textContent.includes('medically supervised diets'); })()`);
+    await cdp.send('Emulation.setEmulatedMedia', { media: 'screen' });
+    if (!printAudit) failures.push('Printed synchroniser schedule is missing the egg safety guidance');
     if (syncAudit.cls > 0.005) failures.push(`/build-your-fry-up/ CLS exceeded 0.005: ${syncAudit.cls}`);
 
     // 3. Desktop Flagship Recipe (/recipes/classic-full-english-breakfast/)

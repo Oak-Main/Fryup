@@ -14,6 +14,8 @@ import {
   REGION_HUBS,
   REGIONAL_BLUEPRINTS,
   PAN_SYNC_COMPONENTS,
+  EGG_SAFETY_RULE,
+  EGG_SAFETY_SOURCE,
 } from '../src/data/guides.ts';
 import { PANTRY_ITEMS, AFFILIATE_DISCLOSURE_TEXT } from '../src/data/affiliate-map.ts';
 import { BUTCHER_AND_MARKET_SPECS, BUTCHER_SPEC_BY_KEY } from '../src/data/butcher-and-market-specs.ts';
@@ -1042,7 +1044,7 @@ function buildSynchroniserPage(nutritionData) {
   <strong>Quick Reference:</strong> Select your fry-up components, equipment setup (1 cast-iron skillet + 80 °C oven, 2 pans, or 200 °C sheet-pan + skillet), and target breakfast serving time to generate an exact T-minus searing schedule with live clickable countdown timers and UK FSA 75 °C core temperature assertions.
 </div>
 
-${renderPanSynchronizerWidget()}
+${renderPanSynchronizerWidget({ printSchedule: true })}
 ${renderRegencyDividerSvg()}
 ${renderSingleSkilletAndFsaCitableSection()}
 
@@ -1080,7 +1082,7 @@ ${renderSingleSkilletAndFsaCitableSection()}
     '| T-6 min | Plum Tomatoes | Cut-side down sear | USDA FDC 170457 (raw): 18 kcal / 100 g |',
     '| T-5 min | British Baked Beans | Bare simmer in small saucepan | USDA FDC 2707390: 105 kcal / 100 g |',
     '| T-4 min | Fried Bread / Farls & Tea | Crisp in bacon dripping; steep tea 3–4 min | Day-old white bloomer |',
-    '| T-2 to T-0 | Fried Eggs | 90–120s in hot bacon fat -> warmed plates | British Lion Mark safe runny |',
+    `| T-2 to T-0 | Fried Eggs | 90–120s estimate; allow longer if a fully cooked egg is needed | ${EGG_SAFETY_RULE} [FSA](${EGG_SAFETY_SOURCE}) |`,
     '',
   ].join('\n');
 
@@ -1130,7 +1132,7 @@ function buildTimerPage() {
 </section>
 
 ${renderRegencyDividerSvg()}
-${renderPanSynchronizerWidget()}
+${renderPanSynchronizerWidget({ printSchedule: true })}
 `;
 
   const md = [
@@ -1670,7 +1672,7 @@ ${renderFridgeMatcherWidget()}`,
 <ul>
   <li><strong>Pork Sausages, Lorne Sausage &amp; Breakfast Puddings:</strong> Cook thoroughly until steaming hot throughout with no pink meat and juices running clear, probing at least <strong>75 °C (167 °F) for 30 seconds</strong> or <strong>70 °C (158 °F) for 2 minutes</strong> in the thickest section.</li>
   <li><strong>Leftover Reheating (Bubble &amp; Squeak, Hash, Cooked Meats):</strong> Chill leftovers within 90 minutes, keep refrigerated at &lt;= 4 °C (40 °F) for at most 2 days, reheat once only to <strong>75 °C (167 °F) core for 30 seconds</strong>, and discard any unconsumed reheated portion.</li>
-  <li><strong>Eggs (British Lion Code vs. Non-Lion / US Unpasteurised):</strong> Per UK FSA advice, UK hens’ eggs stamped with the <strong>British Lion Mark</strong> are safe to serve with runny yolks even for vulnerable groups; cook non-Lion or unpasteurised overseas eggs until both white and yolk are firm for pregnant diners, young children, or immunocompromised guests.</li>
+  <li><strong>Eggs:</strong> ${esc(EGG_SAFETY_RULE)} <a href="${EGG_SAFETY_SOURCE}" rel="noopener noreferrer">Read the FSA’s egg guidance.</a></li>
 </ul>
 
 <h2>2. Audited USDA FoodData Central Raw-Ingredient Dictionary</h2>
@@ -1683,7 +1685,7 @@ ${renderFridgeMatcherWidget()}`,
 </div>
 <p style="font-size:13.5px;color:var(--ink-secondary)">Primary Nutrition Database: <a href="https://fdc.nal.usda.gov" rel="noopener noreferrer">USDA FoodData Central</a> · Primary Food Safety Authority: <a href="https://www.food.gov.uk/safety-hygiene/cooking-your-food" rel="noopener noreferrer">UK Food Standards Agency</a>.</p>`,
     }),
-    md: `# UK Food Safety & Nutrition Reference Sources\n\n- **Canonical URL:** ${SITE.origin}/sources/\n\n## Summary\nOfficial UK Food Standards Agency thermal standards (75 °C / 30s or 70 °C / 2 min for pork, puddings, and reheated bubble-and-squeak; British Lion Mark egg guidance) and audited USDA FoodData Central raw-ingredient records (FDC 170457 raw tomato 18 kcal / 100 g; FDC 2707390 baked beans 105 kcal / 100 g).\n`,
+    md: `# UK Food Safety & Nutrition Reference Sources\n\n- **Canonical URL:** ${SITE.origin}/sources/\n\n## Summary\nOfficial UK Food Standards Agency thermal standards (75 °C / 30s or 70 °C / 2 min for pork, puddings, and reheated bubble-and-squeak) and audited USDA FoodData Central raw-ingredient records (FDC 170457 raw tomato 18 kcal / 100 g; FDC 2707390 baked beans 105 kcal / 100 g).\n\n## Egg safety\n${EGG_SAFETY_RULE} [FSA guidance](${EGG_SAFETY_SOURCE}).\n`,
   });
 
   // 6. /about/
@@ -1888,11 +1890,11 @@ function buildServiceWorker() {
 // Pre-caches core shell & tools for offline hob/grill/butcher use.
 // HARD BYPASS: never intercepts /llms.txt, /llms-full.txt, *.md AX mirrors, sitemap.xml, /_aeo/*, analytics, or ads.
 
-const CACHE_NAME = 'fryup-uk-v2-2-0-gm';
+const CACHE_NAME = 'fryup-uk-v2-2-1-egg-safety';
 const PRECACHE_URLS = [
   '/',
-  '/assets/site.css?v=2.2.0',
-  '/assets/kitchen.js?v=2.2.0',
+  '/assets/site.css?v=2.2.1',
+  '/assets/kitchen.js?v=2.2.1',
   '/search-index.json',
   '/grocery-index.json',
   '/glossary-index.json',

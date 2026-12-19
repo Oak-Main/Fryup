@@ -514,12 +514,12 @@ export const GLOSSARY_TERMS = [
   {
     slug: 'british-lion-mark-eggs',
     termEn: 'British Lion Mark Eggs',
-    termLocal: 'FSA-Approved Runny-Yolk Standard',
+    termLocal: 'UK Hen Egg Assurance Scheme',
     category: 'caff-culture-and-safety',
     pronunciationEn: '[BRIT-ish LY-un mark egz]',
     definition:
-      'Eggs stamped with the red British Lion quality mark come from hens vaccinated against Salmonella under strict UK traceability codes. The UK FSA advises British Lion eggs are safe to eat runny even for pregnant people, young children, and older diners.',
-    expatTakeaway: 'Outside the UK, use pasteurised shell eggs for runny yolks when serving vulnerable groups, or cook yolks completely firm.',
+      'The FSA permits runny hen eggs from the British Lion or Laid in Britain schemes for most diners, including pregnant people, children and older adults. People with severe immune suppression who need a medically supervised diet should follow their medical team’s advice.',
+    expatTakeaway: 'If egg assurance is uncertain, cook whites and yolks firm for vulnerable diners; pasteurised egg products can be used in suitable lightly cooked dishes. Always cook non-hen eggs thoroughly.',
     relatedRecipeSlugs: ['crispy-edged-fried-eggs', 'foolproof-poached-eggs', 'soft-scrambled-eggs'],
   },
   {
