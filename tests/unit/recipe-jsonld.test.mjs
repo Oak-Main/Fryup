@@ -22,7 +22,7 @@ function isoMinutes(v) {
 // Same extraction the IMP-12 audit uses on built pages: every application/ld+json block must parse.
 function extractJsonLdBlocks(html) {
   const blocks = [];
-  const re = /<script\b([^>]*)>([\s\S]*?)<\/script>/gi;
+  const re = /<script\b([^>]*)>([\s\S]*?)<\/script\s*>/gi;
   let m;
   while ((m = re.exec(html))) {
     if (/type\s*=\s*["']?application\/ld\+json["']?/i.test(m[1])) blocks.push(m[2]);
