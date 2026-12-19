@@ -19,6 +19,11 @@ export const SITE = {
   adsEnabled: process.env.PUBLIC_MONETIZATION_ADS === 'true',
 };
 
+export function eggSafetyForMethod(recipe) {
+  const hasEggs = recipe.ingredients.some((group) => group.items.some((item) => /\beggs?\b/i.test(item.item)));
+  return recipe.fsaSafety.requiresEggGuidance && hasEggs ? EGG_SAFETY_RULE : '';
+}
+
 export const COURSE_BY_SLUG = new Map(COURSE_HUBS.map((c) => [c.slug, c]));
 export const REGION_BY_SLUG = new Map(REGION_HUBS.map((r) => [r.slug, r]));
 

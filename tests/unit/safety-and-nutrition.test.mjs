@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { EGG_SAFETY_RULE } from '../../src/data/guides.ts';
+import { buildRecipeJsonLd } from '../../scripts/lib/recipe-jsonld.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..', '..');
@@ -60,6 +61,9 @@ describe('Fryup.UK Food Safety, Timing Parity & USDA FDC Verification', () => {
     for (const recipe of eggRecipes) {
       assert.ok(recipe.fsaSafety.coreTempRule.includes(EGG_SAFETY_RULE), recipe.slug);
       assert.doesNotMatch(recipe.fsaSafety.coreTempRule, /for all (groups|diners)/i);
+      const hasEggs = recipe.ingredients.some((group) => group.items.some((item) => /\beggs?\b/i.test(item.item)));
+      const step = buildRecipeJsonLd(recipe).recipeInstructions[0].text;
+      assert.equal(step.includes(EGG_SAFETY_RULE), hasEggs, `${recipe.slug} standalone Recipe instruction`);
     }
     const kitchen = fs.readFileSync(path.join(ROOT, 'src', 'assets', 'kitchen.js'), 'utf8');
     assert.ok(kitchen.includes(EGG_SAFETY_RULE), 'browser and recipe egg guidance agree');

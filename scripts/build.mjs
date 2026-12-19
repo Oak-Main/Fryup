@@ -30,6 +30,7 @@ import {
 } from '../src/components/svg-diagrams.ts';
 import {
   SITE,
+  eggSafetyForMethod,
   COURSE_BY_SLUG,
   REGION_BY_SLUG,
   esc,
@@ -169,6 +170,7 @@ function markdownToHtml(mdBody) {
 // ---------------- Recipe Markdown & HTML ----------------
 
 function buildRecipeMarkdown(rec, courseMeta, regionMeta, recBySlug) {
+  const eggSafety = eggSafetyForMethod(rec);
   const lines = [
     `# ${rec.titleEn}`,
     '',
@@ -209,6 +211,9 @@ function buildRecipeMarkdown(rec, courseMeta, regionMeta, recBySlug) {
     lines.push(
       `${s.stepNumber}. **${s.phaseTitle}${s.timerMinutes ? ` (${s.timerMinutes} min)` : ''}:** ${s.instruction} *Sensory cue:* ${s.sensoryCue}`,
     );
+    if (s.stepNumber === 1 && eggSafety) {
+      lines.push(`   **Egg safety:** ${eggSafety}`);
+    }
   }
   lines.push('', '## Troubleshooting & Kitchen Rescue', '| Symptom | Root Cause | Immediate Fix |', '| --- | --- | --- |');
   for (const row of rec.troubleshooting) {
@@ -262,6 +267,7 @@ function buildRecipePage(rec, recBySlug) {
   const regionMeta = REGION_BY_SLUG.get(rec.region);
   const url = `${SITE.origin}/recipes/${rec.slug}/`;
   const mdPath = `/recipes/${rec.slug}.md`;
+  const eggSafety = eggSafetyForMethod(rec);
 
   const recipeLd = buildRecipeJsonLd(rec);
 
@@ -332,6 +338,9 @@ function buildRecipePage(rec, recBySlug) {
       const safetyHtml = s.safetyNote
         ? `<p class="step-safety"><strong>UK FSA Safety:</strong> ${esc(s.safetyNote)}</p>`
         : '';
+      const eggSafetyHtml = s.stepNumber === 1 && eggSafety
+        ? `<p class="step-safety"><strong>Egg safety:</strong> ${esc(eggSafety)} <a href="${esc(EGG_SAFETY_SOURCE)}" rel="noopener noreferrer">FSA guidance</a></p>`
+        : '';
       return `<li id="step-${s.stepNumber}" class="step-card">
         <div class="step-card__head">
           <span class="step-num tabular">${s.stepNumber}</span>
@@ -341,6 +350,7 @@ function buildRecipePage(rec, recBySlug) {
         <p style="margin:0">${esc(s.instruction)}</p>
         <p class="step-cue"><strong>Sensory Cue:</strong> ${esc(s.sensoryCue)}</p>
         ${safetyHtml}
+        ${eggSafetyHtml}
       </li>`;
     })
     .join('\n');
