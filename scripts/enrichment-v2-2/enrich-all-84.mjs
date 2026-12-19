@@ -8,6 +8,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { RecipeV2Schema, findBannedSlop, wordCount } from '../../src/schemas/recipe.ts';
+import { EGG_SAFETY_RULE } from '../../src/data/guides.ts';
 import { FLAGSHIP_CHECKPOINTS } from './flagships.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -486,13 +487,13 @@ function enrichSingleRecipe(file, indexOneBased) {
     requiresPorkCoreTemp: hasPork || isBubble,
     requiresEggGuidance: hasEgg,
     requiresReheatRule: isBubble,
-    coreTempRule: isBubble
+    coreTempRule: [(isBubble
       ? 'UK FSA Leftover Reheating Rule: Reheat bubble-and-squeak until steaming hot throughout, verifying the centre holds 75 °C (167 °F) for 30 seconds on a clean digital probe.'
       : hasPork
         ? 'UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.'
         : hasEgg
-          ? 'UK FSA Egg Standard: British Lion Mark eggs are FSA-approved safe runny for all diners; non-Lion or unpasteurised US eggs should be cooked until whites and yolks are solid for vulnerable groups.'
-          : 'UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.',
+          ? ''
+          : 'UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.'), hasEgg ? EGG_SAFETY_RULE : ''].filter(Boolean).join(' '),
     storageAndReheatRule: isBubble
       ? 'Use cooked potato and cabbage mix within 2 days of originally cooking, stored at <=5 °C (41 °F). Reheat the cakes or disc only once to 75 °C (167 °F) for 30 seconds and never reheat them a second time.'
       : 'Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh.',
@@ -757,7 +758,7 @@ function enrichSingleRecipe(file, indexOneBased) {
       attributionText: '',
     },
     datePublished: '2026-07-27',
-    dateModified: '2026-12-14',
+    dateModified: hasEgg ? '2026-12-19' : '2026-12-14',
   };
 
   // Validate immediately via strict Zod + anti-slop

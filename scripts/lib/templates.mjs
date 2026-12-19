@@ -1,7 +1,7 @@
 // Shared Zero-CLS HTML shell, Recipe Cards, Crown-Jewel Pan Synchronizer (with non-autonomous WebMCP form),
 // 5 Mandatory CITABLE Sections, 18-Chip Reverse-Fridge Matcher, and 5-Aisle Grocery Normaliser for Fryup.UK (v2.2.0-gm).
 
-import { COURSE_HUBS, REGION_HUBS, PAN_SYNC_COMPONENTS } from '../../src/data/guides.ts';
+import { COURSE_HUBS, REGION_HUBS, PAN_SYNC_COMPONENTS, EGG_SAFETY_RULE, EGG_SAFETY_SOURCE } from '../../src/data/guides.ts';
 import { BUTCHER_AND_MARKET_SPECS } from '../../src/data/butcher-and-market-specs.ts';
 import {
   renderBaconCutDiagramSvg,
@@ -113,8 +113,8 @@ export function renderRecipeCard(rec) {
 
 // ---------------- Crown-Jewel Multi-Item Fry-Up Pan & Oven Synchronizer ----------------
 
-export function renderPanSynchronizerWidget() {
-  return `<section class="micro-tool" data-pan-synchronizer aria-labelledby="pan-sync-heading">
+export function renderPanSynchronizerWidget({ printSchedule = false } = {}) {
+  return `<section class="micro-tool" data-pan-synchronizer${printSchedule ? ' data-print-schedule' : ''} aria-labelledby="pan-sync-heading">
   <span class="index-card__eyebrow">${renderCalloutIconSvg('timer')} Crown-Jewel Kitchen Tool · Multi-Item Pan &amp; Oven Synchronizer</span>
   <h2 id="pan-sync-heading" style="margin:2px 0 6px;font-size:24px">Synchronise Your Full Fry-Up to the Minute</h2>
   <p style="margin:0 0 10px;font-size:15px;color:var(--ink-secondary)">Toggle the components on your plate, choose your hob setup, and set your breakfast target time. Fryup.UK calculates a deterministic count-backwards T-minus schedule with live clickable step timers so every item hits warm plates hot together.</p>
@@ -140,8 +140,11 @@ export function renderPanSynchronizerWidget() {
       </label>
     </div>
     <button type="submit" class="btn btn--primary">Recalculate T-Minus Schedule</button>
+    ${printSchedule ? '<button type="button" class="btn" data-sync-print>Print schedule</button>' : ''}
   </form>
   <p class="micro-tool__safety" data-sync-hold>Pre-warm dinner plates and rest finished sausages, bacon, and black pudding in an 80 °C (175 °F) oven while frying bread and eggs.</p>
+  <p class="micro-tool__safety" data-sync-safety>${esc(EGG_SAFETY_RULE)}</p>
+  <p class="micro-tool__safety"><a href="${EGG_SAFETY_SOURCE}" rel="noopener noreferrer">FSA egg safety guidance</a></p>
   <ol class="sync-timeline" data-sync-timeline aria-live="polite">
     ${PAN_SYNC_COMPONENTS.map(
       (c) => `<li class="sync-step"><div class="sync-step__clock tabular">T-${c.cookMinutes}m</div><div><strong>${esc(c.label)}</strong><div class="sync-step__meta">${esc(c.fsaRule)}</div></div><button type="button" class="pill-btn" data-start-timer="${c.cookMinutes}" data-timer-label="${esc(c.label)}">Start ${c.cookMinutes}m</button></li>`,
@@ -334,7 +337,7 @@ export function renderSingleSkilletAndFsaCitableSection() {
         <tr><td><strong>T-6 min</strong></td><td>Halved Plum Tomatoes</td><td>Cut-side down first or under high grill</td><td>USDA SR Legacy FDC 170457 (raw): 18 kcal / 100 g</td></tr>
         <tr><td><strong>T-5 min</strong></td><td>British Tomato Baked Beans</td><td>Bare simmer in small pot with butter &amp; pepper</td><td>USDA FNDDS FDC 2707390: 105 kcal / 100 g</td></tr>
         <tr><td><strong>T-4 min</strong></td><td>Fried Bread / Farls &amp; Tea</td><td>2 min/side in clear bacon fat; steep tea 3–4 min</td><td>Day-old white bloomer absorbs 50% less dripping</td></tr>
-        <tr><td><strong>T-2 to T-0</strong></td><td>Free-Range Fried Eggs</td><td>90–120s in shimmering bacon fat -> hot plates</td><td>UK FSA: British Lion Mark safe runny; cook US unpasteurised firm for vulnerable groups</td></tr>
+        <tr><td><strong>T-2 to T-0</strong></td><td>Free-Range Fried Eggs</td><td>90–120s estimate; allow longer if a fully cooked egg is needed</td><td>${esc(EGG_SAFETY_RULE)} <a href="${EGG_SAFETY_SOURCE}" rel="noopener noreferrer">FSA</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -418,7 +421,7 @@ export function layout({
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=optional" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=2.2.0">
+<link rel="stylesheet" href="/assets/site.css?v=2.2.1">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n')}
 </head>
@@ -534,7 +537,7 @@ ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
     </div>
   </div>
 </footer>
-<script src="/assets/kitchen.js?v=2.2.0" defer></script>
+<script src="/assets/kitchen.js?v=2.2.1" defer></script>
 </body>
 </html>`;
 }

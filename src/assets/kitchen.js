@@ -10,6 +10,9 @@
 (() => {
   'use strict';
 
+  const EGG_SAFETY_RULE = 'British Lion-marked or Laid in Britain-assured hen eggs may be served runny to most diners, including pregnant people, children and older adults. People who are severely immunocompromised and on medically supervised diets should follow their medical team’s advice. For vulnerable diners, cook unassured hen eggs, including unpasteurised imported eggs, until both white and yolk are firm; use pasteurised egg products where suitable. Always cook duck, goose and quail eggs thoroughly.';
+  const EGG_SAFETY_SOURCE = 'https://www.gov.uk/guidance/advice-on-safe-storage-handling-and-use-of-eggs-for-catering';
+
   const normalize = (s) =>
     String(s || '')
       .normalize('NFD')
@@ -98,7 +101,7 @@
       label: 'Fried / Butter-Basted / Poached / Scrambled Eggs',
       panMin: 2,
       ovenMin: 2,
-      action: 'Cook eggs DEAD LAST (90–120s) in hot bacon fat or foaming butter; set whites opaque with glossy runny British Lion yolks.',
+      action: 'Start eggs last in hot bacon fat or foaming butter. Allow longer than the 90–120 second estimate for firm yolks and check the eggs before serving.',
     },
   };
 
@@ -153,23 +156,21 @@
       serveTime: fmtClock(serveMins),
       totalMinutes,
       holdAdvice,
-      fsaReminder: 'UK FSA Core Check: Pork sausages, Lorne sausage, puddings & reheated bubble-and-squeak must hit 75 °C (167 °F) for 30s or 70 °C (158 °F) for 2 min.',
+      fsaReminder: 'UK FSA Core Check: Pork sausages, Lorne sausage, puddings & reheated bubble-and-squeak must hit 75 °C (167 °F) for 30s or 70 °C (158 °F) for 2 min.' + (selected.some((c) => c.id === 'eggs') ? ` ${EGG_SAFETY_RULE}` : ''),
       timeline: steps,
     };
   }
 
   function checkFsaBreakfastCoreTemp({ item = 'pork-sausage', audience = 'general' } = {}) {
     const key = normalize(item);
-    if (/egg|yolk|poach|scramble|fried/.test(key)) {
-      const vulnerable = /pregnan|elder|child|vulnerab/.test(normalize(audience));
+    if (/egg|yolk|poach|scramble/.test(key)) {
       return {
         item,
-        ukFsaRule: vulnerable
-          ? 'British Lion Mark eggs are FSA-approved safe runny even for pregnant, elderly, or young diners. Non-Lion UK eggs or unpasteurised US eggs MUST be cooked until both white and yolk are solid.'
-          : 'British Lion Mark eggs may be enjoyed with glossy runny yolks and fully set opaque whites. Use pasteurised eggs in the US if serving runny yolks to vulnerable groups.',
-        coreTempC: vulnerable ? 71 : 65,
-        coreTempF: vulnerable ? 160 : 149,
-        authority: 'UK Food Standards Agency (food.gov.uk)',
+        ukFsaRule: EGG_SAFETY_RULE,
+        coreTempC: null,
+        coreTempF: null,
+        authority: 'UK Food Standards Agency',
+        sourceUrl: EGG_SAFETY_SOURCE,
       };
     }
     if (/bubble|squeak|leftover|reheat/.test(key)) {
@@ -326,6 +327,7 @@
       const listEl = root.querySelector('[data-sync-timeline]');
       const totalEl = root.querySelector('[data-sync-total]');
       const holdEl = root.querySelector('[data-sync-hold]');
+      const safetyEl = root.querySelector('[data-sync-safety]');
 
       const compute = () => {
         const items = [...root.querySelectorAll('input[data-sync-item]:checked')].map((el) => el.dataset.syncItem);
@@ -338,6 +340,7 @@
         const res = compute();
         if (totalEl) totalEl.textContent = `${res.totalMinutes} min (Serve at ${res.serveTime})`;
         if (holdEl) holdEl.textContent = res.holdAdvice;
+        if (safetyEl) safetyEl.textContent = res.fsaReminder;
         if (listEl) {
           listEl.innerHTML = res.timeline
             .map(
@@ -361,6 +364,10 @@
       };
 
       root.addEventListener('change', render);
+      root.querySelector('[data-sync-print]')?.addEventListener('click', () => {
+        render();
+        window.print();
+      });
       if (form && form.tagName === 'FORM') {
         form.addEventListener('submit', (ev) => {
           ev.preventDefault();

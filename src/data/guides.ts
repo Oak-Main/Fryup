@@ -1,5 +1,8 @@
 // Canonical Courses, Legacy Categories, 6 Regional Isles Traditions, and Regional Plate Blueprints for Fryup.UK (v2.2.0-gm).
 
+export const EGG_SAFETY_RULE = 'British Lion-marked or Laid in Britain-assured hen eggs may be served runny to most diners, including pregnant people, children and older adults. People who are severely immunocompromised and on medically supervised diets should follow their medical team’s advice. For vulnerable diners, cook unassured hen eggs, including unpasteurised imported eggs, until both white and yolk are firm; use pasteurised egg products where suitable. Always cook duck, goose and quail eggs thoroughly.';
+export const EGG_SAFETY_SOURCE = 'https://www.gov.uk/guidance/advice-on-safe-storage-handling-and-use-of-eggs-for-catering';
+
 export const COURSE_HUBS = [
   {
     slug: 'sausages-bacon-and-puddings',
@@ -283,7 +286,7 @@ export const PAN_SYNC_COMPONENTS = [
     cookMinutes: 2,
     ovenMinutes: 2,
     heat: 'Medium hot bacon fat or foaming butter (LAST)',
-    fsaRule: 'British Lion Mark eggs are FSA-approved runny for all groups; non-Lion/US unpasteurised eggs cook until whites & yolks firm for vulnerable diners.',
+    fsaRule: EGG_SAFETY_RULE + ' The two-minute timer is a cooking estimate; continue cooking as needed for a firm yolk.',
     holdWarm: false,
     defaultChecked: true,
   },
