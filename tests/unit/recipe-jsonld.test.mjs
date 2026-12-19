@@ -21,11 +21,22 @@ function isoMinutes(v) {
 
 // Same extraction the IMP-12 audit uses on built pages: every application/ld+json block must parse.
 function extractJsonLdBlocks(html) {
+  // Index scan rather than a tag regex: an end tag is "</script" followed by
+  // anything up to the next ">", which is how browsers end a script element.
   const blocks = [];
-  const re = /<script\b([^>]*)>([\s\S]*?)<\/script\s*>/gi;
-  let m;
-  while ((m = re.exec(html))) {
-    if (/type\s*=\s*["']?application\/ld\+json["']?/i.test(m[1])) blocks.push(m[2]);
+  const lower = html.toLowerCase();
+  let at = 0;
+  for (;;) {
+    const open = lower.indexOf('<script', at);
+    if (open === -1) break;
+    const openEnd = lower.indexOf('>', open);
+    if (openEnd === -1) break;
+    const close = lower.indexOf('</script', openEnd);
+    if (close === -1) break;
+    const closeEnd = lower.indexOf('>', close);
+    const attrs = html.slice(open + 7, openEnd);
+    if (/type\s*=\s*["']?application\/ld\+json["']?/i.test(attrs)) blocks.push(html.slice(openEnd + 1, close));
+    at = closeEnd === -1 ? lower.length : closeEnd + 1;
   }
   return blocks;
 }
