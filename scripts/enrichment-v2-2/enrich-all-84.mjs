@@ -487,13 +487,13 @@ function enrichSingleRecipe(file, indexOneBased) {
     requiresPorkCoreTemp: hasPork || isBubble,
     requiresEggGuidance: hasEgg,
     requiresReheatRule: isBubble,
-    coreTempRule: isBubble
+    coreTempRule: [(isBubble
       ? 'UK FSA Leftover Reheating Rule: Reheat bubble-and-squeak until steaming hot throughout, verifying the centre holds 75 °C (167 °F) for 30 seconds on a clean digital probe.'
       : hasPork
         ? 'UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.'
         : hasEgg
-          ? `UK FSA Egg Standard: ${EGG_SAFETY_RULE}`
-          : 'UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.',
+          ? ''
+          : 'UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.'), hasEgg ? EGG_SAFETY_RULE : ''].filter(Boolean).join(' '),
     storageAndReheatRule: isBubble
       ? 'Use cooked potato and cabbage mix within 2 days of originally cooking, stored at <=5 °C (41 °F). Reheat the cakes or disc only once to 75 °C (167 °F) for 30 seconds and never reheat them a second time.'
       : 'Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh.',
@@ -506,10 +506,6 @@ function enrichSingleRecipe(file, indexOneBased) {
       .filter((it) => it && it.line && !/^\d+\s+cakes\s+serve/i.test(it.line.trim()))
       .map((it) => parseIngredientLine(it.line)),
   })).filter((g) => g.items.length > 0);
-
-  if (hasEgg && ingredients.some((group) => group.items.some((item) => /\beggs?\b/i.test(item.item))) && !fsaSafety.coreTempRule.includes(EGG_SAFETY_RULE)) {
-    fsaSafety.coreTempRule += ` UK FSA Egg Standard: ${EGG_SAFETY_RULE}`;
-  }
 
   // Parse steps with sensory cues + UK FSA safety checks
   const steps = (pkt.methodSteps || []).map((st, idx) => {
@@ -762,7 +758,7 @@ function enrichSingleRecipe(file, indexOneBased) {
       attributionText: '',
     },
     datePublished: '2026-07-27',
-    dateModified: '2026-12-14',
+    dateModified: hasEgg ? '2026-12-19' : '2026-12-14',
   };
 
   // Validate immediately via strict Zod + anti-slop

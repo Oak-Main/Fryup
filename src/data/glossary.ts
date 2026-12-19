@@ -1,8 +1,6 @@
 // Canonical 54-Term British & Irish Isles Breakfast & Charcuterie Glossary (Fryup.UK v2.2.0-gm).
 // Powers /glossary/, /glossary.md, DefinedTermSet JSON-LD, and WebMCP Tool #8 (define_british_breakfast_term).
 
-import { EGG_SAFETY_RULE } from './guides.ts';
-
 export const GLOSSARY_CATEGORIES = [
   { id: 'techniques', label: 'Pan Physics & Timing' },
   { id: 'meats-and-puddings', label: 'Sausages, Bacon & Puddings' },
@@ -516,11 +514,12 @@ export const GLOSSARY_TERMS = [
   {
     slug: 'british-lion-mark-eggs',
     termEn: 'British Lion Mark Eggs',
-    termLocal: 'FSA-Approved Runny-Yolk Standard',
+    termLocal: 'UK Hen Egg Assurance Scheme',
     category: 'caff-culture-and-safety',
     pronunciationEn: '[BRIT-ish LY-un mark egz]',
-    definition: EGG_SAFETY_RULE,
-    expatTakeaway: 'Cook unassured hen eggs and eggs from other species thoroughly. For severely immunocompromised diners, follow the prescribed diet and healthcare team’s advice.',
+    definition:
+      'The FSA permits runny hen eggs from the British Lion or Laid in Britain schemes for most diners, including pregnant people, children and older adults. People with severe immune suppression who need a medically supervised diet should follow their medical team’s advice.',
+    expatTakeaway: 'If egg assurance is uncertain, cook whites and yolks firm for vulnerable diners; pasteurised egg products can be used in suitable lightly cooked dishes. Always cook non-hen eggs thoroughly.',
     relatedRecipeSlugs: ['crispy-edged-fried-eggs', 'foolproof-poached-eggs', 'soft-scrambled-eggs'],
   },
   {

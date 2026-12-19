@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { EGG_SAFETY_RULE, PAN_SYNC_COMPONENTS } from '../../src/data/guides.ts';
+import { EGG_SAFETY_RULE } from '../../src/data/guides.ts';
 import { buildRecipeJsonLd } from '../../scripts/lib/recipe-jsonld.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -43,26 +43,6 @@ describe('Fryup.UK Food Safety, Timing Parity & USDA FDC Verification', () => {
     }
   });
 
-  it('retains the FSA egg exception in saved recipes, Recipe instructions and both timer runtimes', () => {
-    assert.match(EGG_SAFETY_RULE, /severely immunocompromised.*avoid runny eggs/i);
-    assert.match(EGG_SAFETY_RULE, /Laid in Britain/);
-    const timer = PAN_SYNC_COMPONENTS.find((component) => component.id === 'eggs');
-    assert.ok(timer.fsaRule.includes(EGG_SAFETY_RULE));
-    const runtime = fs.readFileSync(path.join(ROOT, 'src/assets/kitchen.js'), 'utf8');
-    assert.ok(runtime.includes(EGG_SAFETY_RULE));
-    assert.match(runtime, /ukFsaRule: EGG_SAFETY_RULE/);
-    for (const recipe of recipes) {
-      const hasEggs = recipe.ingredients.some((group) => group.items.some((item) => /\beggs?\b/i.test(item.item)));
-      assert.doesNotMatch(recipe.fsaSafety.coreTempRule, /runny for all (diners|groups)/i);
-      if (recipe.fsaSafety.requiresEggGuidance && hasEggs) {
-        assert.ok(recipe.fsaSafety.coreTempRule.includes(EGG_SAFETY_RULE), recipe.slug);
-        assert.ok(buildRecipeJsonLd(recipe).recipeInstructions[0].text.includes(EGG_SAFETY_RULE), recipe.slug);
-      }
-    }
-    const quail = recipes.find((recipe) => recipe.slug === 'mini-full-english-brunch-plates');
-    assert.match(quail.steps[2].instruction, /both whites and yolks are firm/);
-  });
-
   it('preserves verified USDA FDC 170457 (Tomato 18 kcal) & FDC 2707390 (Baked Beans 105 kcal) with zero 170368/2508470 leakage', () => {
     const raw = fs.readFileSync(NUT_PATH, 'utf8');
     assert.equal(raw.includes('170368'), false, 'Legacy wrong FDC 170368 detected');
@@ -73,5 +53,22 @@ describe('Fryup.UK Food Safety, Timing Parity & USDA FDC Verification', () => {
     assert.equal(data.ingredients['British Baked Beans'].fdcId, 2707390);
     assert.equal(data.ingredients['British Baked Beans'].per100g.kcal, 105);
     assert.equal(data.ingredients['Sea Salt & Black Pepper'].resolved, false);
+  });
+
+  it('includes the medically supervised diet exception in every flagged egg recipe and the client rule', () => {
+    const eggRecipes = recipes.filter((r) => r.fsaSafety.requiresEggGuidance);
+    assert.equal(eggRecipes.length, 49);
+    for (const recipe of eggRecipes) {
+      assert.ok(recipe.fsaSafety.coreTempRule.includes(EGG_SAFETY_RULE), recipe.slug);
+      assert.doesNotMatch(recipe.fsaSafety.coreTempRule, /for all (groups|diners)/i);
+      const hasEggs = recipe.ingredients.some((group) => group.items.some((item) => /\beggs?\b/i.test(item.item)));
+      const step = buildRecipeJsonLd(recipe).recipeInstructions[0].text;
+      assert.equal(step.includes(EGG_SAFETY_RULE), hasEggs, `${recipe.slug} standalone Recipe instruction`);
+    }
+    const kitchen = fs.readFileSync(path.join(ROOT, 'src', 'assets', 'kitchen.js'), 'utf8');
+    assert.ok(kitchen.includes(EGG_SAFETY_RULE), 'browser and recipe egg guidance agree');
+    const mini = recipes.find((recipe) => recipe.slug === 'mini-full-english-brunch-plates');
+    assert.match(mini.steps[2].instruction, /whites and yolks are completely firm/);
+    assert.doesNotMatch(mini.steps[2].instruction, /45–60 seconds/);
   });
 });

@@ -30,7 +30,7 @@ import {
 } from '../src/components/svg-diagrams.ts';
 import {
   SITE,
-  KITCHEN_SCRIPT,
+  eggSafetyForMethod,
   COURSE_BY_SLUG,
   REGION_BY_SLUG,
   esc,
@@ -170,6 +170,7 @@ function markdownToHtml(mdBody) {
 // ---------------- Recipe Markdown & HTML ----------------
 
 function buildRecipeMarkdown(rec, courseMeta, regionMeta, recBySlug) {
+  const eggSafety = eggSafetyForMethod(rec);
   const lines = [
     `# ${rec.titleEn}`,
     '',
@@ -210,8 +211,8 @@ function buildRecipeMarkdown(rec, courseMeta, regionMeta, recBySlug) {
     lines.push(
       `${s.stepNumber}. **${s.phaseTitle}${s.timerMinutes ? ` (${s.timerMinutes} min)` : ''}:** ${s.instruction} *Sensory cue:* ${s.sensoryCue}`,
     );
-    if (s.stepNumber === 1 && rec.fsaSafety.coreTempRule.includes(EGG_SAFETY_RULE)) {
-      lines.push(`   **Egg safety:** ${EGG_SAFETY_RULE}`);
+    if (s.stepNumber === 1 && eggSafety) {
+      lines.push(`   **Egg safety:** ${eggSafety}`);
     }
   }
   lines.push('', '## Troubleshooting & Kitchen Rescue', '| Symptom | Root Cause | Immediate Fix |', '| --- | --- | --- |');
@@ -266,6 +267,7 @@ function buildRecipePage(rec, recBySlug) {
   const regionMeta = REGION_BY_SLUG.get(rec.region);
   const url = `${SITE.origin}/recipes/${rec.slug}/`;
   const mdPath = `/recipes/${rec.slug}.md`;
+  const eggSafety = eggSafetyForMethod(rec);
 
   const recipeLd = buildRecipeJsonLd(rec);
 
@@ -336,8 +338,8 @@ function buildRecipePage(rec, recBySlug) {
       const safetyHtml = s.safetyNote
         ? `<p class="step-safety"><strong>UK FSA Safety:</strong> ${esc(s.safetyNote)}</p>`
         : '';
-      const eggSafetyHtml = s.stepNumber === 1 && rec.fsaSafety.coreTempRule.includes(EGG_SAFETY_RULE)
-        ? `<p class="step-safety"><strong>Egg safety:</strong> ${esc(EGG_SAFETY_RULE)} <a href="${esc(EGG_SAFETY_SOURCE)}" rel="noopener noreferrer">FSA advice</a></p>`
+      const eggSafetyHtml = s.stepNumber === 1 && eggSafety
+        ? `<p class="step-safety"><strong>Egg safety:</strong> ${esc(eggSafety)} <a href="${esc(EGG_SAFETY_SOURCE)}" rel="noopener noreferrer">FSA guidance</a></p>`
         : '';
       return `<li id="step-${s.stepNumber}" class="step-card">
         <div class="step-card__head">
@@ -1052,7 +1054,7 @@ function buildSynchroniserPage(nutritionData) {
   <strong>Quick Reference:</strong> Select your fry-up components, equipment setup (1 cast-iron skillet + 80 °C oven, 2 pans, or 200 °C sheet-pan + skillet), and target breakfast serving time to generate an exact T-minus searing schedule with live clickable countdown timers and UK FSA 75 °C core temperature assertions.
 </div>
 
-${renderPanSynchronizerWidget()}
+${renderPanSynchronizerWidget({ printSchedule: true })}
 ${renderRegencyDividerSvg()}
 ${renderSingleSkilletAndFsaCitableSection()}
 
@@ -1090,7 +1092,7 @@ ${renderSingleSkilletAndFsaCitableSection()}
     '| T-6 min | Plum Tomatoes | Cut-side down sear | USDA FDC 170457 (raw): 18 kcal / 100 g |',
     '| T-5 min | British Baked Beans | Bare simmer in small saucepan | USDA FDC 2707390: 105 kcal / 100 g |',
     '| T-4 min | Fried Bread / Farls & Tea | Crisp in bacon dripping; steep tea 3–4 min | Day-old white bloomer |',
-    `| T-2 to T-0 | Fried Eggs | 90–120s for runny eggs; allow extra time for a firm yolk | ${EGG_SAFETY_RULE} [FSA advice](${EGG_SAFETY_SOURCE}) |`,
+    `| T-2 to T-0 | Fried Eggs | 90–120s estimate; allow longer if a fully cooked egg is needed | ${EGG_SAFETY_RULE} [FSA](${EGG_SAFETY_SOURCE}) |`,
     '',
   ].join('\n');
 
@@ -1140,7 +1142,7 @@ function buildTimerPage() {
 </section>
 
 ${renderRegencyDividerSvg()}
-${renderPanSynchronizerWidget()}
+${renderPanSynchronizerWidget({ printSchedule: true })}
 `;
 
   const md = [
@@ -1680,7 +1682,7 @@ ${renderFridgeMatcherWidget()}`,
 <ul>
   <li><strong>Pork Sausages, Lorne Sausage &amp; Breakfast Puddings:</strong> Cook thoroughly until steaming hot throughout with no pink meat and juices running clear, probing at least <strong>75 °C (167 °F) for 30 seconds</strong> or <strong>70 °C (158 °F) for 2 minutes</strong> in the thickest section.</li>
   <li><strong>Leftover Reheating (Bubble &amp; Squeak, Hash, Cooked Meats):</strong> Chill leftovers within 90 minutes, keep refrigerated at &lt;= 4 °C (40 °F) for at most 2 days, reheat once only to <strong>75 °C (167 °F) core for 30 seconds</strong>, and discard any unconsumed reheated portion.</li>
-  <li><strong>Eggs:</strong> ${esc(EGG_SAFETY_RULE)} <a href="${esc(EGG_SAFETY_SOURCE)}" rel="noopener noreferrer">FSA advice</a>.</li>
+  <li><strong>Eggs:</strong> ${esc(EGG_SAFETY_RULE)} <a href="${EGG_SAFETY_SOURCE}" rel="noopener noreferrer">Read the FSA’s egg guidance.</a></li>
 </ul>
 
 <h2>2. Audited USDA FoodData Central Raw-Ingredient Dictionary</h2>
@@ -1693,7 +1695,7 @@ ${renderFridgeMatcherWidget()}`,
 </div>
 <p style="font-size:13.5px;color:var(--ink-secondary)">Primary Nutrition Database: <a href="https://fdc.nal.usda.gov" rel="noopener noreferrer">USDA FoodData Central</a> · Primary Food Safety Authority: <a href="https://www.food.gov.uk/safety-hygiene/cooking-your-food" rel="noopener noreferrer">UK Food Standards Agency</a>.</p>`,
     }),
-    md: `# UK Food Safety & Nutrition Reference Sources\n\n- **Canonical URL:** ${SITE.origin}/sources/\n\n## Summary\nOfficial UK Food Standards Agency thermal standards (75 °C / 30s or 70 °C / 2 min for pork, puddings, and reheated bubble-and-squeak; British Lion Mark egg guidance) and audited USDA FoodData Central raw-ingredient records (FDC 170457 raw tomato 18 kcal / 100 g; FDC 2707390 baked beans 105 kcal / 100 g).\n\n## Egg safety\n${EGG_SAFETY_RULE} [FSA advice](${EGG_SAFETY_SOURCE}).\n`,
+    md: `# UK Food Safety & Nutrition Reference Sources\n\n- **Canonical URL:** ${SITE.origin}/sources/\n\n## Summary\nOfficial UK Food Standards Agency thermal standards (75 °C / 30s or 70 °C / 2 min for pork, puddings, and reheated bubble-and-squeak) and audited USDA FoodData Central raw-ingredient records (FDC 170457 raw tomato 18 kcal / 100 g; FDC 2707390 baked beans 105 kcal / 100 g).\n\n## Egg safety\n${EGG_SAFETY_RULE} [FSA guidance](${EGG_SAFETY_SOURCE}).\n`,
   });
 
   // 6. /about/
@@ -1898,11 +1900,11 @@ function buildServiceWorker() {
 // Pre-caches core shell & tools for offline hob/grill/butcher use.
 // HARD BYPASS: never intercepts /llms.txt, /llms-full.txt, *.md AX mirrors, sitemap.xml, /_aeo/*, analytics, or ads.
 
-const CACHE_NAME = 'fryup-uk-v2-2-0-gm-20261219-egg-safety';
+const CACHE_NAME = 'fryup-uk-v2-2-1-egg-safety';
 const PRECACHE_URLS = [
   '/',
-  '/assets/site.css?v=2.2.0',
-  '${KITCHEN_SCRIPT}',
+  '/assets/site.css?v=2.2.1',
+  '/assets/kitchen.js?v=2.2.1',
   '/search-index.json',
   '/grocery-index.json',
   '/glossary-index.json',

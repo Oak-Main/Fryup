@@ -611,6 +611,9 @@ dialog::backdrop { background: rgba(20, 18, 16, 0.65); }
 /* Dual Print Mode: 1-Page Recipe Card OR 1-Page Aisle Grocery Checklist */
 @media print {
   .site-header, .site-footer, .action-strip, .timer-bar, .speak-btn, .ad-slot, .ponto-strip, .micro-tool, .regency-divider, .drawer-backdrop, dialog, .crumbs { display: none !important; }
+  .micro-tool[data-print-schedule] { display: block !important; }
+  [data-print-schedule] form, [data-print-schedule] button { display: none !important; }
+  [data-print-schedule] .sync-step { break-inside: avoid; }
   body { background: #fff !important; color: #000 !important; font-size: 11pt; line-height: 1.4; }
   .kitchen-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 16pt; }
   .ingredients-panel { position: static; border: 1pt solid #999; padding: 10pt; }

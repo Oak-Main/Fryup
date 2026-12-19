@@ -2,8 +2,7 @@
 // Every field maps from data the recipe already holds in src/data/recipes/<slug>.json; nothing is estimated or invented.
 
 import { formatIsoDuration } from '../../src/schemas/recipe.ts';
-import { EGG_SAFETY_RULE } from '../../src/data/guides.ts';
-import { COURSE_BY_SLUG, REGION_BY_SLUG, SITE, fmtDualIngredient } from './templates.mjs';
+import { COURSE_BY_SLUG, REGION_BY_SLUG, SITE, fmtDualIngredient, eggSafetyForMethod } from './templates.mjs';
 
 export function buildRecipeIngredientLines(rec) {
   return rec.ingredients.flatMap((g) =>
@@ -15,6 +14,7 @@ export function buildRecipeJsonLd(rec) {
   const courseMeta = COURSE_BY_SLUG.get(rec.course);
   const regionMeta = REGION_BY_SLUG.get(rec.region);
   const url = `${SITE.origin}/recipes/${rec.slug}/`;
+  const eggSafety = eggSafetyForMethod(rec);
 
   // Strict JSON-LD Timing Parity: prepTime includes passiveMinutes so prep + cook === total to the exact minute!
   // Zero fabricated AggregateRating, ratingValue, reviewCount, or estimated per-plate nutrition.
@@ -48,7 +48,7 @@ export function buildRecipeJsonLd(rec) {
       '@type': 'HowToStep',
       position: s.stepNumber,
       name: s.phaseTitle,
-      text: `${s.instruction} Visual/sensory cue: ${s.sensoryCue}${s.stepNumber === 1 && rec.fsaSafety.coreTempRule.includes(EGG_SAFETY_RULE) ? ` Egg safety: ${EGG_SAFETY_RULE}` : ''}`,
+      text: `${s.instruction} Visual/sensory cue: ${s.sensoryCue}${s.stepNumber === 1 && eggSafety ? ` Egg safety: ${eggSafety}` : ''}`,
       url: `${url}#step-${s.stepNumber}`,
     })),
     mainEntityOfPage: url,

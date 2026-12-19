@@ -1,7 +1,7 @@
 // Canonical Courses, Legacy Categories, 6 Regional Isles Traditions, and Regional Plate Blueprints for Fryup.UK (v2.2.0-gm).
 
-export const EGG_SAFETY_RULE = 'Most diners, including young children, pregnant people and those aged 65 or over, may eat runny UK hen eggs with the British Lion mark or Laid in Britain assurance. Severely immunocompromised diners on a prescribed diet should avoid runny eggs and follow their healthcare team’s advice. Cook other eggs until both white and yolk are firm.';
-export const EGG_SAFETY_SOURCE = 'https://www.food.gov.uk/print/pdf/node/4286#page=3';
+export const EGG_SAFETY_RULE = 'British Lion-marked or Laid in Britain-assured hen eggs may be served runny to most diners, including pregnant people, children and older adults. People who are severely immunocompromised and on medically supervised diets should follow their medical team’s advice. For vulnerable diners, cook unassured hen eggs, including unpasteurised imported eggs, until both white and yolk are firm; use pasteurised egg products where suitable. Always cook duck, goose and quail eggs thoroughly.';
+export const EGG_SAFETY_SOURCE = 'https://www.gov.uk/guidance/advice-on-safe-storage-handling-and-use-of-eggs-for-catering';
 
 export const COURSE_HUBS = [
   {
@@ -286,7 +286,7 @@ export const PAN_SYNC_COMPONENTS = [
     cookMinutes: 2,
     ovenMinutes: 2,
     heat: 'Medium hot bacon fat or foaming butter (LAST)',
-    fsaRule: `The two-minute timer is for runny eggs; allow extra time for firm yolks. ${EGG_SAFETY_RULE}`,
+    fsaRule: EGG_SAFETY_RULE + ' The two-minute timer is a cooking estimate; continue cooking as needed for a firm yolk.',
     holdWarm: false,
     defaultChecked: true,
   },

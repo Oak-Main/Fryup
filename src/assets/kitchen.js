@@ -10,7 +10,8 @@
 (() => {
   'use strict';
 
-  const EGG_SAFETY_RULE = 'Most diners, including young children, pregnant people and those aged 65 or over, may eat runny UK hen eggs with the British Lion mark or Laid in Britain assurance. Severely immunocompromised diners on a prescribed diet should avoid runny eggs and follow their healthcare team’s advice. Cook other eggs until both white and yolk are firm.';
+  const EGG_SAFETY_RULE = 'British Lion-marked or Laid in Britain-assured hen eggs may be served runny to most diners, including pregnant people, children and older adults. People who are severely immunocompromised and on medically supervised diets should follow their medical team’s advice. For vulnerable diners, cook unassured hen eggs, including unpasteurised imported eggs, until both white and yolk are firm; use pasteurised egg products where suitable. Always cook duck, goose and quail eggs thoroughly.';
+  const EGG_SAFETY_SOURCE = 'https://www.gov.uk/guidance/advice-on-safe-storage-handling-and-use-of-eggs-for-catering';
 
   const normalize = (s) =>
     String(s || '')
@@ -100,7 +101,7 @@
       label: 'Fried / Butter-Basted / Poached / Scrambled Eggs',
       panMin: 2,
       ovenMin: 2,
-      action: `Cook eggs last in hot bacon fat or foaming butter. The 90–120s timer is for runny eggs; allow extra time for firm yolks. ${EGG_SAFETY_RULE}`,
+      action: 'Start eggs last in hot bacon fat or foaming butter. Allow longer than the 90–120 second estimate for firm yolks and check the eggs before serving.',
     },
   };
 
@@ -155,20 +156,21 @@
       serveTime: fmtClock(serveMins),
       totalMinutes,
       holdAdvice,
-      fsaReminder: 'UK FSA Core Check: Pork sausages, Lorne sausage, puddings & reheated bubble-and-squeak must hit 75 °C (167 °F) for 30s or 70 °C (158 °F) for 2 min.',
+      fsaReminder: 'UK FSA Core Check: Pork sausages, Lorne sausage, puddings & reheated bubble-and-squeak must hit 75 °C (167 °F) for 30s or 70 °C (158 °F) for 2 min.' + (selected.some((c) => c.id === 'eggs') ? ` ${EGG_SAFETY_RULE}` : ''),
       timeline: steps,
     };
   }
 
-  function checkFsaBreakfastCoreTemp({ item = 'pork-sausage' } = {}) {
+  function checkFsaBreakfastCoreTemp({ item = 'pork-sausage', audience = 'general' } = {}) {
     const key = normalize(item);
-    if (/egg|yolk|poach|scramble|fried/.test(key)) {
+    if (/egg|yolk|poach|scramble/.test(key)) {
       return {
         item,
         ukFsaRule: EGG_SAFETY_RULE,
         coreTempC: null,
         coreTempF: null,
-        authority: 'UK Food Standards Agency (food.gov.uk)',
+        authority: 'UK Food Standards Agency',
+        sourceUrl: EGG_SAFETY_SOURCE,
       };
     }
     if (/bubble|squeak|leftover|reheat/.test(key)) {
@@ -325,6 +327,7 @@
       const listEl = root.querySelector('[data-sync-timeline]');
       const totalEl = root.querySelector('[data-sync-total]');
       const holdEl = root.querySelector('[data-sync-hold]');
+      const safetyEl = root.querySelector('[data-sync-safety]');
 
       const compute = () => {
         const items = [...root.querySelectorAll('input[data-sync-item]:checked')].map((el) => el.dataset.syncItem);
@@ -337,6 +340,7 @@
         const res = compute();
         if (totalEl) totalEl.textContent = `${res.totalMinutes} min (Serve at ${res.serveTime})`;
         if (holdEl) holdEl.textContent = res.holdAdvice;
+        if (safetyEl) safetyEl.textContent = res.fsaReminder;
         if (listEl) {
           listEl.innerHTML = res.timeline
             .map(
@@ -360,6 +364,10 @@
       };
 
       root.addEventListener('change', render);
+      root.querySelector('[data-sync-print]')?.addEventListener('click', () => {
+        render();
+        window.print();
+      });
       if (form && form.tagName === 'FORM') {
         form.addEventListener('submit', (ev) => {
           ev.preventDefault();

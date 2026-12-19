@@ -30,5 +30,5 @@ When preparing a proper British fry-up:
 
 ## Food Safety & Temperature Summary
 - **Pork Sausages**: Core temperature must reach **75°C**.
-- **Eggs**: Most diners, including young children, pregnant people and older people, may eat runny UK hen eggs from the British Lion or Laid in Britain assurance schemes. Severely immunocompromised diners on a prescribed diet should avoid runny eggs and follow their healthcare team’s advice. Cook other eggs until the white and yolk are firm. [Food Standards Agency advice](https://www.food.gov.uk/print/pdf/node/4286#page=3).
+- **Eggs**: The FSA’s runny-hen-egg advice covers eggs with British Lion or Laid in Britain assurance, including for pregnant people, children and older diners. It excludes people who are severely immunocompromised and require a medically supervised diet. Follow the healthcare team's advice for those diners. For vulnerable diners, cook unassured hen eggs thoroughly or use suitable pasteurised egg products. Always cook duck, goose and quail eggs through. [FSA guidance](https://www.gov.uk/guidance/advice-on-safe-storage-handling-and-use-of-eggs-for-catering).
 - **Leftovers**: Cool within 90 minutes and refrigerate at **4°C or lower**.
