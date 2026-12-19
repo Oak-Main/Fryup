@@ -233,7 +233,7 @@
     "requiresPorkCoreTemp": true,
     "requiresEggGuidance": true,
     "requiresReheatRule": false,
-    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.",
+    "coreTempRule": "UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes. UK FSA Egg Standard: Most diners, including young children, pregnant people and those aged 65 or over, may eat runny UK hen eggs with the British Lion mark or Laid in Britain assurance. Severely immunocompromised diners on a prescribed diet should avoid runny eggs and follow their healthcare team’s advice. Cook other eggs until both white and yolk are firm.",
     "storageAndReheatRule": "Chill cooked leftovers within 2 hours, store sealed at <=5 °C (41 °F) for up to 48 hours, reheat steaming hot to 75 °C (167 °F) for 30 seconds once only, and eat fried or poached eggs fresh."
   },
   "plateSystem": {
@@ -310,5 +310,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-14"
+  "dateModified": "2026-12-19"
 }

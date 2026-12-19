@@ -1,6 +1,8 @@
 // Canonical 54-Term British & Irish Isles Breakfast & Charcuterie Glossary (Fryup.UK v2.2.0-gm).
 // Powers /glossary/, /glossary.md, DefinedTermSet JSON-LD, and WebMCP Tool #8 (define_british_breakfast_term).
 
+import { EGG_SAFETY_RULE } from './guides.ts';
+
 export const GLOSSARY_CATEGORIES = [
   { id: 'techniques', label: 'Pan Physics & Timing' },
   { id: 'meats-and-puddings', label: 'Sausages, Bacon & Puddings' },
@@ -517,9 +519,8 @@ export const GLOSSARY_TERMS = [
     termLocal: 'FSA-Approved Runny-Yolk Standard',
     category: 'caff-culture-and-safety',
     pronunciationEn: '[BRIT-ish LY-un mark egz]',
-    definition:
-      'Eggs stamped with the red British Lion quality mark come from hens vaccinated against Salmonella under strict UK traceability codes. The UK FSA advises British Lion eggs are safe to eat runny even for pregnant people, young children, and older diners.',
-    expatTakeaway: 'Outside the UK, use pasteurised shell eggs for runny yolks when serving vulnerable groups, or cook yolks completely firm.',
+    definition: EGG_SAFETY_RULE,
+    expatTakeaway: 'Cook unassured hen eggs and eggs from other species thoroughly. For severely immunocompromised diners, follow the prescribed diet and healthcare team’s advice.',
     relatedRecipeSlugs: ['crispy-edged-fried-eggs', 'foolproof-poached-eggs', 'soft-scrambled-eggs'],
   },
   {

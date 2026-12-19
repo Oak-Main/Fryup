@@ -1,5 +1,8 @@
 // Canonical Courses, Legacy Categories, 6 Regional Isles Traditions, and Regional Plate Blueprints for Fryup.UK (v2.2.0-gm).
 
+export const EGG_SAFETY_RULE = 'Most diners, including young children, pregnant people and those aged 65 or over, may eat runny UK hen eggs with the British Lion mark or Laid in Britain assurance. Severely immunocompromised diners on a prescribed diet should avoid runny eggs and follow their healthcare team’s advice. Cook other eggs until both white and yolk are firm.';
+export const EGG_SAFETY_SOURCE = 'https://www.food.gov.uk/print/pdf/node/4286#page=3';
+
 export const COURSE_HUBS = [
   {
     slug: 'sausages-bacon-and-puddings',
@@ -283,7 +286,7 @@ export const PAN_SYNC_COMPONENTS = [
     cookMinutes: 2,
     ovenMinutes: 2,
     heat: 'Medium hot bacon fat or foaming butter (LAST)',
-    fsaRule: 'British Lion Mark eggs are FSA-approved runny for all groups; non-Lion/US unpasteurised eggs cook until whites & yolks firm for vulnerable diners.',
+    fsaRule: `The two-minute timer is for runny eggs; allow extra time for firm yolks. ${EGG_SAFETY_RULE}`,
     holdWarm: false,
     defaultChecked: true,
   },

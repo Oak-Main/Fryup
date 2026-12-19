@@ -10,6 +10,8 @@
 (() => {
   'use strict';
 
+  const EGG_SAFETY_RULE = 'Most diners, including young children, pregnant people and those aged 65 or over, may eat runny UK hen eggs with the British Lion mark or Laid in Britain assurance. Severely immunocompromised diners on a prescribed diet should avoid runny eggs and follow their healthcare team’s advice. Cook other eggs until both white and yolk are firm.';
+
   const normalize = (s) =>
     String(s || '')
       .normalize('NFD')
@@ -98,7 +100,7 @@
       label: 'Fried / Butter-Basted / Poached / Scrambled Eggs',
       panMin: 2,
       ovenMin: 2,
-      action: 'Cook eggs DEAD LAST (90–120s) in hot bacon fat or foaming butter; set whites opaque with glossy runny British Lion yolks.',
+      action: `Cook eggs last in hot bacon fat or foaming butter. The 90–120s timer is for runny eggs; allow extra time for firm yolks. ${EGG_SAFETY_RULE}`,
     },
   };
 
@@ -158,17 +160,14 @@
     };
   }
 
-  function checkFsaBreakfastCoreTemp({ item = 'pork-sausage', audience = 'general' } = {}) {
+  function checkFsaBreakfastCoreTemp({ item = 'pork-sausage' } = {}) {
     const key = normalize(item);
     if (/egg|yolk|poach|scramble|fried/.test(key)) {
-      const vulnerable = /pregnan|elder|child|vulnerab/.test(normalize(audience));
       return {
         item,
-        ukFsaRule: vulnerable
-          ? 'British Lion Mark eggs are FSA-approved safe runny even for pregnant, elderly, or young diners. Non-Lion UK eggs or unpasteurised US eggs MUST be cooked until both white and yolk are solid.'
-          : 'British Lion Mark eggs may be enjoyed with glossy runny yolks and fully set opaque whites. Use pasteurised eggs in the US if serving runny yolks to vulnerable groups.',
-        coreTempC: vulnerable ? 71 : 65,
-        coreTempF: vulnerable ? 160 : 149,
+        ukFsaRule: EGG_SAFETY_RULE,
+        coreTempC: null,
+        coreTempF: null,
         authority: 'UK Food Standards Agency (food.gov.uk)',
       };
     }

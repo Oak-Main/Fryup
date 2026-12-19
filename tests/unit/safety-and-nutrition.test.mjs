@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { EGG_SAFETY_RULE, PAN_SYNC_COMPONENTS } from '../../src/data/guides.ts';
+import { buildRecipeJsonLd } from '../../scripts/lib/recipe-jsonld.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..', '..');
@@ -39,6 +41,26 @@ describe('Fryup.UK Food Safety, Timing Parity & USDA FDC Verification', () => {
       assert.match(r.fsaSafety.storageAndReheatRule, /within 2 days of originally cooking/i, `${slug} 2-day rule`);
       assert.match(r.fsaSafety.storageAndReheatRule, /only once/i, `${slug} reheat-once rule`);
     }
+  });
+
+  it('retains the FSA egg exception in saved recipes, Recipe instructions and both timer runtimes', () => {
+    assert.match(EGG_SAFETY_RULE, /severely immunocompromised.*avoid runny eggs/i);
+    assert.match(EGG_SAFETY_RULE, /Laid in Britain/);
+    const timer = PAN_SYNC_COMPONENTS.find((component) => component.id === 'eggs');
+    assert.ok(timer.fsaRule.includes(EGG_SAFETY_RULE));
+    const runtime = fs.readFileSync(path.join(ROOT, 'src/assets/kitchen.js'), 'utf8');
+    assert.ok(runtime.includes(EGG_SAFETY_RULE));
+    assert.match(runtime, /ukFsaRule: EGG_SAFETY_RULE/);
+    for (const recipe of recipes) {
+      const hasEggs = recipe.ingredients.some((group) => group.items.some((item) => /\beggs?\b/i.test(item.item)));
+      assert.doesNotMatch(recipe.fsaSafety.coreTempRule, /runny for all (diners|groups)/i);
+      if (recipe.fsaSafety.requiresEggGuidance && hasEggs) {
+        assert.ok(recipe.fsaSafety.coreTempRule.includes(EGG_SAFETY_RULE), recipe.slug);
+        assert.ok(buildRecipeJsonLd(recipe).recipeInstructions[0].text.includes(EGG_SAFETY_RULE), recipe.slug);
+      }
+    }
+    const quail = recipes.find((recipe) => recipe.slug === 'mini-full-english-brunch-plates');
+    assert.match(quail.steps[2].instruction, /both whites and yolks are firm/);
   });
 
   it('preserves verified USDA FDC 170457 (Tomato 18 kcal) & FDC 2707390 (Baked Beans 105 kcal) with zero 170368/2508470 leakage', () => {

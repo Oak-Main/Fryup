@@ -3,7 +3,7 @@ title: "Fried, Scrambled, Poached, or Basted: Eggs for a Fry-Up"
 description: "Choosing and perfecting the ideal egg preparation to complement your breakfast plate."
 author: "Fryup.UK Editorial Kitchen"
 datePublished: "2026-07-27"
-dateModified: "2026-07-27"
+dateModified: "2026-12-19"
 heroImage: "/images/recipes/fried-scrambled-poached-or-basted-eggs-for-a-fry-up.jpg"
 imageAlt: "Photorealistic editorial photograph illustrating Fried, Scrambled, Poached, or Basted: Eggs for a Fry-Up."
 category: "Technique & Timing"
@@ -30,4 +30,5 @@ When preparing a proper British fry-up:
 
 ## Food Safety & Temperature Summary
 - **Pork Sausages**: Core temperature must reach **75°C**.
+- **Eggs**: Most diners, including young children, pregnant people and older people, may eat runny UK hen eggs from the British Lion or Laid in Britain assurance schemes. Severely immunocompromised diners on a prescribed diet should avoid runny eggs and follow their healthcare team’s advice. Cook other eggs until the white and yolk are firm. [Food Standards Agency advice](https://www.food.gov.uk/print/pdf/node/4286#page=3).
 - **Leftovers**: Cool within 90 minutes and refrigerate at **4°C or lower**.

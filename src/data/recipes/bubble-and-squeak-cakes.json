@@ -232,7 +232,7 @@
     "requiresPorkCoreTemp": true,
     "requiresEggGuidance": true,
     "requiresReheatRule": true,
-    "coreTempRule": "UK FSA Leftover Reheating Rule: Reheat bubble-and-squeak until steaming hot throughout, verifying the centre holds 75 °C (167 °F) for 30 seconds on a clean digital probe.",
+    "coreTempRule": "UK FSA Leftover Reheating Rule: Reheat bubble-and-squeak until steaming hot throughout, verifying the centre holds 75 °C (167 °F) for 30 seconds on a clean digital probe. UK FSA Egg Standard: Most diners, including young children, pregnant people and those aged 65 or over, may eat runny UK hen eggs with the British Lion mark or Laid in Britain assurance. Severely immunocompromised diners on a prescribed diet should avoid runny eggs and follow their healthcare team’s advice. Cook other eggs until both white and yolk are firm.",
     "storageAndReheatRule": "Use cooked potato and cabbage mix within 2 days of originally cooking, stored at <=5 °C (41 °F). Reheat the cakes or disc only once to 75 °C (167 °F) for 30 seconds and never reheat them a second time."
   },
   "plateSystem": {
@@ -308,5 +308,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-14"
+  "dateModified": "2026-12-19"
 }

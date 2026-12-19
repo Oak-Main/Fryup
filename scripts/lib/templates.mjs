@@ -1,7 +1,7 @@
 // Shared Zero-CLS HTML shell, Recipe Cards, Crown-Jewel Pan Synchronizer (with non-autonomous WebMCP form),
 // 5 Mandatory CITABLE Sections, 18-Chip Reverse-Fridge Matcher, and 5-Aisle Grocery Normaliser for Fryup.UK (v2.2.0-gm).
 
-import { COURSE_HUBS, REGION_HUBS, PAN_SYNC_COMPONENTS } from '../../src/data/guides.ts';
+import { COURSE_HUBS, REGION_HUBS, PAN_SYNC_COMPONENTS, EGG_SAFETY_RULE, EGG_SAFETY_SOURCE } from '../../src/data/guides.ts';
 import { BUTCHER_AND_MARKET_SPECS } from '../../src/data/butcher-and-market-specs.ts';
 import {
   renderBaconCutDiagramSvg,
@@ -18,6 +18,8 @@ export const SITE = {
   postalAddress: '1223 Cleveland Ave, Suite 200, San Diego, CA 92103, United States',
   adsEnabled: process.env.PUBLIC_MONETIZATION_ADS === 'true',
 };
+
+export const KITCHEN_SCRIPT = '/assets/kitchen.js?v=20261219-egg-safety';
 
 export const COURSE_BY_SLUG = new Map(COURSE_HUBS.map((c) => [c.slug, c]));
 export const REGION_BY_SLUG = new Map(REGION_HUBS.map((r) => [r.slug, r]));
@@ -334,7 +336,7 @@ export function renderSingleSkilletAndFsaCitableSection() {
         <tr><td><strong>T-6 min</strong></td><td>Halved Plum Tomatoes</td><td>Cut-side down first or under high grill</td><td>USDA SR Legacy FDC 170457 (raw): 18 kcal / 100 g</td></tr>
         <tr><td><strong>T-5 min</strong></td><td>British Tomato Baked Beans</td><td>Bare simmer in small pot with butter &amp; pepper</td><td>USDA FNDDS FDC 2707390: 105 kcal / 100 g</td></tr>
         <tr><td><strong>T-4 min</strong></td><td>Fried Bread / Farls &amp; Tea</td><td>2 min/side in clear bacon fat; steep tea 3–4 min</td><td>Day-old white bloomer absorbs 50% less dripping</td></tr>
-        <tr><td><strong>T-2 to T-0</strong></td><td>Free-Range Fried Eggs</td><td>90–120s in shimmering bacon fat -> hot plates</td><td>UK FSA: British Lion Mark safe runny; cook US unpasteurised firm for vulnerable groups</td></tr>
+        <tr><td><strong>T-2 to T-0</strong></td><td>Free-Range Fried Eggs</td><td>90–120s for runny eggs; allow extra time for a firm yolk</td><td>${esc(EGG_SAFETY_RULE)} <a href="${esc(EGG_SAFETY_SOURCE)}" rel="noopener noreferrer">FSA advice</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -534,7 +536,7 @@ ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
     </div>
   </div>
 </footer>
-<script src="/assets/kitchen.js?v=2.2.0" defer></script>
+<script src="${KITCHEN_SCRIPT}" defer></script>
 </body>
 </html>`;
 }

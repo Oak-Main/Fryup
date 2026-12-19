@@ -2,6 +2,7 @@
 // Every field maps from data the recipe already holds in src/data/recipes/<slug>.json; nothing is estimated or invented.
 
 import { formatIsoDuration } from '../../src/schemas/recipe.ts';
+import { EGG_SAFETY_RULE } from '../../src/data/guides.ts';
 import { COURSE_BY_SLUG, REGION_BY_SLUG, SITE, fmtDualIngredient } from './templates.mjs';
 
 export function buildRecipeIngredientLines(rec) {
@@ -47,7 +48,7 @@ export function buildRecipeJsonLd(rec) {
       '@type': 'HowToStep',
       position: s.stepNumber,
       name: s.phaseTitle,
-      text: `${s.instruction} Visual/sensory cue: ${s.sensoryCue}`,
+      text: `${s.instruction} Visual/sensory cue: ${s.sensoryCue}${s.stepNumber === 1 && rec.fsaSafety.coreTempRule.includes(EGG_SAFETY_RULE) ? ` Egg safety: ${EGG_SAFETY_RULE}` : ''}`,
       url: `${url}#step-${s.stepNumber}`,
     })),
     mainEntityOfPage: url,

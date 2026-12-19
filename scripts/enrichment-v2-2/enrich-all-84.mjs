@@ -8,6 +8,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { RecipeV2Schema, findBannedSlop, wordCount } from '../../src/schemas/recipe.ts';
+import { EGG_SAFETY_RULE } from '../../src/data/guides.ts';
 import { FLAGSHIP_CHECKPOINTS } from './flagships.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -491,7 +492,7 @@ function enrichSingleRecipe(file, indexOneBased) {
       : hasPork
         ? 'UK FSA Pork & Pudding Core Rule: Cook pork sausages, Lorne sausage, and breakfast puddings until juices run clear and the thickest centre holds 75 °C (167 °F) for 30 seconds OR 70 °C (158 °F) for 2 full minutes.'
         : hasEgg
-          ? 'UK FSA Egg Standard: British Lion Mark eggs are FSA-approved safe runny for all diners; non-Lion or unpasteurised US eggs should be cooked until whites and yolks are solid for vulnerable groups.'
+          ? `UK FSA Egg Standard: ${EGG_SAFETY_RULE}`
           : 'UK FSA Thermal Hygiene: Serve hot components steaming above 63 °C (145 °F) and cool any leftovers rapidly within 2 hours.',
     storageAndReheatRule: isBubble
       ? 'Use cooked potato and cabbage mix within 2 days of originally cooking, stored at <=5 °C (41 °F). Reheat the cakes or disc only once to 75 °C (167 °F) for 30 seconds and never reheat them a second time.'
@@ -505,6 +506,10 @@ function enrichSingleRecipe(file, indexOneBased) {
       .filter((it) => it && it.line && !/^\d+\s+cakes\s+serve/i.test(it.line.trim()))
       .map((it) => parseIngredientLine(it.line)),
   })).filter((g) => g.items.length > 0);
+
+  if (hasEgg && ingredients.some((group) => group.items.some((item) => /\beggs?\b/i.test(item.item))) && !fsaSafety.coreTempRule.includes(EGG_SAFETY_RULE)) {
+    fsaSafety.coreTempRule += ` UK FSA Egg Standard: ${EGG_SAFETY_RULE}`;
+  }
 
   // Parse steps with sensory cues + UK FSA safety checks
   const steps = (pkt.methodSteps || []).map((st, idx) => {

@@ -75,7 +75,7 @@ const recipesData = [
       holdWarmInstructions: "Transfer sausages and black pudding to oven at 100°C while frying eggs and bread."
     },
     temperatureGuidance: { panHeat: "Medium to High", ovenTempC: 100, fanOvenTempC: 90, internalSafeTempC: 75 },
-    foodSafetyNotes: ["Cook pork sausages to minimum 75°C core temperature.", "Use Lion Mark eggs if serving runny yolks to vulnerable diners."],
+    foodSafetyNotes: ["Cook pork sausages to minimum 75°C core temperature.", "Use British Lion or Laid in Britain assured UK hen eggs for runny yolks. Severely immunocompromised diners on a prescribed diet should avoid runny eggs and follow their healthcare team's advice. Cook other eggs until the white and yolk are firm."],
     makeAhead: "Beans can be pre-made; all meats and eggs cooked fresh.",
     storage: "Refrigerate leftovers at 4°C for up to 48 hours. Reheat meat to 75°C.",
     freezing: "Not recommended for assembled fry-up plate.",
