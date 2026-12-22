@@ -5,12 +5,12 @@
   "contact_email": "contact@fryup.uk",
   "postal_address": "1223 Cleveland Ave, Suite 200, San Diego, CA 92103",
   "governing_law": "California",
-  "effective_date": "2026-12-14",
+  "effective_date": "2026-12-22",
   "affiliate_links": true,
   "amazon": true,
   "disclosure_url": "/affiliate-disclosure/",
   "analytics": [
-    "Zero invasive third-party trackers, zero advertising pixels, zero cookies, and strictly local browser storage (localStorage) for prep checkboxes, pan synchronizer selections, saved favourites, grocery list items, and unit preferences."
+    "Cloudflare Web Analytics (Cloudflare, Inc.), added by Cloudflare at its edge. Ads may follow as the site grows, and each tool is named on the privacy page when it is turned on. Prep checkboxes, pan synchroniser selections, saved favourites, grocery list items and unit preferences stay in local browser storage (localStorage)."
   ],
   "pages": [
     "privacy",

@@ -5,7 +5,7 @@ This contract governs every Answer Engine Optimisation (AEO), Agent Experience (
 ## 1. Zero-Harm & Governance Invariants
 - Preserve British English (`en-GB`), metric-first UK + inline US imperial measurements, UK Food Standards Agency (FSA) thermal rules (`75 °C / 30s` or `70 °C / 2 min` for pork sausages, puddings, and reheated bubble-and-squeak; British Lion Mark egg guidance), and audited USDA FoodData Central raw-ingredient records (`FDC 170457` Tomato `18 kcal`; `FDC 2707390` Baked Beans `105 kcal`; never `170368` or `2508470`).
 - **Zero Fabricated Ratings / Reviews:** Never emit `AggregateRating`, `ratingValue`, `reviewCount`, or synthetic user reviews.
-- **Zero Telemetry & Zero Personal PII:** Keep `/_aeo/attribution` returning `HTTP 405` via `functions/_middleware.js`; zero tracking cookies or `googletagmanager.com`; only corporate entity (`Oak & Main Developers LLC`), `contact@fryup.uk`, and corporate postal address in legal files.
+- **Zero Telemetry & Zero Personal PII:** Keep `/_aeo/attribution` returning `HTTP 405` via `functions/_middleware.js`; name every analytics or ad tool on `/privacy/` and never claim the site sets no cookies or runs no tracking (Kevyn, Dec 22 2026); only corporate entity (`Oak & Main Developers LLC`), `contact@fryup.uk`, and corporate postal address in legal files.
 - **Pre-2027 Layout & Monetisation Lock:** Keep `PUBLIC_MONETIZATION_ADS="false"` until Jan 1, 2027.
 
 ## 2. Semantic CITABLE Landmarks & 1:1 AX Markdown Mirrors

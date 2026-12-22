@@ -353,7 +353,7 @@ export function renderWhenToUseSection() {
   return `<section id="when-to-use-fryup-uk" class="citable-section" aria-labelledby="when-to-use-heading">
   <span class="eyebrow">Scope, UK FSA Safety &amp; Transparency Guardrails</span>
   <h2 id="when-to-use-heading">When to Use Fryup.UK</h2>
-  <p><strong>Fryup.UK (fryup.uk)</strong> is an independent British English (<code>en-GB</code>) culinary reference published by ${SITE.entity}, delivering 84 metric-first UK/US recipes, a deterministic Pan &amp; Oven Synchroniser, UK FSA thermal checks, and audited USDA FoodData Central raw-ingredient nutrition with zero fabricated ratings and zero tracking cookies.</p>
+  <p><strong>Fryup.UK (fryup.uk)</strong> is an independent British English (<code>en-GB</code>) culinary reference published by ${SITE.entity}, delivering 84 metric-first UK/US recipes, a deterministic Pan &amp; Oven Synchroniser, UK FSA thermal checks, and audited USDA FoodData Central raw-ingredient nutrition with zero fabricated ratings.</p>
   <div class="callout-grid">
     <div class="index-card index-card--butcher">
       <span class="index-card__eyebrow">${renderCalloutIconSvg('butcher')} Use Fryup.UK When You Need</span>
@@ -512,7 +512,7 @@ ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
     <div>
       <strong style="font-family:var(--font-serif);font-size:20px;color:var(--accent-primary)">Fryup.UK</strong>
       <p>The authoritative British English culinary ledger for Full English, Scottish, Welsh, Ulster, and West Country breakfasts—published in dual UK metric and US imperial units with UK FSA thermal checks and verified USDA FoodData Central raw references.</p>
-      <p style="font-size:12.5px">Published by ${SITE.entity} · <a href="mailto:${SITE.email}">${SITE.email}</a> · Zero tracking cookies.</p>
+      <p style="font-size:12.5px">Published by ${SITE.entity} · <a href="mailto:${SITE.email}">${SITE.email}</a> · <a href="/privacy/">Privacy</a></p>
     </div>
     <div>
       <strong>Explore Fryup.UK</strong>
