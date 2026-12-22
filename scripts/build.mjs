@@ -1577,7 +1577,7 @@ ${renderSkilletZonesSvg()}
     mdPath: '/favourites.md',
     html: layout({
       title: `Saved Breakfast Favourites (Local Storage) | ${SITE.name}`,
-      description: 'Access your locally saved Fryup.UK recipes and smart grocery list with zero accounts and zero tracking cookies.',
+      description: 'Access your locally saved Fryup.UK recipes and smart grocery list with no account needed.',
       canonical: '/favourites/',
       mdHref: '/favourites.md',
       activeNav: 'recipes',
@@ -1704,7 +1704,7 @@ ${renderFridgeMatcherWidget()}`,
     mdPath: '/about.md',
     html: layout({
       title: `About Fryup.UK & Editorial Mission | ${SITE.name}`,
-      description: `Fryup.UK is published by ${SITE.entity} as an independent, metric-first British and Irish Isles breakfast reference with zero tracking cookies and zero fabricated ratings.`,
+      description: `Fryup.UK is published by ${SITE.entity} as an independent, metric-first British and Irish Isles breakfast reference with zero fabricated ratings.`,
       canonical: '/about/',
       mdHref: '/about.md',
       activeNav: '',
@@ -1714,13 +1714,13 @@ ${renderFridgeMatcherWidget()}`,
 <span class="eyebrow">Independent British Culinary Publishing</span>
 <h1>About Fryup.UK</h1>
 <div class="spo-summary" data-citable="spo-summary">
-  <strong>Quick Reference:</strong> Fryup.UK is published by ${SITE.entity} (${SITE.email}) to provide metric-first, technically verified British and Irish Isles breakfast recipes, a deterministic Pan &amp; Oven Synchroniser, expat butcher specifications, and UK FSA safety checkpoints with zero tracking cookies and zero synthetic star ratings.
+  <strong>Quick Reference:</strong> Fryup.UK is published by ${SITE.entity} (${SITE.email}) to provide metric-first, technically verified British and Irish Isles breakfast recipes, a deterministic Pan &amp; Oven Synchroniser, expat butcher specifications, and UK FSA safety checkpoints with zero synthetic star ratings.
 </div>
 <p>Most breakfast guides bury timings under bloated stories, omit pan physics, or confuse British dry-cured back bacon with sugary US streaky rashers. Fryup.UK treats the cooked breakfast with test-kitchen discipline: cold-pan starts, clear dripping reuse, exact <code>prep + cook + passive === total</code> timing parity, inline UK metric and US imperial units, and verified USDA FoodData Central raw references.</p>
 <p><strong>Publisher:</strong> ${SITE.entity} · ${SITE.postalAddress} · <a href="mailto:${SITE.email}">${SITE.email}</a></p>
 ${renderWhenToUseSection()}`,
     }),
-    md: `# About Fryup.UK\n\n- **Canonical URL:** ${SITE.origin}/about/\n- **Publisher:** ${SITE.entity}\n- **Contact:** ${SITE.email}\n- **Registered Postal Address:** ${SITE.postalAddress}\n\n## Summary\nIndependent British English breakfast culinary ledger providing 84 dual-unit recipes, a deterministic Pan Synchroniser, expat butcher counter specs, and UK FSA thermal checks with zero tracking cookies.\n`,
+    md: `# About Fryup.UK\n\n- **Canonical URL:** ${SITE.origin}/about/\n- **Publisher:** ${SITE.entity}\n- **Contact:** ${SITE.email}\n- **Registered Postal Address:** ${SITE.postalAddress}\n\n## Summary\nIndependent British English breakfast culinary ledger providing 84 dual-unit recipes, a deterministic Pan Synchroniser, expat butcher counter specs, and UK FSA thermal checks.\n`,
   });
 
   return pages;
@@ -1736,9 +1736,9 @@ function buildLegalAndPolicyPages(legalCfg) {
     {
       slug: 'privacy',
       title: 'Privacy Policy',
-      desc: 'Zero-account, zero-tracking-cookie privacy posture for Fryup.UK published by Oak & Main Developers LLC.',
+      desc: 'What Fryup.UK collects: no account, Cloudflare Web Analytics for page views, and ads that may follow as the site grows.',
       htmlBody: fillTemplate('privacy'),
-      mdBody: `${SITE.name} (${SITE.origin}) is operated by ${SITE.entity}. We require zero user accounts and set zero advertising or behavioural tracking cookies. Saved recipes, grocery lists, unit preferences, and blueprint checkoffs live exclusively in local browser storage. Contact: ${SITE.email} | Postal: ${SITE.postalAddress}.`,
+      mdBody: `${SITE.name} (${SITE.origin}) is operated by ${SITE.entity}. We require no user account. We use analytics tools to learn which pages people read, and as the site grows we plan to show ads from advertising networks. These tools may set cookies or similar identifiers and collect usage data such as pages viewed, approximate location derived from IP address, device type and referring site. We name each tool on this page when we turn it on. In use today: Cloudflare Web Analytics, which sets no cookies. Saved recipes, grocery lists, unit preferences, and blueprint checkoffs live exclusively in local browser storage. Contact: ${SITE.email} | Postal: ${SITE.postalAddress}.`,
     },
     {
       slug: 'terms',
@@ -1769,9 +1769,9 @@ function buildLegalAndPolicyPages(legalCfg) {
     {
       slug: 'cookies',
       title: 'Cookie & Browser Storage Policy',
-      desc: 'Complete inventory of local-only browser storage keys used by Fryup.UK with zero tracking cookies.',
+      desc: 'Cookies, analytics and the local-only browser storage keys used by Fryup.UK.',
       htmlBody: `<h1>Cookie &amp; Browser Storage Policy</h1>
-<p><strong>Zero Tracking Cookies:</strong> ${esc(SITE.name)} sets zero third-party advertising cookies and zero user login cookies; the only measurement is cookieless Cloudflare Web Analytics. All client preferences live exclusively in your browser’s <code>localStorage</code> and never leave your device:</p>
+<p><strong>Cookies and analytics:</strong> ${esc(SITE.name)} sets no login cookies. Today the only analytics is Cloudflare Web Analytics, which sets no cookies. Analytics or advertising tools added later may set cookies; each is named on the <a href="/privacy/">privacy page</a> when it is turned on. All client preferences live exclusively in your browser’s <code>localStorage</code> and never leave your device:</p>
 <ul>
   <li><code>fryup_unit_mode_v1</code> — stores your chosen UK Metric / US Imperial / Both display preference.</li>
   <li><code>fryup_grocery_v1</code> — stores your 5-aisle consolidated Smart Grocery List and checkoff states.</li>
@@ -1779,7 +1779,7 @@ function buildLegalAndPolicyPages(legalCfg) {
   <li><code>fryup_ing_*</code> &amp; <code>fryup_bp_*</code> — stores ingredient and hosting blueprint checklist ticks.</li>
 </ul>
 <p>Clear these keys at any time in your browser site-storage settings. Questions: <a href="mailto:${esc(SITE.email)}">${esc(SITE.email)}</a>.</p>`,
-      mdBody: `${SITE.name} sets zero advertising or tracking cookies. Local browser storage keys (fryup_unit_mode_v1, fryup_grocery_v1, fryup_favourites_v1) stay exclusively on your device. Contact: ${SITE.email}.`,
+      mdBody: `${SITE.name} sets no login cookies; Cloudflare Web Analytics sets none either. Analytics or advertising tools added later may set cookies and are named on the privacy page. Local browser storage keys (fryup_unit_mode_v1, fryup_grocery_v1, fryup_favourites_v1) stay exclusively on your device. Contact: ${SITE.email}.`,
     },
     {
       slug: 'accessibility',
