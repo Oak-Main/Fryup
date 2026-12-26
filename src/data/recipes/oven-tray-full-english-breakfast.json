@@ -14,9 +14,7 @@
   "region": "full-english",
   "countyOrigin": "England (Traditional Caff & Farmhouse)",
   "difficulty": "Easy",
-  "dietaryTags": [
-    "Naturally Gluten-Free"
-  ],
+  "dietaryTags": [],
   "allergens": [
     "Gluten (Wheat/Barley/Oats)",
     "Eggs",
@@ -268,7 +266,7 @@
     {
       "stepNumber": 3,
       "phaseTitle": "Third arrival — bacon, black pudding, tomatoes, plus 10 minutes",
-      "instruction": "Lay the bacon rashers over any free surface, the black pudding slices beside, and the tomato halves cut-face up in a corner, each sprinkled with sugar, salt, and a drop of the tray's fat. Roast the final 10 minutes. About halfway through this stage, put the egg pan and a second small pan for the bread on the hob over low heat to warm gently. The sausages are done at 71 °C (160 °F) in the centre.",
+      "instruction": "Lay the bacon rashers over any free surface, the black pudding slices beside, and the tomato halves cut-face up in a corner, each sprinkled with sugar, salt, and a drop of the tray's fat. Roast the final 10 minutes. About halfway through this stage, put the egg pan and a second small pan for the bread on the hob over low heat to warm gently. Check the thickest centre holds 75 °C (167 °F) for 30 seconds.",
       "timerMinutes": 10,
       "sensoryCue": "the bacon has rendered flat, its fat glassy and amber-edged; the black pudding is crusted dark on both faces, holding firm; the tomatoes have slumped, jammy, their cavities reduced to a bubbling glaze. Everything else has deepened another shade. The whole tray smells like the outside of a good café."
     },
@@ -395,5 +393,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-26"
 }

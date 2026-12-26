@@ -138,7 +138,7 @@
     {
       "stepNumber": 1,
       "phaseTitle": "Cook the sausages slow and turned, 12–15 minutes",
-      "instruction": "Cook the sausages in a pan over medium-low heat, turning every 3–4 minutes, until deeply browned on all sides and cooked through — clear juices at a nick. The sausages are done at 71 °C (160 °F) in the centre. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "instruction": "Cook the sausages in a pan over medium-low heat, turning every 3–4 minutes, until deeply browned on all sides and cooked through — clear juices at a nick. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
       "timerMinutes": 4,
       "sensoryCue": "evenly browned, skins taut, no burst seams — the slow turn is the sarnie's quality gate: a burst sausage has lost its juices to the pan, and dry sausage makes a dry sandwich."
     },
@@ -217,5 +217,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-26"
 }

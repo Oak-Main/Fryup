@@ -15,8 +15,7 @@
   "countyOrigin": "England (Traditional Caff & Farmhouse)",
   "difficulty": "Easy",
   "dietaryTags": [
-    "Vegetarian",
-    "Naturally Gluten-Free"
+    "Vegetarian"
   ],
   "allergens": [
     "Mustard",
@@ -277,5 +276,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-14"
+  "dateModified": "2026-12-26"
 }

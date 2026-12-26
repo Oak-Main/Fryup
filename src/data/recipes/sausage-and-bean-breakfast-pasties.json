@@ -221,7 +221,7 @@
     {
       "stepNumber": 2,
       "phaseTitle": "Cook and cool the filling",
-      "instruction": "Brown the crumbled sausagemeat 6 minutes, add the bacon for 3, and the onion alongside until soft. Off the heat, fold in the drained, lightly crushed beans, the Cheddar, salt, pepper, and thyme. Spread on a plate and cool 20 minutes. The sausagemeat is done at 71 °C (160 °F).",
+      "instruction": "Brown the crumbled sausagemeat 6 minutes, add the bacon for 3, and the onion alongside until soft. Off the heat, fold in the drained, lightly crushed beans, the Cheddar, salt, pepper, and thyme. Spread on a plate and cool 20 minutes. Check the thickest centre holds 75 °C (167 °F) for 30 seconds.",
       "timerMinutes": 6,
       "sensoryCue": "the filling is cohesive — it mounds on a spoon — with no free liquid pooling on the plate. Wet beans get another minute over heat to thicken; loose filling is the pasty's one fatal flaw."
     },
@@ -307,5 +307,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-26"
 }

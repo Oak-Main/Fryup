@@ -14,10 +14,7 @@
   "region": "full-english",
   "countyOrigin": "England (Traditional Caff & Farmhouse)",
   "difficulty": "Easy",
-  "dietaryTags": [
-    "Vegetarian",
-    "Naturally Gluten-Free"
-  ],
+  "dietaryTags": [],
   "allergens": [
     "Milk",
     "Fish",
@@ -315,5 +312,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-14"
+  "dateModified": "2026-12-26"
 }

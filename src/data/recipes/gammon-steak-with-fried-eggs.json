@@ -14,9 +14,7 @@
   "region": "west-country-and-cornish",
   "countyOrigin": "Somerset & West Country",
   "difficulty": "Easy",
-  "dietaryTags": [
-    "Naturally Gluten-Free"
-  ],
+  "dietaryTags": [],
   "allergens": [
     "Gluten (Wheat/Barley/Oats)",
     "Eggs",
@@ -174,9 +172,9 @@
     {
       "stepNumber": 1,
       "phaseTitle": "Sear the gammon, 4 minutes a side",
-      "instruction": "Heat the oil in a heavy pan over medium-high until shimmering. Lay in the steaks and sear undisturbed 4 minutes — the underside will go deep mahogany and the fat's crosshatch will begin to crisp and render. Turn and sear 3–4 minutes more.",
+      "instruction": "Heat the oil in a heavy pan over medium-high until shimmering. Lay in the steaks and sear undisturbed 4 minutes — the underside will go deep mahogany and the fat's crosshatch will begin to crisp and render. Turn and sear 3–4 minutes more. Follow the packet instructions and check that the thickest part holds 75 °C (167 °F) for 30 seconds before serving.",
       "timerMinutes": 4,
-      "sensoryCue": "both faces are deeply browned with dark caramelised edges, the scored fat is golden and crisping at its cuts, and an instant-read probe into the thickest point reads 65–68 °C — cured meat is fully safe at lower temperatures than fresh pork, and this range keeps it juicy. Past 75 °C it tightens and dries; pull at the probe's first reading in range."
+      "sensoryCue": "The scored fat is crisp and the faces are browned. Check the centre with a clean probe even if the gammon is cured."
     },
     {
       "stepNumber": 2,
@@ -211,8 +209,8 @@
     },
     {
       "symptom": "Tough, dry meat",
-      "rootCause": "Overcooked past 75 °C",
-      "immediateFix": "The probe at 65–68 °C; cured meat forgives low, not high"
+      "rootCause": "Too long in the pan after cooking through",
+      "immediateFix": "Remove from the heat once the centre has held 75 °C (167 °F) for 30 seconds."
     },
     {
       "symptom": "Glaze burnt black",
@@ -221,7 +219,7 @@
     }
   ],
   "chefTips": [
-    "the 65–68 °C target confuses cooks who have internalised fresh pork's 71 °C-plus rule, and the distinction matters: gammon is cured, and curing is a preserve-and-tenderise process that changes both the safety floor and the texture curve. Fresh pork at 65 °C is dangerously underdone; cured ",
+    "Check the centre with a clean food thermometer. Hold it at 75 °C (167 °F) for 30 seconds. Browning alone cannot tell you when the centre is cooked.",
     "gammon fat is the sweetest of all the breakfast fats — the cure's sugars render into it — and eggs cooked in it taste of honey-smoke without any honey at all. This is the fat economy at its most generous: the steak seasons the eggs, the eggs sauce the steak, and the brown sauce on the side",
     "Score the fat rind in a crosshatch — cuts about 5 mm apart through the fat to the flesh line. Untreated rind buckles and curls, lifting the steak off the pan; scored rind crisps flat and bastes the meat as it melts.",
     "Room temperature and dry: 15 minutes out of the fridge, patted dry on both faces. Wet gammon steams grey; dry gammon sears mahogany."
@@ -259,5 +257,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-26"
 }

@@ -188,7 +188,7 @@
     {
       "stepNumber": 1,
       "phaseTitle": "Sausages slow, 14–16 minutes",
-      "instruction": "Film the pan with the oil over medium-low heat and lay in the sausages. Turn every 3–4 minutes, cooking to an even deep brown on all sides. The sausages are done at 71 °C (160 °F) in the centre. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "instruction": "Film the pan with the oil over medium-low heat and lay in the sausages. Turn every 3–4 minutes, cooking to an even deep brown on all sides. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
       "timerMinutes": 4,
       "sensoryCue": "deeply browned, skins taut, juices running clear at a nick — and the nick reveals the coarse, sage-flecked interior that is the sausage's whole point. The pan holds a slick of herb-scented rendered fat."
     },
@@ -322,5 +322,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-26"
 }

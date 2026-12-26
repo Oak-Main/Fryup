@@ -14,9 +14,7 @@
   "region": "full-english",
   "countyOrigin": "England (Traditional Caff & Farmhouse)",
   "difficulty": "Easy",
-  "dietaryTags": [
-    "Naturally Gluten-Free"
-  ],
+  "dietaryTags": [],
   "allergens": [
     "Gluten (Wheat/Barley/Oats)",
     "Eggs",
@@ -228,7 +226,7 @@
     {
       "stepNumber": 1,
       "phaseTitle": "Hot zone — sausages and hash browns, 12–14 minutes",
-      "instruction": "Lay the sausages in the plate's hottest centre zone with the hash browns beside them. Turn the sausages every 3 minutes, rotating their positions like carousel horses so each takes its turn over the hottest spot; turn the hash browns at 7 minutes. The sausages are done at 71 °C (160 °F) in the centre. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "instruction": "Lay the sausages in the plate's hottest centre zone with the hash browns beside them. Turn the sausages every 3 minutes, rotating their positions like carousel horses so each takes its turn over the hottest spot; turn the hash browns at 7 minutes. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
       "timerMinutes": 3,
       "sensoryCue": "sausages browned all around with taut skins and clear juices; hash browns deep gold both faces. The hot zone's test: the first sausage laid down sizzles loudly within 5 seconds — if it whispers, wait; the zone is not ready."
     },
@@ -334,5 +332,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-26"
 }

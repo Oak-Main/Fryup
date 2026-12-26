@@ -148,7 +148,7 @@
     {
       "stepNumber": 1,
       "phaseTitle": "Cook the patty and bacon, 8 minutes",
-      "instruction": "Press the sausage meat into a flat patty the slice's size and cook over medium heat 4 minutes a side to browned and cooked through. Add the bacon for the final 3 minutes to glassy-fat, folding or trimming it to fit. The sausagemeat is done at 71 °C (160 °F). Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "instruction": "Press the sausage meat into a flat patty the slice's size and cook over medium heat 4 minutes a side to browned and cooked through. Add the bacon for the final 3 minutes to glassy-fat, folding or trimming it to fit. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
       "timerMinutes": 4,
       "sensoryCue": "patty dark-crusted and flat; bacon glassy and sized to the bread. Both cool for 2 minutes — scalding fillings steam the bread before the iron gets its turn."
     },
@@ -240,5 +240,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-26"
 }

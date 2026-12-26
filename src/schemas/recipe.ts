@@ -219,6 +219,18 @@ export const RecipeV2Schema = z
     dateModified: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
   })
   .superRefine((rec, ctx) => {
+    // No reviewed free-from evidence is stored in this schema. Silence is not evidence.
+    if (rec.dietaryTags.some((tag) => /(?:gluten|wheat|milk|dairy|egg|nut|soya?)[\s-]*free\b/i.test(tag))) {
+      ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['dietaryTags'], message: 'Unsupported free-from badge' });
+    }
+    const items = rec.ingredients.flatMap((g) => g.items.map((i) => i.item)).join(' ');
+    if (rec.dietaryTags.includes('Vegetarian') && (rec.allergens.includes('Fish') || /\bbacon\b/i.test(items))) {
+      ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['dietaryTags'], message: 'Check meat and fish options before tagging as vegetarian' });
+    }
+    if ((/\b(?:soya?|tofu|tamari)\b/i.test(items) && !rec.allergens.includes('Soya')) ||
+        (/\bcelery\b/i.test(items) && !rec.allergens.includes('Celery'))) {
+      ctx.addIssue({ code: z.ZodIssueCode.custom, path: ['allergens'], message: 'Declare soya and celery when listed' });
+    }
     const sum = rec.timings.prepMinutes + rec.timings.cookMinutes + rec.timings.passiveMinutes;
     if (sum !== rec.timings.totalMinutes) {
       ctx.addIssue({

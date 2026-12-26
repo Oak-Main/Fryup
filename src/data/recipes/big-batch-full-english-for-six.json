@@ -14,9 +14,7 @@
   "region": "full-english",
   "countyOrigin": "England (Traditional Caff & Farmhouse)",
   "difficulty": "Easy",
-  "dietaryTags": [
-    "Naturally Gluten-Free"
-  ],
+  "dietaryTags": [],
   "allergens": [
     "Gluten (Wheat/Barley/Oats)",
     "Eggs",
@@ -275,7 +273,7 @@
     {
       "stepNumber": 2,
       "phaseTitle": "Tray 2 — everything else, plus 20 minutes",
-      "instruction": "As tray 1 passes 25 minutes, load tray 2: sausages at one end, bacon laid flat in the middle, black pudding and mushrooms tossed in the remaining oil at the other end, tomato halves cut-face up with the sugar, salt, and a drop of oil in the corner. Return both trays to the oven, tray 2 above tray 1, and roast 20 minutes more, turning the sausages and mushrooms once at 10. The sausages are done at 71 °C (160 °F) in the centre.",
+      "instruction": "As tray 1 passes 25 minutes, load tray 2: sausages at one end, bacon laid flat in the middle, black pudding and mushrooms tossed in the remaining oil at the other end, tomato halves cut-face up with the sugar, salt, and a drop of oil in the corner. Return both trays to the oven, tray 2 above tray 1, and roast 20 minutes more, turning the sausages and mushrooms once at 10. Check the thickest centre holds 75 °C (167 °F) for 30 seconds.",
       "timerMinutes": 25,
       "sensoryCue": "the sausages are browned all over with taut skins and clear juices; the bacon lies flat, its fat glassy amber; the pudding is crusted and holding; the mushrooms are browned and glossed; the tomatoes have slumped jammy. Everything on both trays is within five minutes of done — which is to say, exactly on schedule."
     },
@@ -377,5 +375,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-26"
 }

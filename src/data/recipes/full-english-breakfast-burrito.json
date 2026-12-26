@@ -188,7 +188,7 @@
     {
       "stepNumber": 1,
       "phaseTitle": "Cook the meats in sequence in one pan",
-      "instruction": "— the fat economy in miniature. Brown the sausage balls 6–7 minutes over medium heat, then add the bacon pieces for 4 minutes, then the black pudding chunks for a final 3 minutes, each cooking in what rendered before. Lift to a plate. The sausagemeat is done at 71 °C (160 °F). Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "instruction": "— the fat economy in miniature. Brown the sausage balls 6–7 minutes over medium heat, then add the bacon pieces for 4 minutes, then the black pudding chunks for a final 3 minutes, each cooking in what rendered before. Lift to a plate. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
       "timerMinutes": 7,
       "sensoryCue": "all three meats browned and cooked, the pan carrying a slick of layered fat."
     },
@@ -275,5 +275,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-26"
 }

@@ -180,7 +180,7 @@ function buildRecipeMarkdown(rec, courseMeta, regionMeta, recBySlug) {
     `- **Etymology:** ${rec.etymologyNote}`,
     `- **Course:** ${courseMeta.titleEn}`,
     `- **Regional Tradition:** ${regionMeta.title} (${rec.countyOrigin})`,
-    `- **Allergens:** ${rec.allergens.length ? rec.allergens.join(', ') : 'None of the 14 UK regulated allergens (verify packet labels)'}`,
+    `- **Allergens:** ${rec.allergens.length ? rec.allergens.join(', ') : 'Verify packet labels'}`,
     `- **Yield:** ${rec.yield.baseServings} ${rec.yield.unitLabel} (${rec.yield.portionSizeMetric} / ${rec.yield.portionSizeUs})`,
     `- **Timings:** Prep ${fmtMinutes(rec.timings.prepMinutes)} | Cook ${fmtMinutes(rec.timings.cookMinutes)}${rec.timings.passiveMinutes ? ` | Passive ${fmtMinutes(rec.timings.passiveMinutes)}` : ''} | Total ${fmtMinutes(rec.timings.totalMinutes)}`,
     `- **Temperatures:** ${rec.temperatures.map((t) => `${t.label}: ${t.celsius} °C (${t.fahrenheit} °F)`).join(' · ')}`,
@@ -1900,7 +1900,7 @@ function buildServiceWorker() {
 // Pre-caches core shell & tools for offline hob/grill/butcher use.
 // HARD BYPASS: never intercepts /llms.txt, /llms-full.txt, *.md AX mirrors, sitemap.xml, /_aeo/*, analytics, or ads.
 
-const CACHE_NAME = 'fryup-uk-v2-2-1-egg-safety';
+const CACHE_NAME = 'fryup-uk-v2-2-2-allergens';
 const PRECACHE_URLS = [
   '/',
   '/assets/site.css?v=2.2.1',

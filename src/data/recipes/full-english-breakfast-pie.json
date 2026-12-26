@@ -261,7 +261,7 @@
     {
       "stepNumber": 2,
       "phaseTitle": "Cook the filling components",
-      "instruction": "In a frying pan over medium heat: brown the crumbled sausagemeat 6–7 minutes to cooked-through and crumbly; add the bacon for the last 4 minutes; the black pudding for the final 2; the mushrooms alongside until browned and dry. Tip everything to a bowl, cool 10 minutes, and fold in the spring onions and Cheddar. The sausagemeat is done at 71 °C (160 °F).",
+      "instruction": "In a frying pan over medium heat: brown the crumbled sausagemeat 6–7 minutes to cooked-through and crumbly; add the bacon for the last 4 minutes; the black pudding for the final 2; the mushrooms alongside until browned and dry. Tip everything to a bowl, cool 10 minutes, and fold in the spring onions and Cheddar. Check the thickest centre holds 75 °C (167 °F) for 30 seconds.",
       "timerMinutes": 7,
       "sensoryCue": "every component cooked and cooling, the mushrooms dry (no weeping juice in the bowl's bottom), the mixture warm-not-hot."
     },
@@ -347,5 +347,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-26"
 }

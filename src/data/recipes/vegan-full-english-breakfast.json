@@ -15,14 +15,12 @@
   "countyOrigin": "Modern British Caffs",
   "difficulty": "Easy",
   "dietaryTags": [
-    "Vegan",
-    "Dairy-Free",
-    "Egg-Free",
-    "Naturally Gluten-Free"
+    "Vegan"
   ],
   "allergens": [
     "Gluten (Wheat/Barley/Oats)",
-    "Sulphites (check commercial labels)"
+    "Sulphites (check commercial labels)",
+    "Soya"
   ],
   "timings": {
     "prepMinutes": 20,
@@ -462,5 +460,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-14"
+  "dateModified": "2026-12-26"
 }

@@ -15,8 +15,7 @@
   "countyOrigin": "Swansea & Gower",
   "difficulty": "Easy",
   "dietaryTags": [
-    "Vegetarian",
-    "Naturally Gluten-Free"
+    "Vegetarian"
   ],
   "allergens": [
     "Gluten (Wheat/Barley/Oats)",
@@ -301,5 +300,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-26"
 }
