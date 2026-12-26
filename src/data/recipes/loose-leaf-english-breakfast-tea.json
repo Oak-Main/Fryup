@@ -15,8 +15,7 @@
   "countyOrigin": "Edinburgh & London",
   "difficulty": "Easy",
   "dietaryTags": [
-    "Vegetarian",
-    "Naturally Gluten-Free"
+    "Vegetarian"
   ],
   "allergens": [
     "Milk"
@@ -171,5 +170,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-14"
+  "dateModified": "2026-12-26"
 }

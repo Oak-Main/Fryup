@@ -148,7 +148,7 @@
     {
       "stepNumber": 1,
       "phaseTitle": "Sausages flattened, 10 minutes",
-      "instruction": "Cook the sausages over medium-low heat 9–10 minutes, turning often, pressing each gently flat with the spatula as the skins set — a broad slab, not a cylinder. The sausages are done at 71 °C (160 °F) in the centre. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "instruction": "Cook the sausages over medium-low heat 9–10 minutes, turning often, pressing each gently flat with the spatula as the skins set — a broad slab, not a cylinder. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
       "timerMinutes": 10,
       "sensoryCue": "deep brown, cooked through (clear juices at a nick), and flattened to roughly the bap's footprint."
     },
@@ -234,5 +234,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-26"
 }

@@ -14,9 +14,7 @@
   "region": "full-english",
   "countyOrigin": "England (Traditional Caff & Farmhouse)",
   "difficulty": "Easy",
-  "dietaryTags": [
-    "Naturally Gluten-Free"
-  ],
+  "dietaryTags": [],
   "allergens": [
     "Gluten (Wheat/Barley/Oats)",
     "Eggs",
@@ -250,7 +248,7 @@
     {
       "stepNumber": 2,
       "phaseTitle": "The sausages — 15 minutes, gentle",
-      "instruction": "Prick each sausage once. Cook in a pan over medium-low heat (start them dry — good sausages need no oil), turning every 4 minutes, for 15 minutes until evenly, deeply browned. The sausages are done at 71 °C (160 °F) in the centre.",
+      "instruction": "Prick each sausage once. Cook in a pan over medium-low heat (start them dry — good sausages need no oil), turning every 4 minutes, for 15 minutes until evenly, deeply browned. Check the thickest centre holds 75 °C (167 °F) for 30 seconds.",
       "timerMinutes": 4,
       "sensoryCue": "the skins are taut and browned all over, the meat inside is cooked through and still juicy — the slow turn giving no burst, no grey. Lift to the warm plate."
     },
@@ -359,5 +357,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-26"
 }

@@ -14,9 +14,7 @@
   "region": "full-english",
   "countyOrigin": "England (Traditional Caff & Farmhouse)",
   "difficulty": "Easy",
-  "dietaryTags": [
-    "Naturally Gluten-Free"
-  ],
+  "dietaryTags": [],
   "allergens": [
     "Gluten (Wheat/Barley/Oats)",
     "Eggs",
@@ -222,7 +220,7 @@
     {
       "stepNumber": 1,
       "phaseTitle": "Sausages — 12 minutes, the pan's foundation",
-      "instruction": "Film the cold pan with the oil and set over medium-low heat. Lay in the sausages and cook 12 minutes, turning every 3–4 minutes, until browned on all faces. The low start renders their fat slowly — it becomes the pan's cooking medium for everything after. The sausages are done at 71 °C (160 °F) in the centre. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "instruction": "Film the cold pan with the oil and set over medium-low heat. Lay in the sausages and cook 12 minutes, turning every 3–4 minutes, until browned on all faces. The low start renders their fat slowly — it becomes the pan's cooking medium for everything after. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
       "timerMinutes": 12,
       "sensoryCue": "the sausages are evenly deep-gold with taut, unsplit skins (one pin-prick venting), and the pan holds a visible slick of rendered fat, about a tablespoon, with a fine lace of brown fond across the base where they touched. The sausage stage has seasoned the pan."
     },
@@ -339,5 +337,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-26"
 }

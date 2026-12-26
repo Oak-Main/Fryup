@@ -276,7 +276,7 @@
     {
       "stepNumber": 2,
       "phaseTitle": "Simmer the sauce and cook the toppings",
-      "instruction": "Reduce the passata with the brown sauce, paprika, and salt for 8 minutes until it mounds on a spoon — thick enough to spread as a layer, not a puddle. Brown the crumbled sausage 6 minutes; add the bacon for the last 3; sear the black pudding crumb alongside; brown the mushrooms separately until dry. Cool everything. The sausagemeat is done at 71 °C (160 °F).",
+      "instruction": "Reduce the passata with the brown sauce, paprika, and salt for 8 minutes until it mounds on a spoon — thick enough to spread as a layer, not a puddle. Brown the crumbled sausage 6 minutes; add the bacon for the last 3; sear the black pudding crumb alongside; brown the mushrooms separately until dry. Cool everything. Check the thickest centre holds 75 °C (167 °F) for 30 seconds.",
       "timerMinutes": 8,
       "sensoryCue": "the sauce holds a spatula trail; the toppings sit in their bowl with no juice pooling at the bottom. The brown sauce in the base is the pizza's full-English signature — tomato's fruit with the breakfast table's spice underneath."
     },
@@ -363,5 +363,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-26"
 }

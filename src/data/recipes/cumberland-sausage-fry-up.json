@@ -196,7 +196,7 @@
       "phaseTitle": "The coil, browned in its own spiral, 16–18 minutes",
       "instruction": "Film the pan with oil over medium-low heat. Lay the coil in and cook 8 minutes undisturbed to set the underside's crust, then — with two spatulas or one confident fish slice — turn the whole spiral in one movement. Cook 8–10 minutes more, rotating the pan's position on the burner halfway so no hot spot browns one arc more than another. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
       "timerMinutes": 8,
-      "sensoryCue": "both faces of the coil are deeply browned — the peppered crust visibly dark and aromatic — an internal probe reads 71 °C or above at the spiral's thickest ring, and the rendered fat in the pan has pooled to a slick around the coil's base. The spiral holds its shape."
+      "sensoryCue": "both faces of the coil are deeply browned — the peppered crust visibly dark and aromatic — an internal probe reads at least 75 °C (167 °F) for 30 seconds at the spiral's thickest ring, and the rendered fat in the pan has pooled to a slick around the coil's base. The spiral holds its shape."
     },
     {
       "stepNumber": 2,
@@ -323,5 +323,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-26"
 }

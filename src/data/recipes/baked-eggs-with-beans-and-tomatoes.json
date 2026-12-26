@@ -14,9 +14,7 @@
   "region": "vegetarian-vegan-and-modern-caff",
   "countyOrigin": "Modern British Kitchens",
   "difficulty": "Easy",
-  "dietaryTags": [
-    "Naturally Gluten-Free"
-  ],
+  "dietaryTags": [],
   "allergens": [
     "Gluten (Wheat/Barley/Oats)",
     "Eggs",
@@ -294,5 +292,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-26"
 }

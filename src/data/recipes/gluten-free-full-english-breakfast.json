@@ -2,22 +2,21 @@
   "id": "043",
   "slug": "gluten-free-full-english-breakfast",
   "status": "published",
-  "titleEn": "Gluten-Free Full English Breakfast",
-  "titleRegional": "Gluten-Free Fry-Up",
-  "pronunciationEn": "[gluten-free full english breakfast (en-GB)]",
+  "titleEn": "Full English with Gluten-Free Ingredients",
+  "titleRegional": "Fry-Up with Gluten-Free Ingredients",
+  "pronunciationEn": "[full english with gluten-free ingredients (en-GB)]",
   "speechLang": "en-GB",
   "etymologyNote": "Rooted in Modern British Caff home and caff breakfast cookery (Modern British Caffs), uniting metric precision with traditional cast-iron thermal discipline.",
-  "spoSummary": "The full English is already the most gluten-free breakfast in the canon — eggs, bacon, sausage, black pudding, mushrooms, tomatoes, and beans are all naturally gluten-free — and this record is about protecting that fact, not rebuilding the plate.  The gluten hides in exactly three places: the bread, the sausages (many commercial bangers carry rusk or wheat fillers), and the brown sauce's thickened cousins.",
-  "headnote": "The full English is already the most gluten-free breakfast in the canon — eggs, bacon, sausage, black pudding, mushrooms, tomatoes, and beans are all naturally gluten-free — and this record is about protecting that fact, not rebuilding the plate. The gluten hides in exactly three places: the bread, the sausages (many commercial bangers carry rusk or wheat fillers), and the brown sauce's thickened cousins. Deal with those three knowingly and the coeliac at the table eats the same breakfast as everyone else, from the same pans, without a separate dish or a compromise.",
+  "spoSummary": "For this fry-up, use sausages, black pudding, bread, beans and brown sauce labelled gluten-free. Check the bacon and other ingredients too, and keep crumbs and shared frying oil away from the plate.",
+  "headnote": "Start with the packets before you heat the frying pan. Sausages may contain wheat rusk, black pudding can contain barley or oats, and the sauce and beans vary by brand. Choose versions labelled gluten-free and check the bacon, seasonings and remaining ingredients. Leave out anything you cannot verify. Wash your hands and clean the worktop, utensils and pans before you start. Use fresh oil and a separate portion of butter so that stray crumbs stay out. Fry the bread in a clean pan, or grill a pair of portobello caps to catch the egg yolk.",
   "course": "complete-regional-plates-and-brews",
   "legacyCategory": "full-plates",
   "region": "vegetarian-vegan-and-modern-caff",
   "countyOrigin": "Modern British Caffs",
   "difficulty": "Easy",
-  "dietaryTags": [
-    "Naturally Gluten-Free"
-  ],
+  "dietaryTags": [],
   "allergens": [
+    "Gluten risk if ingredients or preparation are unsuitable",
     "Eggs",
     "Milk",
     "Sulphites (check commercial labels)"
@@ -63,7 +62,7 @@
   },
   "ingredients": [
     {
-      "group": "The naturally gluten-free plate",
+      "group": "The plate",
       "items": [
         {
           "metricQty": 220,
@@ -80,7 +79,7 @@
           "metricUnit": "g",
           "usQty": 7.1,
           "usUnit": "oz",
-          "item": "rashers back bacon",
+          "item": "rashers of back bacon, checked for gluten",
           "prepNote": "4 count",
           "pantryKey": "",
           "scalable": true
@@ -90,7 +89,7 @@
           "metricUnit": "g",
           "usQty": 11.3,
           "usUnit": "oz",
-          "item": "sausages — verified gluten-free, or the homemade Lincolnshire sausages made with gluten-free rusk or fine cooked rice",
+          "item": "sausages labelled gluten-free",
           "prepNote": "4 count",
           "pantryKey": "",
           "scalable": true
@@ -100,7 +99,7 @@
           "metricUnit": "g",
           "usQty": 10.6,
           "usUnit": "oz",
-          "item": "thick slices black pudding — most traditional black puddings are gluten-free, but check for the oat-based ones and the rusk-fillers",
+          "item": "thick slices of black pudding labelled gluten-free",
           "prepNote": "4 count",
           "pantryKey": "",
           "scalable": true
@@ -130,8 +129,8 @@
           "metricUnit": "g",
           "usQty": 7.1,
           "usUnit": "oz",
-          "item": "baked beans",
-          "prepNote": "plain tinned beans are gluten-free; flavoured varieties need a label check",
+          "item": "baked beans labelled gluten-free",
+          "prepNote": "check the tin before cooking",
           "pantryKey": "",
           "scalable": true
         }
@@ -210,7 +209,7 @@
           "metricUnit": "portion",
           "usQty": 1,
           "usUnit": "portion",
-          "item": "Brown breakfast sauce — most traditional recipes are gluten-free; commercial bottles need a label check",
+          "item": "brown sauce labelled gluten-free",
           "prepNote": "to serve / to taste",
           "pantryKey": "",
           "scalable": false
@@ -222,14 +221,14 @@
     {
       "stepNumber": 1,
       "phaseTitle": "The tomatoes and mushrooms first, 15 minutes at 200 °C",
-      "instruction": "On a tray: tomato halves cut-face up with sugar, salt, and a drizzle of the oil; mushrooms tossed in the rest. Roast 12–15 minutes until the tomatoes slump jammy and the mushrooms brown. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "instruction": "Check the labels and use clean pans, utensils and fresh oil. On a tray: tomato halves cut-face up with sugar, salt, and a drizzle of the oil; mushrooms tossed in the rest. Roast 12–15 minutes until the tomatoes slump jammy and the mushrooms brown. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
       "timerMinutes": 15,
-      "sensoryCue": "tomatoes collapsed by a quarter with blistered jammy faces; mushrooms browned and glossy, no grey pooling. Both are naturally gluten-free and both do their work unchanged."
+      "sensoryCue": "tomatoes collapsed by a quarter with blistered jammy faces; mushrooms browned and glossy, no grey pooling."
     },
     {
       "stepNumber": 2,
       "phaseTitle": "The meats in sequence, one pan",
-      "instruction": "Sausages first over medium-low, 12–14 minutes, turned to brown all sides (gluten-free sausages are often slightly softer — gentler heat, more patience). Add the bacon for the last 6 minutes, pressed flat. Black pudding slices for the final 4 minutes, crusted both faces. The sausages are done at 71 °C (160 °F) in the centre.",
+      "instruction": "Sausages first over medium-low, 12–14 minutes, turned to brown all sides (gluten-free sausages are often slightly softer — gentler heat, more patience). Add the bacon for the last 6 minutes, pressed flat. Black pudding slices for the final 4 minutes, crusted both faces. Check the thickest centre holds 75 °C (167 °F) for 30 seconds.",
       "timerMinutes": 14,
       "sensoryCue": "sausages browned with clear juices at a nick and no burst skins; bacon flat and glassy; pudding dark-crusted and holding. The pan holds a slick of layered fat — the egg stage's medium."
     },
@@ -276,10 +275,8 @@
     }
   ],
   "chefTips": [
-    "the sequencing rule for a mixed table deserves its own sentence: gluten-free components cook first, in the clean pan, before any wheat bread touches the hob — or the whole breakfast runs gluten-free together, which is this recipe's preferred answer. A shared toaster, a buttered-wheat-bread",
-    "the deeper truth of this record is that the full English never needed adapting — the adaptation was the industrial bread-and-filler century. A 1900s farm breakfast of eggs, cured pork, blood pudding, mushrooms and tomatoes was gluten-free by accident of abundance, and this plate is simply ",
-    "The three label checks, done the night before: sausages (rusk/wheat filler is common), black pudding (barley or rusk appears in some), and the sauce bottle (malt vinegar is derived from barley — the traditional homemade brown sauce uses spirit or cider vinegar and is safe; commer",
-    "Cross-contamination discipline for a mixed table: the coeliac's components cook first in a clean pan, or the whole plate cooks gluten-free together. A shared fryer oil or a buttered-wheat-bread knife dragged through the butter dish undoes everything. Separate butter, clean boards"
+    "Use a clean pan for the bread. If you prefer toast, use a separate toaster or a clean toaster bag.",
+    "Keep serving spoons and butter separate from bread crumbs. Check every replacement ingredient before cooking."
   ],
   "fsaSafety": {
     "requiresPorkCoreTemp": true,
@@ -310,8 +307,8 @@
     "homemade-brown-breakfast-sauce"
   ],
   "substitutionLimits": {
-    "validExpatSubs": "Outside the UK, source Irish rashers or dry-cured pork loin back bacon (3–4 mm) and coarse pepper/sage pork sausages in natural casings from British or Irish butchers.",
-    "structuralBreakers": "Never use sweet maple-glazed American breakfast links, wet-pumped supermarket bacon, or syrupy molasses BBQ baked beans."
+    "validExpatSubs": "Check every substitute for gluten, including butcher’s sausages, puddings and sauces. Omit any item you cannot verify.",
+    "structuralBreakers": "Use fresh oil and clean utensils. Crumbs from other bread can transfer to the plate."
   },
   "media": {
     "hero16x9": "/images/recipes/gluten-free-full-english-breakfast/hero-16x9.avif",
@@ -330,5 +327,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-26"
 }

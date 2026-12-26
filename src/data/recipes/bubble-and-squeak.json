@@ -14,9 +14,7 @@
   "region": "west-country-and-cornish",
   "countyOrigin": "West Country & London",
   "difficulty": "Easy",
-  "dietaryTags": [
-    "Naturally Gluten-Free"
-  ],
+  "dietaryTags": [],
   "allergens": [
     "Gluten (Wheat/Barley/Oats)",
     "Eggs",
@@ -232,7 +230,7 @@
     {
       "symptom": "Falls apart when cut",
       "rootCause": "Too little binder or no chill",
-      "immediateFix": "Add the egg-free binder of 1 tbsp butter pressed through, and the full 20-minute chill"
+      "immediateFix": "Press 1 tbsp butter through the mixture to bind it, then chill for the full 20 minutes"
     }
   ],
   "chefTips": [
@@ -321,5 +319,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-26"
 }

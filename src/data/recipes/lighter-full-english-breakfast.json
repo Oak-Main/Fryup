@@ -14,9 +14,7 @@
   "region": "vegetarian-vegan-and-modern-caff",
   "countyOrigin": "Modern British Kitchens",
   "difficulty": "Easy",
-  "dietaryTags": [
-    "Naturally Gluten-Free"
-  ],
+  "dietaryTags": [],
   "allergens": [
     "Gluten (Wheat/Barley/Oats)",
     "Eggs",
@@ -216,7 +214,7 @@
     {
       "stepNumber": 3,
       "phaseTitle": "Black pudding, mushrooms, tomatoes join the tray — 8 minutes",
-      "instruction": "At the sausages' 12-minute mark, add the black pudding slices and mushrooms to the tray (the sausage fat is enough for them), and the tomato halves cut-face up with their sugar and salt. Roast the final 8 minutes. The sausages are done at 71 °C (160 °F) in the centre.",
+      "instruction": "At the sausages' 12-minute mark, add the black pudding slices and mushrooms to the tray (the sausage fat is enough for them), and the tomato halves cut-face up with their sugar and salt. Roast the final 8 minutes. Check the thickest centre holds 75 °C (167 °F) for 30 seconds.",
       "timerMinutes": 8,
       "sensoryCue": "pudding dark-crusted and holding; mushrooms browned and glossed in the sausage fat; tomatoes slumped jammy with reduced juices. The whole tray is done within one minute of each other — the oven's synchrony doing the pan's work without its fat."
     },
@@ -311,5 +309,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-26"
 }

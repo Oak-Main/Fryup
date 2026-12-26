@@ -14,9 +14,7 @@
   "region": "vegetarian-vegan-and-modern-caff",
   "countyOrigin": "Contemporary British Kitchens",
   "difficulty": "Easy",
-  "dietaryTags": [
-    "Naturally Gluten-Free"
-  ],
+  "dietaryTags": [],
   "allergens": [
     "Gluten (Wheat/Barley/Oats)",
     "Eggs",
@@ -218,7 +216,7 @@
     {
       "stepNumber": 1,
       "phaseTitle": "The tray — sausages, hash coins, tomatoes, mushrooms — 15 minutes at 200",
-      "instruction": "Everything oiled, salted, and spread small-side-by-side: cocktail sausages (pricked once), hash brown coins, cherry tomato halves cut-face up with a sugar grain each, and the button mushrooms. Roast 12–15 minutes, turning the sausages and coins once. The sausages are done at 71 °C (160 °F) in the centre. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "instruction": "Everything oiled, salted, and spread small-side-by-side: cocktail sausages (pricked once), hash brown coins, cherry tomato halves cut-face up with a sugar grain each, and the button mushrooms. Roast 12–15 minutes, turning the sausages and coins once. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
       "timerMinutes": 15,
       "sensoryCue": "sausages browned and taut; coins deep gold both faces; tomatoes slumped to jammy half-moons; mushrooms browned and shrunk to intense little buttons. Everything at its own correct doneness — the tray's small scale makes synchrony easy."
     },
@@ -319,5 +317,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-26"
 }

@@ -224,7 +224,7 @@
     {
       "stepNumber": 5,
       "phaseTitle": "Overnight rest, uncovered, in the fridge",
-      "instruction": "— 12–24 hours for the seasoning to marry and the casing to dry. Then cook whole, as the Cumberland fry-up directs: medium-low, 8 minutes a side, two spatulas for the turn, probed to 71 °C at the thickest ring.",
+      "instruction": "— 12–24 hours for the seasoning to marry and the casing to dry. Then cook whole, as the Cumberland fry-up directs: medium-low, 8 minutes a side, two spatulas for the turn, holding the thickest part at 75 °C (167 °F) for 30 seconds.",
       "timerMinutes": 8,
       "sensoryCue": "the cooked ring is deeply browned on both faces, holds its spiral at the lift, and cuts into clean wedges showing the coarse, pepper-flecked interior. The ends, once tucked, have sealed themselves into the coil."
     }
@@ -306,5 +306,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-14"
+  "dateModified": "2026-12-26"
 }

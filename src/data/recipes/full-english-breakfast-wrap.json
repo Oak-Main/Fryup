@@ -178,7 +178,7 @@
     {
       "stepNumber": 1,
       "phaseTitle": "Cook the meats in one pan, 12 minutes",
-      "instruction": "Sausages whole first (10 minutes, turned), then the bacon for 4, then the black pudding for 3 — each in the accumulated fat. Rest, then halve the sausages lengthways and crumble the pudding large. The sausages are done at 71 °C (160 °F) in the centre. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
+      "instruction": "Sausages whole first (10 minutes, turned), then the bacon for 4, then the black pudding for 3 — each in the accumulated fat. Rest, then halve the sausages lengthways and crumble the pudding large. Verify thick pork cores hold UK FSA 75 °C (167 °F) for 30 seconds or 70 °C (158 °F) for 2 minutes.",
       "timerMinutes": 10,
       "sensoryCue": "all three meats browned and cooked; the pan's fat used through, nothing poured away wastefully. Rested 5 minutes to warm-not-hot."
     },
@@ -264,5 +264,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-26"
 }

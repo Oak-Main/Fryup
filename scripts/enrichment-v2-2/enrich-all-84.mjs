@@ -667,11 +667,9 @@ function enrichSingleRecipe(file, indexOneBased) {
 
   // Dietary tags & UK 14 / US 9 allergens
   const dietaryTags = [];
-  if (/vegan/.test(slug)) dietaryTags.push('Vegan', 'Dairy-Free', 'Egg-Free');
+  if (/vegan/.test(slug)) dietaryTags.push('Vegan');
   else if (/vegetarian/.test(slug) || isVeganOrVeg) dietaryTags.push('Vegetarian');
-  if (/gluten-free/.test(slug) || (!/bread|toast|crumpet|muffin|bap|butty|sandwich|pasty|pasties|burrito|wrap|pizza|pie|sausage|black-pudding|hogs-pudding|scotch-egg|benedict/.test(slug))) {
-    dietaryTags.push('Naturally Gluten-Free');
-  }
+  // A slug or vegan option cannot establish allergen suitability.
   if (/higher-protein/.test(slug)) dietaryTags.push('Higher Protein');
   if (/air-fryer/.test(slug)) dietaryTags.push('Air-Fryer');
   if (!dietaryTags.length) dietaryTags.push('Traditional British');
@@ -680,6 +678,8 @@ function enrichSingleRecipe(file, indexOneBased) {
   if (/bread|toast|crumpet|muffin|bap|butty|sandwich|pasty|pasties|burrito|wrap|pizza|pie|sausage|black-pudding|hogs-pudding|scotch-egg|flour|rusk|oats|malt/.test(fullTextBlob) && !/gluten-free/.test(slug)) {
     allergens.push('Gluten (Wheat/Barley/Oats)');
   }
+  if (/\b(?:soya?|tofu|tamari)\b/i.test(fullTextBlob)) allergens.push('Soya');
+  if (/\bcelery\b/i.test(fullTextBlob)) allergens.push('Celery');
   if (hasEgg) allergens.push('Eggs');
   if (/butter|milk|cream|cheddar|cheese|yoghurt/.test(fullTextBlob) && !/vegan/.test(slug)) allergens.push('Milk');
   if (/kipper|worcestershire|anchov/.test(fullTextBlob)) allergens.push('Fish');

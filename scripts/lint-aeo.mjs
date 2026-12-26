@@ -181,6 +181,31 @@ if (!headersTxt.includes('Permissions-Policy') || !headersTxt.includes('text/mar
   errors.push('_headers missing Permissions-Policy or text/markdown MIME rule');
 }
 
+// The same record supplies badges (including print), search, cards and mirrors.
+const search = JSON.parse(fs.readFileSync(path.join(DIST, 'search-index.json'), 'utf8'));
+const listing = fs.readFileSync(path.join(DIST, 'recipes/index.html'), 'utf8');
+const forbidden = /naturally gluten.free|GlutenFreeDiet|Dairy-Free|Egg-Free|65–68 °C/i;
+if (search.length !== 84 || new Set(search.map((r) => r.slug)).size !== 84) errors.push('Missing search entries');
+for (const item of search) {
+  const slug = item.slug;
+  const rec = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/recipes', slug + '.json'), 'utf8'));
+  const html = fs.readFileSync(path.join(DIST, 'recipes', slug, 'index.html'), 'utf8');
+  const md = fs.readFileSync(path.join(DIST, 'recipes', slug + '.md'), 'utf8');
+  const warning = rec.allergens.join(', ') || 'Verify packet labels';
+  if (!html.includes('Allergens: ' + warning + '</li>') || !md.includes('**Allergens:** ' + warning + '\n')) {
+    errors.push(slug + ': allergen warning diverged between recipe and mirror');
+  }
+  const card = listing.split('href="/recipes/' + slug + '/"')[0].split('<li data-recipe-card').at(-1);
+  if (!listing.includes('href="/recipes/' + slug + '/"') ||
+      !card.includes('data-diet="' + rec.dietaryTags.join('|') + '"') ||
+      JSON.stringify(item.dietaryTags) !== JSON.stringify(rec.dietaryTags)) {
+    errors.push(slug + ': card/search dietary tag mismatch');
+  }
+  if ((rec.fsaSafety.requiresPorkCoreTemp && /71 °C/.test(html + md)) || forbidden.test(html) || forbidden.test(md) || forbidden.test(JSON.stringify(item))) {
+    errors.push(slug + ': unsupported suitability or inconsistent temperature in output');
+  }
+}
+
 if (errors.length) {
   console.error(`GATE 3 AEO LINT FAILED (${errors.length} error(s)):`);
   for (const e of errors.slice(0, 40)) console.error('  -', e);

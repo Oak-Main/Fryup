@@ -14,9 +14,7 @@
   "region": "full-english",
   "countyOrigin": "England (Traditional Caff & Farmhouse)",
   "difficulty": "Easy",
-  "dietaryTags": [
-    "Naturally Gluten-Free"
-  ],
+  "dietaryTags": [],
   "allergens": [
     "Gluten (Wheat/Barley/Oats)",
     "Eggs",
@@ -235,7 +233,7 @@
     {
       "stepNumber": 2,
       "phaseTitle": "Brown the meats in the pan — 8 minutes",
-      "instruction": "Push the potatoes to the pan's edges and add the sausage nuggets to the centre. Cook 3 minutes to brown, then add the bacon dice for 3 minutes more, then the black pudding dice for a final 2 minutes, folding everything together at the end. Deglaze the fond with the mushroom ketchup (or a splash of water if not using), scraping the browned bits up into the hash. The sausagemeat is done at 71 °C (160 °F).",
+      "instruction": "Push the potatoes to the pan's edges and add the sausage nuggets to the centre. Cook 3 minutes to brown, then add the bacon dice for 3 minutes more, then the black pudding dice for a final 2 minutes, folding everything together at the end. Deglaze the fond with the mushroom ketchup (or a splash of water if not using), scraping the browned bits up into the hash. Check the thickest centre holds 75 °C (167 °F) for 30 seconds.",
       "timerMinutes": 3,
       "sensoryCue": "the sausage is browned and cooked through, the bacon rendered and glassy-edged, the black pudding crusted but intact — and every piece in the pan is now coated in the layered fond of all three. The hash smells like a full English already."
     },
@@ -337,5 +335,5 @@
     "attributionText": ""
   },
   "datePublished": "2026-07-27",
-  "dateModified": "2026-12-19"
+  "dateModified": "2026-12-26"
 }
