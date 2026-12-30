@@ -750,7 +750,7 @@ ${renderWhenToUseSection()}
 `;
 
   const md = [
-    '# Fryup.UK — Authentic British & Irish Isles Breakfast Ledger',
+    '# Fry-Up Recipes & Full English Breakfast | Fryup.UK',
     '',
     `- **Canonical URL:** ${SITE.origin}/`,
     `- **Publisher:** ${SITE.entity} (${SITE.email})`,
@@ -790,8 +790,8 @@ ${renderWhenToUseSection()}
 
   return {
     html: layout({
-      title: 'Fryup.UK — Authentic British & Irish Isles Breakfast Recipes & Pan Synchroniser',
-      description: `Cook a proper Full English, Scottish, Welsh, Ulster, or West Country breakfast with ${recipes.length} dual-unit recipes, a reverse-clock Pan Synchroniser, and UK FSA thermal checks.`,
+      title: 'Fry-Up Recipes & Full English Breakfast | Fryup.UK',
+      description: `What is a fry-up? Explore ${recipes.length} British and Irish breakfast recipes, from the Full English to the Ulster fry, and time your plate with our pan and oven synchroniser.`,
       canonical: '/',
       mdHref: '/index.md',
       activeNav: '',
