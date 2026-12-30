@@ -1,6 +1,6 @@
 {
   "domain": "fryup.uk",
-  "generatedAt": "2026-12-14T15:31:41.654Z",
+  "generatedAt": "2026-12-30T23:54:25.811Z",
   "recipes": {
     "air-fryer-full-english-breakfast": {
       "files": {
@@ -80,19 +80,19 @@
         "squareWebp": "/images/recipes/bacon-sausage-and-egg-breakfast-bap/square-1x1.webp"
       },
       "bytes": {
-        "heroAvif": 65676,
-        "heroWebp": 90966,
-        "cardAvif": 37088,
-        "cardWebp": 52984,
-        "squareWebp": 49940
+        "heroAvif": 77835,
+        "heroWebp": 89500,
+        "cardAvif": 50722,
+        "cardWebp": 52140,
+        "squareWebp": 53974
       },
       "width": 1200,
       "height": 675,
-      "license": "Proprietary Editorial Photography (Fryup.UK)",
-      "creator": "Fryup.UK Culinary Studio (Oak & Main Developers LLC)",
+      "license": "AI-generated serving illustration for Fryup.UK",
+      "creator": "Fryup.UK editorial team, using OpenAI image generation",
       "sourceUrl": "/recipes/bacon-sausage-and-egg-breakfast-bap/",
       "attributionRequired": false,
-      "alt": "Photorealistic editorial photograph of Bacon, Sausage and Egg Breakfast Bap cooked in a home kitchen setting."
+      "alt": "Soft white breakfast bap filled with a pork sausage, back bacon and a basted egg"
     },
     "baked-eggs-with-beans-and-tomatoes": {
       "files": {
@@ -2026,7 +2026,7 @@
       "file": "/images/og/bacon-sausage-and-egg-breakfast-bap.webp",
       "width": 1200,
       "height": 630,
-      "bytes": 50450,
+      "bytes": 51400,
       "safeZonePx": 48,
       "license": "Fryup.UK Branded Social Card (Oak & Main Developers LLC)"
     },
