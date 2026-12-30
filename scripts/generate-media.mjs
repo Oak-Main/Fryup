@@ -526,6 +526,7 @@ async function generatePwaIcons() {
 
 async function main() {
   const force = process.argv.includes('--force');
+  const regenerate = process.argv.find((arg) => arg.startsWith('--recipe='))?.slice(9);
   fs.mkdirSync(RECIPE_IMG_DIR, { recursive: true });
   fs.mkdirSync(HUB_IMG_DIR, { recursive: true });
   fs.mkdirSync(OG_DIR, { recursive: true });
@@ -555,6 +556,9 @@ async function main() {
 
   const recFiles = fs.readdirSync(REC_DIR).filter((f) => f.endsWith('.json')).sort();
   const recipes = recFiles.map((f) => JSON.parse(fs.readFileSync(path.join(REC_DIR, f), 'utf8')));
+  if (regenerate !== undefined && !recipes.some(({ slug }) => slug === regenerate)) {
+    throw new Error('Unknown recipe selected for media refresh');
+  }
 
   let ogCount = 0;
   let ogOverBudget = 0;
@@ -567,17 +571,18 @@ async function main() {
     const chunk = recipes.slice(i, i + CONC);
     await Promise.all(
       chunk.map(async (rec) => {
+        const refresh = force || regenerate === rec.slug;
         const heroSrc = path.join(SRC_IMG_DIR, `${rec.slug}.jpg`);
         if (!fs.existsSync(heroSrc)) throw new Error(`Missing source photo: ${heroSrc}`);
         const outDir = path.join(RECIPE_IMG_DIR, rec.slug);
         fs.mkdirSync(outDir, { recursive: true });
 
         const [heroAvif, heroWebp, cardAvif, cardWebp, squareWebp] = await Promise.all([
-          readOrEncode(path.join(outDir, 'hero-16x9.avif'), force, 118 * 1024, () => sharp(heroSrc).resize(1200, 675, { fit: 'cover', position: 'attention' }), 'avif', [56, 46, 38, 30, 24]),
-          readOrEncode(path.join(outDir, 'hero-16x9.webp'), force, 118 * 1024, () => sharp(heroSrc).resize(1200, 675, { fit: 'cover', position: 'attention' }), 'webp', [76, 66, 56, 46, 36, 28, 22]),
-          readOrEncode(path.join(outDir, 'card-4x3.avif'), force, 54 * 1024, () => sharp(heroSrc).resize(800, 600, { fit: 'cover', position: 'attention' }), 'avif', [52, 44, 36, 28, 22]),
-          readOrEncode(path.join(outDir, 'card-4x3.webp'), force, 54 * 1024, () => sharp(heroSrc).resize(800, 600, { fit: 'cover', position: 'attention' }), 'webp', [74, 64, 54, 44, 34, 26, 20]),
-          readOrEncode(path.join(outDir, 'square-1x1.webp'), force, 75 * 1024, () => sharp(heroSrc).resize(600, 600, { fit: 'cover', position: 'attention' }), 'webp', [76, 66, 56, 46, 36]),
+          readOrEncode(path.join(outDir, 'hero-16x9.avif'), refresh, 118 * 1024, () => sharp(heroSrc).resize(1200, 675, { fit: 'cover', position: 'attention' }), 'avif', [56, 46, 38, 30, 24]),
+          readOrEncode(path.join(outDir, 'hero-16x9.webp'), refresh, 118 * 1024, () => sharp(heroSrc).resize(1200, 675, { fit: 'cover', position: 'attention' }), 'webp', [76, 66, 56, 46, 36, 28, 22]),
+          readOrEncode(path.join(outDir, 'card-4x3.avif'), refresh, 54 * 1024, () => sharp(heroSrc).resize(800, 600, { fit: 'cover', position: 'attention' }), 'avif', [52, 44, 36, 28, 22]),
+          readOrEncode(path.join(outDir, 'card-4x3.webp'), refresh, 54 * 1024, () => sharp(heroSrc).resize(800, 600, { fit: 'cover', position: 'attention' }), 'webp', [74, 64, 54, 44, 34, 26, 20]),
+          readOrEncode(path.join(outDir, 'square-1x1.webp'), refresh, 75 * 1024, () => sharp(heroSrc).resize(600, 600, { fit: 'cover', position: 'attention' }), 'webp', [76, 66, 56, 46, 36]),
         ]);
 
         auditLog.maxHeroAvifBytes = Math.max(auditLog.maxHeroAvifBytes, heroAvif.length);
@@ -601,8 +606,8 @@ async function main() {
           },
           width: 1200,
           height: 675,
-          license: 'Proprietary Editorial Photography (Fryup.UK)',
-          creator: 'Fryup.UK Culinary Studio (Oak & Main Developers LLC)',
+          license: rec.media.license,
+          creator: rec.media.creator,
           sourceUrl: `/recipes/${rec.slug}/`,
           attributionRequired: false,
           alt: rec.media.alt,
@@ -621,7 +626,7 @@ async function main() {
         );
         const ogBuf = await readOrEncode(
           path.join(OG_DIR, `${rec.slug}.webp`),
-          force,
+          refresh,
           106 * 1024,
           () => sharp(heroSrc).resize(1200, 630, { fit: 'cover', position: 'centre' }).composite([{ input: overlay, top: 0, left: 0 }]),
           'webp',
