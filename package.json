@@ -8,8 +8,9 @@
     "validate:recipes": "node scripts/validate-recipes.ts --strict",
     "validate:content": "node scripts/validate-recipes.ts --strict",
     "generate:media": "node scripts/generate-media.mjs",
-    "build": "node scripts/legal-build.mjs --check-only && node scripts/validate-recipes.ts --strict && node scripts/build.mjs && node scripts/legal-build.mjs --out dist",
+    "build": "node scripts/legal-build.mjs --check-only && node scripts/validate-recipes.ts --strict && node scripts/build.mjs && node scripts/legal-build.mjs --out dist && node scripts/build-symbiotic-geo.mjs --dist-dir dist --domain-id dom_fryup --canonical-origin https://fryup.uk --brand-name Fryup.UK --vertical CULINARY_RECIPE --citation https://www.food.gov.uk/safety-hygiene/cooking-your-food --citation https://fdc.nal.usda.gov/food-details/170457/nutrients",
     "lint:aeo": "node scripts/lint-aeo.mjs",
+    "lint:symbiotic": "node scripts/aeo-geo-lint.mjs --workspace-dir . --dist-dir dist --domain-id dom_fryup --canonical-origin https://fryup.uk --vertical CULINARY_RECIPE --layout-lock-status STANDARD",
     "test": "node --test tests/unit/safety-and-nutrition.test.mjs tests/unit/recipe-jsonld.test.mjs",
     "check": "npm run validate:recipes && npm run test && npm run build && npm run lint:aeo"
   },
