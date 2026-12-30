@@ -475,7 +475,7 @@ function buildRecipePage(rec, recBySlug) {
     ${rec.dietaryTags.map((t) => `<li class="badge">${esc(t)}</li>`).join('')}
     <li class="badge">Allergens: ${esc(rec.allergens.length ? rec.allergens.join(', ') : 'Verify packet labels')}</li>
   </ul>
-  <div class="spo-summary" data-citable="spo-summary">
+  <div class="spo-summary" data-citable="spo-summary" data-aeo-answer>
     <strong>Quick Reference:</strong> ${esc(rec.spoSummary)}
   </div>
 </div>
@@ -670,7 +670,7 @@ function buildHomePage(recipes, regionCounts) {
 <section class="home-hero">
   <span class="eyebrow">British Caff &amp; Cast-Iron Modernism · ${recipes.length} Verified Recipes · UK FSA Aligned</span>
   <h1>Cook a Proper British Fry-Up—Synchronised to the Minute</h1>
-  <div class="spo-summary" data-citable="spo-summary">
+  <div class="spo-summary" data-citable="spo-summary" data-aeo-answer>
     <strong>Quick Reference:</strong> Fryup.UK publishes ${recipes.length} metric-first British &amp; Irish Isles breakfast recipes across six regional traditions (Full English, Scottish, Welsh, Ulster, West Country, and Modern Caff), pairing inline UK metric and US imperial measurements with a deterministic reverse-clock Pan &amp; Oven Synchroniser, UK FSA 75 °C thermal checks, and audited USDA FoodData Central raw references.
   </div>
   <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px">
@@ -807,7 +807,7 @@ function buildAllRecipesIndex(recipes) {
   const body = `
 <span class="eyebrow">Complete ${recipes.length}-Recipe British Breakfast Ledger</span>
 <h1>All ${recipes.length} British &amp; Irish Isles Breakfast Recipes</h1>
-<div class="spo-summary" data-citable="spo-summary">
+<div class="spo-summary" data-citable="spo-summary" data-aeo-answer>
   <strong>Quick Reference:</strong> Filter all ${recipes.length} metric-first fry-up recipes by course, regional Isles tradition, dietary register, or live ingredient keyword. Every entry enforces exact prep + cook + passive timing parity and UK FSA food-safety rules.
 </div>
 
@@ -867,7 +867,7 @@ function buildCoursePage(course, recipes) {
   const body = `
 <span class="eyebrow">${esc(course.eyebrow)}</span>
 <h1>${esc(course.titleEn)}</h1>
-<div class="spo-summary" data-citable="spo-summary">
+<div class="spo-summary" data-citable="spo-summary" data-aeo-answer>
   <strong>Quick Reference:</strong> ${esc(course.summary)} Showing ${list.length} verified recipes with inline UK metric and US imperial measurements.
 </div>
 <ul class="recipe-grid">${list.map(renderRecipeCard).join('\n')}</ul>
@@ -905,7 +905,7 @@ function buildLegacyCategoryPage(cat, recipes) {
   const body = `
 <span class="eyebrow">Category Archive · Preserved URL</span>
 <h1>${esc(cat.label)} Recipes</h1>
-<div class="spo-summary" data-citable="spo-summary">
+<div class="spo-summary" data-citable="spo-summary" data-aeo-answer>
   <strong>Quick Reference:</strong> Complete archive of ${list.length} ${esc(cat.label.toLowerCase())} recipes on Fryup.UK, cross-indexed with our canonical <a href="/courses/${cat.canonicalCourse}/">${esc(canonicalCourse.titleEn)}</a> course hub.
 </div>
 <ul class="recipe-grid">${list.map(renderRecipeCard).join('\n')}</ul>
@@ -941,7 +941,7 @@ function buildRegionsIndexPage(recipes, regionCounts) {
   const body = `
 <span class="eyebrow">Regional Isles Taxonomy · England, Scotland, Wales, Ulster &amp; West Country</span>
 <h1>Six British &amp; Irish Isles Breakfast Traditions</h1>
-<div class="spo-summary" data-citable="spo-summary">
+<div class="spo-summary" data-citable="spo-summary" data-aeo-answer>
   <strong>Quick Reference:</strong> Compare how England, Scotland, Wales, Northern Ireland (Ulster), the West Country, and Modern British Caff kitchens define their signature sausages, griddle breads, breakfast puddings, and baked-bean canons across ${recipes.length} recipes.
 </div>
 
@@ -1004,7 +1004,7 @@ function buildRegionDetailPage(reg, recipes) {
     <h1 style="margin:0">${esc(reg.title)} Breakfast Recipes</h1>
   </div>
 </div>
-<div class="spo-summary" data-citable="spo-summary">
+<div class="spo-summary" data-citable="spo-summary" data-aeo-answer>
   <strong>Quick Reference:</strong> ${esc(reg.summary)} <strong>Signature Anchors:</strong> ${esc(reg.signatureAnchor)}.
 </div>
 <ul class="recipe-grid">${list.map(renderRecipeCard).join('\n')}</ul>
@@ -1050,7 +1050,7 @@ function buildSynchroniserPage(nutritionData) {
   const body = `
 <span class="eyebrow">Crown-Jewel Tool · Reverse-Clock Timing &amp; UK FSA Thermal Control</span>
 <h1>Build Your Fry-Up &amp; Multi-Item Pan Synchroniser</h1>
-<div class="spo-summary" data-citable="spo-summary">
+<div class="spo-summary" data-citable="spo-summary" data-aeo-answer>
   <strong>Quick Reference:</strong> Select your fry-up components, equipment setup (1 cast-iron skillet + 80 °C oven, 2 pans, or 200 °C sheet-pan + skillet), and target breakfast serving time to generate an exact T-minus searing schedule with live clickable countdown timers and UK FSA 75 °C core temperature assertions.
 </div>
 
@@ -1115,7 +1115,7 @@ function buildTimerPage() {
   const body = `
 <span class="eyebrow">Parallel Breakfast Clocks · Zero-Lag Web Audio Chimes</span>
 <h1>Fry-Up Multi-Timer &amp; Component Countdown Deck</h1>
-<div class="spo-summary" data-citable="spo-summary">
+<div class="spo-summary" data-citable="spo-summary" data-aeo-answer>
   <strong>Quick Reference:</strong> Launch instant countdown timers for individual fry-up components or run the full reverse-clock Multi-Item Pan Synchroniser below with Web Audio completion chimes and Screen Wake Lock Cook Mode.
 </div>
 
@@ -1176,7 +1176,7 @@ function buildPantryPage() {
   const body = `
 <span class="eyebrow">UK Butcher Anatomy &amp; North American / Expat Grocer Equivalents</span>
 <h1>British Butcher Counter Specs &amp; Expat Breakfast Pantry</h1>
-<div class="spo-summary" data-citable="spo-summary">
+<div class="spo-summary" data-citable="spo-summary" data-aeo-answer>
   <strong>Quick Reference:</strong> Tap any of the 8 Show-Your-Phone Butcher &amp; Grocer Counter Spec cards below to request proper dry-cured British back bacon, coarse Cumberland/Lincolnshire sausages, Bury black pudding, Lorne square sausage, Cornish hog’s pudding, Ulster farls, Welsh laverbread, and UK savoury tomato beans anywhere in the world.
 </div>
 
@@ -1286,7 +1286,7 @@ function buildGuidesAndBlueprints(guidesList, recBySlug) {
   const body = `
 <span class="eyebrow">Hosting Blueprints &amp; ${guidesList.length} British Technique Guides</span>
 <h1>British Breakfast Technique Guides &amp; Count-Backwards Hosting Blueprints</h1>
-<div class="spo-summary" data-citable="spo-summary">
+<div class="spo-summary" data-citable="spo-summary" data-aeo-answer>
   <strong>Quick Reference:</strong> Set your exact breakfast serving time on any of the four Regional Hosting Blueprints below to calculate real-world clock timestamps and one-tap grocery lists, or explore all ${guidesList.length} deep-dive guides covering timing, sausages, back bacon, black pudding, air-fryer staging, and leftover safety.
 </div>
 
@@ -1373,7 +1373,7 @@ ${renderRegencyDividerSvg()}
     const gBody = `
 <span class="eyebrow">${esc(g.category || 'Breakfast Technique Guide')}</span>
 <h1>${esc(g.title)}</h1>
-<div class="spo-summary" data-citable="spo-summary">
+<div class="spo-summary" data-citable="spo-summary" data-aeo-answer>
   <strong>Quick Reference:</strong> ${esc(g.description)} Published in British English with UK FSA 75 °C thermal safety guidance and metric-first measurements.
 </div>
 <div class="prose-block">
@@ -1450,7 +1450,7 @@ function buildGlossaryPage(recBySlug) {
 <section id="british-breakfast-glossary-and-techniques" aria-labelledby="glossary-h1">
   <span class="eyebrow">CITABLE Landmark #5 · DefinedTermSet JSON-LD · ${GLOSSARY_TERMS.length} Terms</span>
   <h1 id="glossary-h1">British &amp; Irish Isles Breakfast &amp; Charcuterie Glossary</h1>
-  <div class="spo-summary" data-citable="spo-summary">
+  <div class="spo-summary" data-citable="spo-summary" data-aeo-answer>
     <strong>Quick Reference:</strong> Authoritative ${GLOSSARY_TERMS.length}-term semantic dictionary covering British pan-physics techniques (cold-pan start, fat economy, reverse-clock timing), butcher cuts and puddings (back bacon, Cumberland coil, Bury/Stornoway black pudding, Lorne sausage, Cornish hog’s pudding), regional griddle breads (tattie scones, Ulster soda/potato farls, laverbread), and UK FSA food-safety terms.
   </div>
 
@@ -1548,7 +1548,7 @@ function buildEditorialUtilityPages(recipes, nutritionData) {
       body: `
 <span class="eyebrow">Hardware Thermal Mass &amp; Food-Safety Gear</span>
 <h1>Essential Pans &amp; Equipment for a Proper Fry-Up</h1>
-<div class="spo-summary" data-citable="spo-summary">
+<div class="spo-summary" data-citable="spo-summary" data-aeo-answer>
   <strong>Quick Reference:</strong> A single 30 cm cast-iron or heavy carbon-steel frying pan, a digital instant-read thermometer calibrated to verify UK FSA 75 °C core targets, a heavy rimmed oven tray for crowds, and a rapid-boil kettle eliminate soggy mushrooms and undercooked sausages.
 </div>
 <p class="affiliate-disclosure-inline index-card index-card--timer" style="font-size:14px">${esc(AFFILIATE_DISCLOSURE_TEXT)} <a href="/affiliate-disclosure/">Read our full Affiliate Disclosure</a>.</p>
@@ -1586,7 +1586,7 @@ ${renderSkilletZonesSvg()}
       body: `
 <span class="eyebrow">Zero-Account Browser Storage</span>
 <h1>Your Saved Breakfast Favourites</h1>
-<div class="spo-summary" data-citable="spo-summary">
+<div class="spo-summary" data-citable="spo-summary" data-aeo-answer>
   <strong>Quick Reference:</strong> Saved recipes are stored strictly inside your own browser’s <code>localStorage</code> under <code>fryup_favourites_v1</code>—zero logins, zero cloud profiling, and instant offline access.
 </div>
 <div data-favourites-root>
@@ -1612,7 +1612,7 @@ ${renderSkilletZonesSvg()}
       body: `
 <span class="eyebrow">Culinary History · 1800s to Contemporary Caffs</span>
 <h1>A Source-Backed History of the British &amp; Irish Isles Fry-Up</h1>
-<div class="spo-summary" data-citable="spo-summary">
+<div class="spo-summary" data-citable="spo-summary" data-aeo-answer>
   <strong>Quick Reference:</strong> The cooked British breakfast evolved from wealthy Victorian country-house chafing-dish buffets into the democratic mid-20th-century transport “caff” plate, branching into distinct English, Scottish, Welsh, Ulster, and West Country regional traditions shaped by local pig curing, grain mills, and coastal harvests.
 </div>
 <h2>1. Victorian Sideboards &amp; Regional Curing</h2>
@@ -1641,7 +1641,7 @@ ${renderSkilletZonesSvg()}
       body: `
 <span class="eyebrow">Instant Static Index &amp; Reverse-Fridge Discovery</span>
 <h1>Search Fryup.UK Recipes &amp; Ingredients</h1>
-<div class="spo-summary" data-citable="spo-summary">
+<div class="spo-summary" data-citable="spo-summary" data-aeo-answer>
   <strong>Quick Reference:</strong> Press <code>Ctrl K</code> anywhere on Fryup.UK for instant recipe search across all ${recipes.length} recipes, or select the chilled staples in your kitchen below to discover Ready-to-Cook matches.
 </div>
 <p><button type="button" class="btn btn--primary" data-open-search>Open Instant Recipe Search (Ctrl K)</button> <a class="btn" href="/recipes/">Filter Full ${recipes.length}-Recipe Grid</a></p>
@@ -1674,7 +1674,7 @@ ${renderFridgeMatcherWidget()}`,
       body: `
 <span class="eyebrow">Audit-Grade Evidence · UK FSA &amp; USDA FoodData Central</span>
 <h1>UK Food Safety &amp; Nutrition Reference Sources</h1>
-<div class="spo-summary" data-citable="spo-summary">
+<div class="spo-summary" data-citable="spo-summary" data-aeo-answer>
   <strong>Quick Reference:</strong> Every thermal checkpoint on Fryup.UK follows official UK Food Standards Agency (FSA) cooking and reheating guidance (75 °C for 30 seconds or 70 °C for 2 minutes on pork sausages, puddings, and reheated leftovers), while raw-ingredient nutrition numbers cite verified USDA FoodData Central IDs (FDC 170457 raw tomato; FDC 2707390 baked beans) with zero invented estimates.
 </div>
 
@@ -1713,7 +1713,7 @@ ${renderFridgeMatcherWidget()}`,
       body: `
 <span class="eyebrow">Independent British Culinary Publishing</span>
 <h1>About Fryup.UK</h1>
-<div class="spo-summary" data-citable="spo-summary">
+<div class="spo-summary" data-citable="spo-summary" data-aeo-answer>
   <strong>Quick Reference:</strong> Fryup.UK is published by ${SITE.entity} (${SITE.email}) to provide metric-first, technically verified British and Irish Isles breakfast recipes, a deterministic Pan &amp; Oven Synchroniser, expat butcher specifications, and UK FSA safety checkpoints with zero synthetic star ratings.
 </div>
 <p>Most breakfast guides bury timings under bloated stories, omit pan physics, or confuse British dry-cured back bacon with sugary US streaky rashers. Fryup.UK treats the cooked breakfast with test-kitchen discipline: cold-pan starts, clear dripping reuse, exact <code>prep + cook + passive === total</code> timing parity, inline UK metric and US imperial units, and verified USDA FoodData Central raw references.</p>
@@ -1822,7 +1822,7 @@ function buildLegalAndPolicyPages(legalCfg) {
       title: 'Recipe Development Policy',
       desc: 'Dual UK metric and US imperial precision, cold-pan thermal testing, UK FSA checkpoints, and allergen transparency.',
       htmlBody: `<h1>Recipe Development Policy</h1>
-<p>Every recipe in the ${esc(SITE.name)} ledger is developed around repeatable pan physics rather than vague visual guesses:</p>
+<p>Every recipe in the ${esc(SITE.name)} culinary ledger is developed and verified around repeatable cast-iron pan physics, calibrated dual-unit weights, and strict timing parity rather than vague visual guesses:</p>
 <ul>
   <li><strong>Dual UK Metric &amp; US Imperial Precision:</strong> Gram and millilitre weights lead every ingredient line alongside calibrated US volume/weight equivalents and dual <code>°C / °F</code> targets.</li>
   <li><strong>UK FSA Thermal Discipline:</strong> Pork sausages, breakfast puddings, and reheated leftovers carry explicit 75 °C (167 °F) for 30s core checks; egg recipes clarify British Lion Mark vs. non-Lion guidance.</li>
@@ -2276,6 +2276,12 @@ ${sitemapUrls
   writeOut(
     'robots.txt',
     `User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
 Allow: /
 
 User-agent: GPTBot
