@@ -149,7 +149,7 @@ export function renderPanSynchronizerWidget({ printSchedule = false } = {}) {
   </form>
   <p class="micro-tool__safety" data-sync-hold>Pre-warm dinner plates and rest finished sausages, bacon, and black pudding in an 80 °C (175 °F) oven while frying bread and eggs.</p>
   <p class="micro-tool__safety" data-sync-safety>${esc(EGG_SAFETY_RULE)}</p>
-  <p class="micro-tool__safety"><a href="${EGG_SAFETY_SOURCE}" rel="noopener noreferrer">FSA egg safety guidance</a></p>
+  <p class="micro-tool__safety"><a data-geo-provenance href="${EGG_SAFETY_SOURCE}" rel="noopener noreferrer">FSA egg safety guidance</a></p>
   <ol class="sync-timeline" data-sync-timeline aria-live="polite">
     ${PAN_SYNC_COMPONENTS.map(
       (c) => `<li class="sync-step"><div class="sync-step__clock tabular">T-${c.cookMinutes}m</div><div><strong>${esc(c.label)}</strong><div class="sync-step__meta">${esc(c.fsaRule)}</div></div><button type="button" class="pill-btn" data-start-timer="${c.cookMinutes}" data-timer-label="${esc(c.label)}">Start ${c.cookMinutes}m</button></li>`,
@@ -342,7 +342,7 @@ export function renderSingleSkilletAndFsaCitableSection() {
         <tr><td><strong>T-6 min</strong></td><td>Halved Plum Tomatoes</td><td>Cut-side down first or under high grill</td><td>USDA SR Legacy FDC 170457 (raw): 18 kcal / 100 g</td></tr>
         <tr><td><strong>T-5 min</strong></td><td>British Tomato Baked Beans</td><td>Bare simmer in small pot with butter &amp; pepper</td><td>USDA FNDDS FDC 2707390: 105 kcal / 100 g</td></tr>
         <tr><td><strong>T-4 min</strong></td><td>Fried Bread / Farls &amp; Tea</td><td>2 min/side in clear bacon fat; steep tea 3–4 min</td><td>Day-old white bloomer absorbs 50% less dripping</td></tr>
-        <tr><td><strong>T-2 to T-0</strong></td><td>Free-Range Fried Eggs</td><td>90–120s estimate; allow longer if a fully cooked egg is needed</td><td>${esc(EGG_SAFETY_RULE)} <a href="${EGG_SAFETY_SOURCE}" rel="noopener noreferrer">FSA</a></td></tr>
+        <tr><td><strong>T-2 to T-0</strong></td><td>Free-Range Fried Eggs</td><td>90–120s estimate; allow longer if a fully cooked egg is needed</td><td>${esc(EGG_SAFETY_RULE)} <a data-geo-provenance href="${EGG_SAFETY_SOURCE}" rel="noopener noreferrer">FSA</a></td></tr>
       </tbody>
     </table>
   </div>
