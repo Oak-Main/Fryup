@@ -339,7 +339,7 @@ function buildRecipePage(rec, recBySlug) {
         ? `<p class="step-safety"><strong>UK FSA Safety:</strong> ${esc(s.safetyNote)}</p>`
         : '';
       const eggSafetyHtml = s.stepNumber === 1 && eggSafety
-        ? `<p class="step-safety"><strong>Egg safety:</strong> ${esc(eggSafety)} <a href="${esc(EGG_SAFETY_SOURCE)}" rel="noopener noreferrer">FSA guidance</a></p>`
+        ? `<p class="step-safety"><strong>Egg safety:</strong> ${esc(eggSafety)} <a data-geo-provenance href="${esc(EGG_SAFETY_SOURCE)}" rel="noopener noreferrer">FSA guidance</a></p>`
         : '';
       return `<li id="step-${s.stepNumber}" class="step-card">
         <div class="step-card__head">
@@ -1070,7 +1070,7 @@ ${renderSingleSkilletAndFsaCitableSection()}
       <tbody>${resolvedRows}</tbody>
     </table>
   </div>
-  <p style="font-size:13px;color:var(--ink-secondary)">Source: <a href="${esc(nutritionData.fdcAttribution.url)}" rel="noopener noreferrer">${esc(nutritionData.fdcAttribution.text)}</a> · See full audit on <a href="/sources/">Sources &amp; Safety Standards</a>.</p>
+  <p style="font-size:13px;color:var(--ink-secondary)">Source: <a data-geo-provenance href="${esc(nutritionData.fdcAttribution.url)}" rel="noopener noreferrer">${esc(nutritionData.fdcAttribution.text)}</a> · See full audit on <a href="/sources/">Sources &amp; Safety Standards</a>.</p>
 </section>
 `;
 
@@ -1377,7 +1377,7 @@ ${renderRegencyDividerSvg()}
   <strong>Quick Reference:</strong> ${esc(g.description)} Published in British English with UK FSA 75 °C thermal safety guidance and metric-first measurements.
 </div>
 <div class="prose-block">
-  ${markdownToHtml(g.mdBody)}
+  ${markdownToHtml(g.mdBody).replaceAll(`<a href="${EGG_SAFETY_SOURCE}">`, `<a data-geo-provenance href="${EGG_SAFETY_SOURCE}">`)}
 </div>
 ${renderRegencyDividerSvg()}
 <p><a class="btn btn--primary" href="/build-your-fry-up/">Open Multi-Item Pan &amp; Oven Synchroniser</a> <a class="btn" href="/guides/">All ${guidesList.length} Guides</a></p>
@@ -1682,7 +1682,7 @@ ${renderFridgeMatcherWidget()}`,
 <ul>
   <li><strong>Pork Sausages, Lorne Sausage &amp; Breakfast Puddings:</strong> Cook thoroughly until steaming hot throughout with no pink meat and juices running clear, probing at least <strong>75 °C (167 °F) for 30 seconds</strong> or <strong>70 °C (158 °F) for 2 minutes</strong> in the thickest section.</li>
   <li><strong>Leftover Reheating (Bubble &amp; Squeak, Hash, Cooked Meats):</strong> Chill leftovers within 90 minutes, keep refrigerated at &lt;= 4 °C (40 °F) for at most 2 days, reheat once only to <strong>75 °C (167 °F) core for 30 seconds</strong>, and discard any unconsumed reheated portion.</li>
-  <li><strong>Eggs:</strong> ${esc(EGG_SAFETY_RULE)} <a href="${EGG_SAFETY_SOURCE}" rel="noopener noreferrer">Read the FSA’s egg guidance.</a></li>
+  <li><strong>Eggs:</strong> ${esc(EGG_SAFETY_RULE)} <a data-geo-provenance href="${EGG_SAFETY_SOURCE}" rel="noopener noreferrer">Read the FSA’s egg guidance.</a></li>
 </ul>
 
 <h2>2. Audited USDA FoodData Central Raw-Ingredient Dictionary</h2>
@@ -1693,7 +1693,7 @@ ${renderFridgeMatcherWidget()}`,
     <tbody>${allNutritionRows}</tbody>
   </table>
 </div>
-<p style="font-size:13.5px;color:var(--ink-secondary)">Primary Nutrition Database: <a href="https://fdc.nal.usda.gov" rel="noopener noreferrer">USDA FoodData Central</a> · Primary Food Safety Authority: <a href="https://www.food.gov.uk/safety-hygiene/cooking-your-food" rel="noopener noreferrer">UK Food Standards Agency</a>.</p>`,
+<p style="font-size:13.5px;color:var(--ink-secondary)">Primary Nutrition Database: <a data-geo-provenance href="https://fdc.nal.usda.gov" rel="noopener noreferrer">USDA FoodData Central</a> · Primary Food Safety Authority: <a href="https://www.food.gov.uk/safety-hygiene/cooking-your-food" rel="noopener noreferrer">UK Food Standards Agency</a>.</p>`,
     }),
     md: `# UK Food Safety & Nutrition Reference Sources\n\n- **Canonical URL:** ${SITE.origin}/sources/\n\n## Summary\nOfficial UK Food Standards Agency thermal standards (75 °C / 30s or 70 °C / 2 min for pork, puddings, and reheated bubble-and-squeak) and audited USDA FoodData Central raw-ingredient records (FDC 170457 raw tomato 18 kcal / 100 g; FDC 2707390 baked beans 105 kcal / 100 g).\n\n## Egg safety\n${EGG_SAFETY_RULE} [FSA guidance](${EGG_SAFETY_SOURCE}).\n`,
   });
